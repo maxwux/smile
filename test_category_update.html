@@ -444,12 +444,31 @@
             event.preventDefault();
             
             const categoryName = document.getElementById('test-category-name').value;
-            const categoryFilename = document.getElementById('test-category-filename').value;
+            const inputFilename = document.getElementById('test-category-filename').value;
             const categoryLanguage = document.getElementById('test-category-language').value;
             const categoryDescription = document.getElementById('test-category-description').value;
             
-            if (!categoryName || !categoryFilename || !categoryLanguage) {
+            if (!categoryName || !inputFilename || !categoryLanguage) {
                 alert('請填寫所有必填欄位！');
+                return;
+            }
+            
+            // 產生語言前綴檔名
+            function buildPrefixedFilename(rawFilename, language) {
+                if (!rawFilename || !language) return '';
+                const clean = String(rawFilename)
+                    .trim()
+                    .toLowerCase()
+                    .replace(/\s+/g, '_')
+                    .replace(/[^a-z0-9_-]/g, '');
+                const lang = String(language).trim().toLowerCase();
+                if (clean.startsWith(`${lang}_`)) return clean;
+                const withoutAnyLangPrefix = clean.replace(/^(korean|english|japanese)_/, '');
+                return `${lang}_${withoutAnyLangPrefix}`;
+            }
+            const categoryFilename = buildPrefixedFilename(inputFilename, categoryLanguage);
+            if (!categoryFilename) {
+                alert('檔名格式不正確，請重新輸入！');
                 return;
             }
             

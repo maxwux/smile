@@ -200,9 +200,11 @@ async function scanAndLoadExistingTxtCategories() {
             if (!res.ok) continue;
             const text = await res.text();
             const base = filename.replace(/\.txt$/i, '');
-            const language = base.startsWith('korean_') || base === 'korean_vocabulary' ? 'korean'
-                            : base.startsWith('english_') ? 'english'
-                            : 'japanese';
+            const lowerBase = base.toLowerCase();
+            const prefix = lowerBase.split('_')[0];
+            const language = ['korean', 'english', 'japanese'].includes(prefix)
+                            ? prefix
+                            : (lowerBase === 'korean_vocabulary' ? 'korean' : 'japanese');
             const displayName = FILENAME_TO_DISPLAY_NAME[base] || `${languageEmoji(language)} ${base}`;
             const words = parseGenericVocabularyText(text);
 
@@ -274,19 +276,42 @@ function parseGenericVocabularyText(text) {
     return words;
 }
 
+// 產生語言前綴的檔名（避免重複前綴，僅保留小寫英數與底線/連字號）
+function buildPrefixedFilename(rawFilename, language) {
+    if (!rawFilename || !language) return '';
+    const clean = String(rawFilename)
+        .trim()
+        .toLowerCase()
+        .replace(/\s+/g, '_')
+        .replace(/[^a-z0-9_-]/g, '');
+    const lang = String(language).trim().toLowerCase();
+    // 若已經有正確前綴，直接回傳
+    if (clean.startsWith(`${lang}_`)) return clean;
+    // 若出現其他語言前綴，先移除（korean/english/japanese）
+    const withoutAnyLangPrefix = clean.replace(/^(korean|english|japanese)_/, '');
+    return `${lang}_${withoutAnyLangPrefix}`;
+}
+
 // 處理新增分類
 async function handleNewCategory(event) {
     event.preventDefault();
     
     const formData = new FormData(event.target);
     const categoryName = formData.get('category-name');
-    const categoryFilename = formData.get('category-filename');
+    const inputFilename = formData.get('category-filename');
     const categoryLanguage = formData.get('category-language');
     const categoryDescription = formData.get('category-description');
     
     // 驗證輸入
-    if (!categoryName || !categoryFilename || !categoryLanguage) {
+    if (!categoryName || !inputFilename || !categoryLanguage) {
         alert('請填寫所有必填欄位！');
+        return;
+    }
+    
+    // 依語言自動加上前綴，並清理檔名
+    const categoryFilename = buildPrefixedFilename(inputFilename, categoryLanguage);
+    if (!categoryFilename) {
+        alert('檔名格式不正確，請重新輸入！');
         return;
     }
     

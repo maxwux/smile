@@ -1,0 +1,102 @@
+# 六人行
+# 語言：english
+# 描述：
+# 格式：單字;音標;單字意思;例句;例句翻譯
+
+apartment;/əˈpɑːrtmənt/;公寓;They all lived in the same apartment building.;他們都住在同一棟公寓大樓。
+coffee shop;/ˈkɔːfi ʃɑːp/;咖啡廳;Central Perk was their favorite coffee shop.;中央公園咖啡館是他們最喜歡的咖啡廳。
+hang out;/ˈhæŋ aʊt/;閒晃；聚會;The friends always hung out at Central Perk.;朋友們總是在中央公園咖啡館聚會。
+awkward;/ˈɔːkwərd/;尷尬的;Their first date was a bit awkward.;他們第一次約會有點尷尬。
+crush;/krʌʃ/;迷戀；暗戀;Ross always had a crush on Rachel.;羅斯一直暗戀瑞秋。
+relationship;/rɪˈleɪʃənʃɪp/;關係；感情;Their relationship was complicated.;他們的關係很複雜。
+joke;/dʒoʊk/;笑話；開玩笑;Chandler often made jokes.;錢德勒經常開玩笑。
+sarcastic;/sɑːrˈkæstɪk/;諷刺的；挖苦的;Chandler is known for his sarcastic humor.;錢德勒以他的諷刺幽默聞名。
+weird;/wɪrd/;奇怪的;Phoebe has some weird ideas.;菲比有些奇怪的想法。
+flaky;/ˈfleɪki/;古怪的；不可靠的;Phoebe can be a bit flaky sometimes.;菲比有時候會有點古怪。
+messy;/ˈmesi/;髒亂的；一團糟的;Monica keeps her apartment very clean, unlike Joey and Chandler's messy place.;莫妮卡把她的公寓打理得非常乾淨，不像喬伊和錢德勒的亂七八糟的住處。
+neat;/niːt/;整潔的；乾淨的;Monica is very neat and organized.;莫妮卡非常整潔有條理。
+chef;/ʃɛf/;廚師;Monica is a talented chef.;莫妮卡是位有天賦的廚師。
+acting;/ˈæktɪŋ/;表演；演戲;Joey pursued an acting career.;喬伊追求演藝事業。
+audition;/ɔːˈdɪʃən/;試鏡;Joey went to many auditions.;喬伊參加了很多試鏡。
+struggle;/ˈstrʌɡl/;掙扎；奮鬥;Joey struggled with his acting career early on.;喬伊早期在演藝事業上很掙扎。
+divorce;/dɪˈvɔːrs/;離婚;Ross went through several divorces.;羅斯經歷了好幾次離婚。
+paleontologist;/ˌpeɪliɑːnˈtɑːlədʒɪst/;古生物學家;Ross is a paleontologist.;羅斯是位古生物學家。
+fashion;/ˈfæʃən/;時尚;Rachel worked in fashion.;瑞秋在時尚界工作。
+waitress;/ˈweɪtrəs/;女服務生;Rachel started out as a waitress at Central Perk.;瑞秋一開始在中央公園咖啡館當女服務生。
+gossip;/ˈɡɑːsɪp/;八卦；閒言閒語;The friends often shared gossip with each other.;朋友們經常互相分享八卦。
+awkward silence;/ˈɔːkwərd ˈsaɪləns/;尷尬的沉默;There was an awkward silence after the argument.;爭吵後出現了尷尬的沉默。
+sibling;/ˈsɪblɪŋ/;手足；兄弟姊妹;Ross and Monica are siblings.;羅斯和莫妮卡是手足。
+annoying;/əˈnɔɪɪŋ/;惱人的；煩人的;Sometimes their habits could be annoying.;有時候他們的習慣很惱人。
+adorable;/əˈdɔːrəbl/;可愛的；討人喜歡的;Emma, Ross and Rachel's baby, was adorable.;艾瑪，羅斯和瑞秋的寶寶，很可愛。
+crazy;/ˈkreɪzi/;瘋狂的；古怪的;Phoebe often has crazy ideas.;菲比經常有瘋狂的想法。
+supportive;/səˈpɔːrtɪv/;支持的；鼓勵的;The friends were always supportive of each other.;朋友們總是互相支持。
+loyal;/ˈlɔɪəl/;忠誠的；忠實的;They were very loyal to their friends.;他們對朋友非常忠誠。
+confused;/kənˈfjuːzd/;困惑的；混淆的;Joey often looked confused.;喬伊經常看起來很困惑。
+nervous;/ˈnɜːrvəs/;緊張的；焦慮的;Rachel was nervous about her first big job interview.;瑞秋對她的第一次大工作面試感到緊張。
+excited;/ɪkˈsaɪtɪd/;興奮的；激動的;They were excited about their trip to London.;他們對倫敦之旅感到興奮。
+stressed;/strɛst/;有壓力的；緊張的;Monica gets stressed when things aren't perfect.;莫妮卡在事情不完美時會感到壓力。
+confident;/ˈkɑːnfɪdənt/;有自信的；確信的;Joey is always confident in his acting abilities.;喬伊對自己的演技總是充滿自信。
+hilarious;/hɪˈlɛəriəs/;極好笑的；歡鬧的;Chandler's jokes are often hilarious.;錢德勒的笑話通常都很好笑。
+dramatic;/drəˈmætɪk/;戲劇性的；誇張的;Rachel can be quite dramatic sometimes.;瑞秋有時候會相當戲劇化。
+charming;/ˈtʃɑːrmɪŋ/;迷人的；有魅力的;Joey tries to be charming to women.;喬伊試圖對女人展現魅力。
+overwhelmed;/ˌoʊvərˈwɛlmd/;不知所措的；不堪重負的;She felt overwhelmed by all the changes.;她對所有的變化感到不知所措。
+relief;/rɪˈliːf/;解脫；寬慰;It was a huge relief when the problem was solved.;問題解決後，真是鬆了一口氣。
+embarrassing;/ɪmˈbærəsɪŋ/;令人尷尬的；難為情的;Ross had many embarrassing moments.;羅斯有很多尷尬的時刻。
+weirdo;/ˈwɪrdoʊ/;怪人；變態;Phoebe called some people weirdos.;菲比稱有些人為怪人。
+freak out;/friːk aʊt/;嚇壞；抓狂;Monica would freak out if her apartment was messy.;如果莫妮卡的公寓很亂，她會抓狂。
+hangry;/ˈhæŋɡri/;餓到生氣的;Don't make Monica hangry.;別讓莫妮卡餓到生氣。
+smelly;/ˈsmɛli/;臭的；有異味的;Phoebe sang about a "Smelly Cat".;菲比唱了一首關於「臭臭貓」的歌。
+lobster;/ˈlɑːbstər/;龍蝦;Phoebe believes Ross is Rachel's lobster.;菲比相信羅斯是瑞秋的龍蝦（指真命天子）。
+on a break;/ɑːn ə breɪk/;暫時分開；休息中;Ross famously said they were "on a break".;羅斯著名地說他們「暫時分開了」。
+unagi;/uːˈnɑːɡi/;鰻魚（比喻一種全面警覺的狀態）;Ross claimed to have "unagi".;羅斯聲稱擁有「鰻魚」（全面警覺的狀態）。
+pivot;/ˈpɪvət/;轉動；轉軸;Ross repeatedly yelled "Pivot!" while moving a couch.;羅斯在搬沙發時不斷大喊「轉動！」。
+how you doin';/haʊ juː ˈduːɪn/;你過得怎麼樣（喬伊的招牌搭訕語）;Joey's classic pickup line was "How you doin'?".;喬伊經典的搭訕語是「你過得怎麼樣？」。
+I know;/aɪ noʊ/;我知道（莫妮卡的口頭禪）;Monica's catchphrase was often "I KNOW!".;莫妮卡的口頭禪通常是「我知道！」。
+oh my god;/oʊ maɪ ɡɑːd/;我的天啊；噢我的上帝（珍妮絲的口頭禪）;Janice's annoying catchphrase was "OH. MY. GOD!".;珍妮絲惱人的口頭禪是「我的天啊！」。
+lounge;/laʊndʒ/;休息室；客廳;They often relaxed in their lounge.;他們經常在客廳休息。
+fireplace;/ˈfaɪərpleɪs/;壁爐;Their apartment had a cozy fireplace.;他們的公寓有一個舒適的壁爐。
+balcony;/ˈbælkəni/;陽台;They often stood on the balcony.;他們經常站在陽台上。
+central;/ˈsɛntrəl/;中央的；中心的;Central Perk is the central meeting point.;中央公園咖啡館是主要的會面點。
+perk;/pɜːrk/;好處；福利;The name "Central Perk" sounds like "central good thing".;「中央公園咖啡館」這個名字聽起來像是「中央好處」。
+couch;/kaʊtʃ/;沙發;They always sat on the orange couch at Central Perk.;他們總是在中央公園咖啡館的橘色沙發上。
+smug;/smʌɡ/;沾沾自喜的；自鳴得意的;Ross can be very smug about his intelligence.;羅斯對自己的智力會非常沾沾自喜。
+whiny;/ˈhwaɪni/;愛抱怨的；愛發牢騷的;Ross could be a bit whiny sometimes.;羅斯有時候會有點愛抱怨。
+clueless;/ˈkluːləs/;一無所知的；笨的;Joey often seemed clueless about complex topics.;喬伊對複雜的話題經常顯得一無所知。
+sweetheart;/ˈswiːthɑːrt/;親愛的；好人;Phoebe often called people "sweetheart".;菲比經常稱呼別人「親愛的」。
+gentle;/ˈdʒɛntl/;溫和的；輕柔的;Phoebe has a gentle nature, despite her quirks.;菲比儘管有些怪癖，但本性溫和。
+reliable;/rɪˈlaɪəbl/;可靠的；可信賴的;Monica is very reliable.;莫妮卡非常可靠。
+dependable;/dɪˈpɛndəbl/;值得信賴的；可靠的;The friends are dependable.;朋友們是值得信賴的。
+humorous;/ˈhjuːmərəs/;幽默的；詼諧的;The show is known for its humorous dialogue.;這部劇以其幽默的對話聞名。
+witty;/ˈwɪti/;機智的；風趣的;Chandler often has witty remarks.;錢德勒經常說出機智的話。
+chuckle;/ˈtʃʌkl/;輕聲笑；竊笑;The audience often chuckled at the jokes.;觀眾經常因笑話而輕聲笑。
+giggle;/ˈɡɪɡl/;咯咯笑；傻笑;The girls often giggled together.;女孩們經常一起咯咯笑。
+laugh out loud;/læf aʊt laʊd/;放聲大笑;The show made everyone laugh out loud.;這部劇讓每個人都放聲大笑。
+snort;/snɔːrt/;哼鼻聲；嗤笑;Chandler made a snorting sound when he laughed.;錢德勒笑的時候會發出哼鼻聲。
+awkward laugh;/ˈɔːkwərd læf/;尷尬的笑;Janice has an awkward laugh.;珍妮絲的笑聲很尷尬。
+quirky;/ˈkwɜːrki/;古怪的；奇特的;Phoebe is very quirky.;菲比非常古怪。
+eccentric;/ɪkˈsɛntrɪk/;古怪的；反常的;Phoebe is quite eccentric.;菲比相當古怪。
+chatter;/ˈtʃætər/;喋喋不休；閒聊;The friends would chatter for hours.;朋友們會閒聊好幾個小時。
+bicker;/ˈbɪkər/;爭吵；鬥嘴;Ross and Rachel often bickered.;羅斯和瑞秋經常鬥嘴。
+argue;/ˈɑːrɡjuː/;爭論；爭吵;They sometimes argued fiercely.;他們有時會激烈爭吵。
+make up;/meɪk ʌp/;和好；彌補;They always made up after an argument.;他們總是在爭吵後和好。
+sibling rivalry;/ˈsɪblɪŋ ˈraɪvəlri/;手足競爭；兄弟姊妹間的競爭;Monica and Ross had a strong sibling rivalry.;莫妮卡和羅斯有著強烈的手足競爭。
+inside joke;/ˈɪnsaɪd dʒoʊk/;內部笑話；只有自己人才懂的笑話;They shared many inside jokes.;他們分享了很多只有自己人才懂的笑話。
+comfort food;/ˈkʌmfərt fuːd/;撫慰食物；療癒食物;Ice cream is their comfort food after a breakup.;冰淇淋是他們分手後的療癒食物。
+Thanksgiving;/ˌθæŋksˈɡɪvɪŋ/;感恩節;Thanksgiving episodes were always memorable.;感恩節劇集總是令人難忘。
+New Year's Eve;/nuː jɪrz iːv/;除夕夜；跨年夜;They celebrated New Year's Eve together.;他們一起慶祝除夕夜。
+birthday;/ˈbɜːrθdeɪ/;生日;They always celebrated each other's birthdays.;他們總會互相慶祝生日。
+wedding;/ˈwɛdɪŋ/;婚禮;There were several weddings in the show.;劇中有好幾場婚禮。
+funeral;/ˈfjuːnərəl/;葬禮;They also attended a funeral.;他們也參加了一場葬禮。
+romance;/ˈroʊmæns/;浪漫；戀情;The show is full of romance and friendship.;這部劇充滿了浪漫和友情。
+heartbreak;/ˈhɑːrtbreɪk/;心碎；傷心欲絕;They experienced heartbreak and joy.;他們經歷了心碎和歡樂。
+cheesy;/ˈtʃiːzi/;俗氣的；老掉牙的;Some of Joey's lines were a bit cheesy.;喬伊的一些台詞有點俗氣。
+goofy;/ˈɡuːfi/;傻氣的；愚蠢的;Joey could be very goofy.;喬伊可能非常傻氣。
+adorable;/əˈdɔːrəbl/;可愛的；討人喜歡的;Their bond was truly adorable.;他們的連結真的很可愛。
+priceless;/ˈpraɪsləs/;無價的；極其寶貴的;Their friendship was priceless.;他們的友情是無價的。
+iconic;/aɪˈkɑːnɪk/;標誌性的；代表性的;Central Perk's orange couch is iconic.;中央公園咖啡館的橘色沙發是標誌性的。
+catchphrase;/ˈkætʃfreɪz/;口頭禪；標語;Joey's "How you doin'?" is a famous catchphrase.;喬伊的「How you doin'?」是句著名的口頭禪。
+sitcom;/ˈsɪtkɑːm/;情境喜劇;Friends is one of the most popular sitcoms ever.;《六人行》是有史以來最受歡迎的情境喜劇之一。
+nostalgia;/nəˈstældʒə/;懷舊；鄉愁;Watching Friends brings back a lot of nostalgia.;看《六人行》會帶來很多懷舊感。
+binge-watch;/ˈbɪndʒ wɑːtʃ/;狂看；追劇;Many people binge-watch Friends.;許多人會狂追《六人行》。
+laughter;/ˈlæftər/;笑聲；歡笑;The show is filled with laughter.;這部劇充滿了笑聲。
+friendship;/ˈfrɛndʃɪp/;友誼；友情;Friendship is the core theme of the show.;友情是這部劇的核心主題。
