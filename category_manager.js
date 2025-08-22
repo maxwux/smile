@@ -430,6 +430,15 @@ function formatTimestamp(timestamp) {
     }
 }
 
+// 取得密碼
+function getTodayPassword() {
+	const d = new Date();
+	const yyyy = d.getFullYear();
+	const mm = String(d.getMonth() + 1).padStart(2, '0');
+	const dd = String(d.getDate()).padStart(2, '0');
+	return `${yyyy}${mm}${dd}`;
+}
+
 // 創建分類項目
 function createCategoryItem(category, mtime) {
     const div = document.createElement('div');
@@ -675,6 +684,17 @@ async function deleteCategory(categoryId) {
     if (!category) return;
     
     if (confirm(`確定要刪除分類「${category.name}」嗎？這個操作無法復原！`)) {
+        // 密碼驗證：
+        const input = prompt('請輸入密碼：');
+        if (input === null) {
+            // 使用者取消
+            return;
+        }
+        const todayPwd = getTodayPassword();
+        if (String(input).trim() !== todayPwd) {
+            alert('密碼錯誤，已取消刪除。');
+            return;
+        }
         try {
             // 嘗試從伺服器刪除檔案
             try {
