@@ -1,0 +1,257 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>smile - 多語言學習網頁</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- 資料讀取器必須在其他 JavaScript 檔案之前載入 -->
+    <script src="data_loader.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🌍 smile - 多語言學習網頁</h1>
+        <p>韓語、英語、日語一站式學習平台</p>
+    </header>
+
+    <nav class="main-tabs">
+        <button class="main-tab-btn active" data-tab="korean">🇰🇷 韓語學習</button>
+        <button class="main-tab-btn" data-tab="english">🇺🇸 英語學習</button>
+        <button class="main-tab-btn" data-tab="japanese">🇯🇵 日語學習</button>
+        <button class="main-tab-btn" data-tab="manage-categories">⚙️ 管理分類</button>
+    </nav>
+
+
+
+    <!-- 韓語學習區塊 -->
+    <div id="korean" class="tab-content active">
+        <div class="language-tabs">
+            <button class="lang-tab-btn" data-lang="hangeul">韓語四十音</button>
+            <button class="lang-tab-btn active" data-lang="vocabulary">韓語單字</button>
+        </div>
+
+        <!-- 韓語四十音區塊 -->
+        <div id="hangeul" class="lang-content">
+            <div class="controls">
+                <button id="shuffle-hangeul">🔀 隨機排列</button>
+                <button id="reset-hangeul">🔄 重新開始</button>
+            </div>
+            <div class="flashcard-container" id="hangeul-container">
+                <!-- 韓語四十音卡片會在這裡動態生成 -->
+            </div>
+        </div>
+
+        <!-- 韓語單字區塊 -->
+        <div id="vocabulary" class="lang-content active">
+            <div class="vocabulary-categories">
+                <h3>📚 選擇單字分類</h3>
+                <div class="category-buttons">
+                    <button class="korean-category-btn active" data-category="baseball">⚾ 棒球用語</button>
+                    <button class="korean-category-btn" data-category="cheerleading">🎉 啦啦隊用語</button>
+                    <button class="korean-category-btn" data-category="movie_quotes">🎬 電影台詞用語</button>
+                </div>
+            </div>
+            
+            <!-- 韓語單字顯示區塊 -->
+            <div id="korean-vocabulary-display" class="vocabulary-display">
+                <div class="controls">
+                    <button id="shuffle-vocab">🔀 隨機排列</button>
+                    <button id="reset-vocab">🔄 重新開始</button>
+                    <button id="show-answer-korean">👁️ 顯示答案</button>
+                </div>
+                <div class="flashcard-container" id="vocabulary-container">
+                    <!-- 韓語單字卡片會在這裡動態生成 -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 英語學習區塊 -->
+    <div id="english" class="tab-content">
+                  <div class="language-tabs">
+              <button class="lang-tab-btn active" data-lang="vocabulary-en">英語單字</button>
+          </div>
+
+          <!-- 英語單字分類選擇區塊 -->
+          <div id="vocabulary-en" class="lang-content active">
+              <div class="vocabulary-categories">
+                  <h3>📚 選擇單字分類</h3>
+                  <div class="category-buttons">
+                      <button class="english-category-btn active" data-category="news">📰 新聞用語</button>
+                      <button class="english-category-btn" data-category="american-comics">🦸‍♂️ 美國漫畫用語</button>
+                      <button class="english-category-btn" data-category="hollywood">🎬 好萊塢電影台詞</button>
+                      <button class="english-category-btn" data-category="entertainment">🎭 演藝新聞用語</button>
+                  </div>
+
+              </div>
+              
+              <!-- 英語單字顯示區塊 -->
+              <div id="english-vocabulary-display" class="vocabulary-display">
+                  <div class="controls">
+                      <button id="shuffle-vocab-en">🔀 隨機排列</button>
+                      <button id="reset-vocab-en">🔄 重新開始</button>
+                      <button id="show-answer-english">👁️ 顯示答案</button>
+                  </div>
+                  <div class="flashcard-container" id="vocabulary-en-container">
+                      <!-- 英語單字卡片會在這裡動態生成 -->
+                  </div>
+              </div>
+          </div>
+
+
+    </div>
+
+    <!-- 日語學習區塊 -->
+    <div id="japanese" class="tab-content">
+        <div class="language-tabs">
+            <button class="lang-tab-btn" data-lang="hiragana">平假名</button>
+            <button class="lang-tab-btn" data-lang="katakana">片假名</button>
+            <button class="lang-tab-btn active" data-lang="vocabulary-jp">日語單字</button>
+
+        </div>
+
+        <!-- 平假名區塊 -->
+        <div id="hiragana" class="lang-content">
+            <div class="controls">
+                <button id="shuffle-hiragana">🔀 隨機排列</button>
+                <button id="reset-hiragana">🔄 重新開始</button>
+            </div>
+            <div class="flashcard-container" id="hiragana-container">
+                <!-- 平假名卡片會在這裡動態生成 -->
+            </div>
+        </div>
+
+        <!-- 片假名區塊 -->
+        <div id="katakana" class="lang-content">
+            <div class="controls">
+                <button id="shuffle-katakana">🔀 隨機排列</button>
+                <button id="reset-katakana">🔄 重新開始</button>
+            </div>
+            <div class="flashcard-container" id="katakana-container">
+                <!-- 片假名卡片會在這裡動態生成 -->
+            </div>
+        </div>
+
+        <!-- 日語單字區塊 -->
+        <div id="vocabulary-jp" class="lang-content active">
+            <!-- 分類選擇介面 -->
+            <div class="vocabulary-categories">
+                <h3>📚 選擇日語單字分類</h3>
+                <div class="category-buttons">
+                    <button class="category-btn active" data-category="news">📰 新聞用語</button>
+                    <button class="category-btn" data-category="anime">🎬 動漫用語</button>
+                    <button class="category-btn" data-category="movie">🎭 日本電影台詞</button>
+                    <button class="category-btn" data-category="entertainment">🌟 演藝新聞用語</button>
+                    <button class="category-btn" data-category="tv-media">📺 電視與媒體</button>
+                    <button class="category-btn" data-category="music-concert">🎵 音樂與演唱會</button>
+                    <button class="category-btn" data-category="fashion-beauty">👗 時尚與美容</button>
+                </div>
+            </div>
+            
+            <!-- 單字顯示介面 -->
+            <div id="japanese-vocabulary-display" class="vocabulary-display">
+                <div class="controls">
+                    <button id="shuffle-japanese">🔀 隨機排列</button>
+                    <button id="reset-japanese">🔄 重新開始</button>
+                    <button id="show-answer-japanese">👁️ 顯示答案</button>
+                </div>
+
+                <div class="flashcard-container" id="vocabulary-jp-container">
+                    <!-- 日語單字卡片會在這裡動態生成 -->
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- 管理分類區塊 -->
+    <div id="manage-categories" class="tab-content">
+        <div class="category-management">
+            <h2>📚 分類管理</h2>
+            
+            <!-- 新增分類表單 -->
+            <div class="add-category-form">
+                <h3>➕ 新增分類</h3>
+                <form id="new-category-form">
+                    <div class="form-group">
+                        <label for="category-name">分類中文名稱：</label>
+                        <input type="text" id="category-name" name="category-name" required placeholder="例如：韓語棒球用語">
+                    </div>
+                    <div class="form-group">
+                        <label for="category-filename">分類檔案英文名稱：</label>
+                        <input type="text" id="category-filename" name="category-filename" required placeholder="例如：korean_baseball">
+                    </div>
+                    <div class="form-group">
+                        <label for="category-language">語言：</label>
+                        <select id="category-language" name="category-language" required>
+                            <option value="">請選擇語言</option>
+                            <option value="korean">韓語</option>
+                            <option value="english">英語</option>
+                            <option value="japanese">日語</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="category-description">分類描述：</label>
+                        <textarea id="category-description" name="category-description" placeholder="例如：包含棒球相關的韓語單字和例句"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">新增分類</button>
+                </form>
+            </div>
+
+            <!-- 現有分類列表 -->
+            <div class="existing-categories">
+                <h3>📋 現有分類</h3>
+                <div id="categories-list">
+                    <!-- 分類列表會在這裡動態生成 -->
+                </div>
+            </div>
+
+            <!-- 分類編輯器 -->
+            <div class="category-editor" id="category-editor" style="display: none;">
+                <h3>✏️ 編輯分類：<span id="editing-category-name"></span></h3>
+                <div class="editor-controls">
+                    <button id="add-word-btn" class="btn-secondary">➕ 新增單字</button>
+                    <button id="import-txt-btn" class="btn-secondary">📁 匯入TXT</button>
+                    <button id="export-txt-btn" class="btn-secondary">💾 匯出TXT</button>
+                    <button id="save-category-btn" class="btn-primary">💾 儲存分類</button>
+                    <button id="cancel-edit-btn" class="btn-secondary">❌ 取消編輯</button>
+                </div>
+                <div class="words-list" id="words-list">
+                    <!-- 單字列表會在這裡動態生成 -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- TXT 檔案讀取器 - 必須在主要邏輯之前載入 -->
+    <script src="txt_loader.js"></script>
+    <!-- 主要邏輯檔案 - 必須最先載入 -->
+    <script src="main.js"></script>
+    <!-- 韓語學習檔案 -->
+    <script src="korean.js"></script>
+    <!-- 韓語單字分類檔案 -->
+    <script src="korean_baseball.js"></script>
+    <script src="korean_cheerleading.js"></script>
+    <script src="korean_movie_quotes.js"></script>
+    <!-- 英語單字分類檔案 -->
+    <script src="english_news.js"></script>
+    <script src="english_american_comics.js"></script>
+    <script src="english_hollywood.js"></script>
+    <script src="english_entertainment.js"></script>
+    <!-- 日語單字分類檔案 -->
+    <script src="japanese_news.js"></script>
+    <script src="japanese_anime.js"></script>
+    <script src="japanese_movie.js"></script>
+    <script src="japanese_entertainment.js"></script>
+    <script src="japanese.js"></script>
+    <!-- 分類管理器 -->
+    <script src="category_manager.js"></script>
+</body>
+</html>

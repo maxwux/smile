@@ -1,0 +1,15 @@
+# 追愛總動員
+# 語言：english
+# 描述：
+# 格式：單字;音標;單字意思;例句;例句翻譯
+
+legendary;/ˌlɛdʒənˈdɛri/;傳奇的;Barney always tried to make everything legendary.;Barney 總是努力讓一切變得傳奇。
+awesome;/ˈɔːsəm/;極好的，棒呆了;Ted found his future wife to be truly awesome.;Ted 覺得他未來的妻子真是棒呆了。
+suit;/suːt/;西裝;Barney insisted on wearing a suit every day.;Barney 堅持每天都穿西裝。
+bro;/broʊ/;兄弟（非正式稱呼）;The Bro Code was a set of rules for male friendship.;「兄弟守則」是一套關於男性友誼的規則。
+destiny;/ˈdɛstɪni/;命運;Ted believed in destiny when it came to finding The Mother.;Ted 在尋找媽媽這件事上相信命運。
+intervention;/ˌɪntərˈvɛnʃən/;干預；介入;The gang held several interventions for each other.;這群朋友互相舉行了好幾次干預。
+playbook;/ˈpleɪbʊk/;戰術手冊；劇本;Barney’s Playbook contained many strategies for dating.;Barney 的戰術手冊裡包含了許多約會策略。
+slap;/slæp/;摑掌；巴掌;The Slap Bet was a long-running joke in the series.;摑掌賭約是劇中一個長期的笑點。
+mother;/ˈmʌðər/;母親；媽媽;The entire show revolved around how Ted met the mother.;整部劇都圍繞著Ted如何遇見那位媽媽展開。
+narrator;/ˈnæreɪtər/;旁白；敘述者;Future Ted served as the narrator of the story.;未來的Ted擔任了故事的旁白。

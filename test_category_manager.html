@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分類管理功能測試</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="category-management">
+        <h2>📚 分類管理功能測試</h2>
+        
+        <!-- 新增分類表單 -->
+        <div class="add-category-form">
+            <h3>➕ 新增分類</h3>
+            <form id="new-category-form">
+                <div class="form-group">
+                    <label for="category-name">分類中文名稱：</label>
+                    <input type="text" id="category-name" name="category-name" required placeholder="例如：韓語棒球用語">
+                </div>
+                <div class="form-group">
+                    <label for="category-filename">分類檔案英文名稱：</label>
+                    <input type="text" id="category-filename" name="category-filename" required placeholder="例如：korean_baseball">
+                </div>
+                <div class="form-group">
+                    <label for="category-language">語言：</label>
+                    <select id="category-language" name="category-language" required>
+                        <option value="">請選擇語言</option>
+                        <option value="korean">韓語</option>
+                        <option value="english">英語</option>
+                        <option value="japanese">日語</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="category-description">分類描述：</label>
+                    <textarea id="category-description" name="category-description" placeholder="例如：包含棒球相關的韓語單字和例句"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">新增分類</button>
+            </form>
+        </div>
+
+        <!-- 現有分類列表 -->
+        <div class="existing-categories">
+            <h3>📋 現有分類</h3>
+            <div id="categories-list">
+                <!-- 分類列表會在這裡動態生成 -->
+            </div>
+        </div>
+
+        <!-- 分類編輯器 -->
+        <div class="category-editor" id="category-editor" style="display: none;">
+            <h3>✏️ 編輯分類：<span id="editing-category-name"></span></h3>
+            <div class="editor-controls">
+                <button id="add-word-btn" class="btn-secondary">➕ 新增單字</button>
+                <button id="import-txt-btn" class="btn-secondary">📁 匯入TXT</button>
+                <button id="export-txt-btn" class="btn-secondary">💾 匯出TXT</button>
+                <button id="save-category-btn" class="btn-primary">💾 儲存分類</button>
+                <button id="cancel-edit-btn" class="btn-secondary">❌ 取消編輯</button>
+            </div>
+            <div class="words-list" id="words-list">
+                <!-- 單字列表會在這裡動態生成 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="category_manager.js"></script>
+</body>
+</html>

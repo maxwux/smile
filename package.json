@@ -1,0 +1,27 @@
+{
+  "name": "smile",
+  "version": "1.0.0",
+  "description": "多語言學習網頁應用程式",
+  "main": "start_server.js",
+  "scripts": {
+    "start": "node start_server.js",
+    "dev": "npx http-server -p 8000 -c-1",
+    "python": "python -m http.server 8000",
+    "python3": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "korean",
+    "japanese",
+    "english",
+    "learning",
+    "flashcards"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

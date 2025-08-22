@@ -1,0 +1,31 @@
+單字分類檔案總結
+這個檔案列出了所有已創建的單字分類 txt 檔案，方便你管理和編輯
+
+英語分類檔案：
+1. english_news.txt - 英語新聞用語 (10個單字)
+2. english_american_comics.txt - 英語美國漫畫用語 (20個單字)
+3. english_entertainment.txt - 英語演藝新聞用語 (20個單字)
+4. english_hollywood.txt - 英語好萊塢電影台詞 (20個單字)
+
+日語分類檔案：
+1. japanese_anime.txt - 日語動漫用語 (20個單字)
+2. japanese_entertainment.txt - 日語演藝新聞用語 (20個單字)
+3. japanese_movie.txt - 日語電影用語 (20個單字)
+4. japanese_news.txt - 日語新聞用語 (20個單字)
+5. japanese_tv_media.txt - 日語電視與媒體用語 (20個單字)
+6. japanese_music_concert.txt - 日語音樂與演唱會用語 (20個單字)
+7. japanese_fashion_beauty.txt - 日語時尚與美容用語 (20個單字)
+
+檔案格式說明：
+- 每個檔案都使用分號分隔格式
+- 包含標題行，說明各欄位的內容
+- 英語檔案格式：單字,音標,翻譯,例句,例句翻譯
+- 日語檔案格式：日語,羅馬拼音,翻譯,例句,例句翻譯
+
+使用建議：
+1. 你可以用 Excel 或 Google Sheets 開啟這些 txt 檔案
+2. 選擇分號分隔符號，就能正確顯示表格格式
+3. 每個分類都可以獨立編輯，不會互相影響
+4. 編輯完成後可以重新匯入到你的學習應用程式中
+
+總計：11個分類檔案，約220個單字

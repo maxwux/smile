@@ -1,0 +1,24 @@
+英語演藝新聞用語單字資料
+這個檔案包含演藝新聞相關的英語單字，用於多語言學習應用程式
+
+單字,音標,翻譯,例句,例句翻譯
+celebrity;/sɪˈlebrəti/;名人;Celebrity gossip sells magazines.;名人八卦能賣出雜誌。
+scandal;/ˈskændl/;醜聞;The celebrity scandal shocked fans.;名人醜聞震驚了粉絲。
+relationship;/rɪˈleɪʃnʃɪp/;戀情;Their relationship made headlines.;他們的戀情成為頭條新聞。
+breakup;/ˈbreɪkʌp/;分手;The breakup was amicable.;分手很友善。
+engagement;/ɪnˈɡeɪdʒmənt/;訂婚;Celebrity engagement was announced.;名人訂婚已宣布。
+wedding;/ˈwedɪŋ/;婚禮;The royal wedding was beautiful.;皇家婚禮很美麗。
+paparazzi;/ˌpæpəˈrætsi/;狗仔隊;Paparazzi followed the celebrity.;狗仔隊跟蹤名人。
+red carpet;/red ˈkɑːpɪt/;紅毯;Celebrities walked the red carpet.;名人走紅毯。
+gossip;/ˈɡɒsɪp/;八卦;Celebrity gossip is popular.;名人八卦很受歡迎。
+rumor;/ˈruːmə/;謠言;The rumor spread quickly.;謠言傳播得很快。
+interview;/ˈɪntəvjuː/;採訪;The celebrity gave an interview.;名人接受了採訪。
+publicity;/pʌbˈlɪsəti/;宣傳;Good publicity helps careers.;好的宣傳有助於事業。
+fan club;/fæn klʌb/;粉絲俱樂部;She joined the fan club.;她加入了粉絲俱樂部。
+autograph;/ˈɔːtəɡrɑːf/;簽名;Fans asked for autographs.;粉絲要求簽名。
+photo op;/ˈfəʊtəʊ ɒp/;拍照機會;Celebrities love photo ops.;名人喜歡拍照機會。
+tabloid;/ˈtæblɔɪd/;小報;Tabloids love celebrity news.;小報喜歡名人新聞。
+reality show;/rɪˈæləti ʃəʊ/;實境秀;Reality shows are popular.;實境秀很受歡迎。
+talk show;/tɔːk ʃəʊ/;脫口秀;She appeared on a talk show.;她出現在脫口秀上。
+award show;/əˈwɔːd ʃəʊ/;頒獎典禮;The award show was televised.;頒獎典禮有電視轉播。
+celebrity couple;/sɪˈlebrəti ˈkʌpl/;名人情侶;They are a famous celebrity couple.;他們是著名的名人情侶。

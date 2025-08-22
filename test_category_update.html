@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試分類按鈕更新</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .test-section {
+            border: 1px solid #ccc;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .category-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 10px 0;
+        }
+        .korean-category-btn, .english-category-btn, .category-btn {
+            padding: 8px 16px;
+            border: 1px solid #007bff;
+            background: white;
+            color: #007bff;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .korean-category-btn.active, .english-category-btn.active, .category-btn.active {
+            background: #007bff;
+            color: white;
+        }
+        .form-group {
+            margin: 10px 0;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+        }
+        input, select, textarea {
+            padding: 5px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #218838;
+        }
+        .categories-list {
+            margin: 20px 0;
+        }
+        .category-item {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 測試分類按鈕動態更新功能</h1>
+    
+    <div class="test-section">
+        <h2>🇰🇷 韓語分類按鈕</h2>
+        <div class="category-buttons" id="korean-categories">
+            <button class="korean-category-btn active" data-category="baseball">⚾ 棒球用語</button>
+            <button class="korean-category-btn" data-category="cheerleading">🎉 啦啦隊用語</button>
+            <button class="korean-category-btn" data-category="movie_quotes">🎬 電影台詞用語</button>
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2>🇺🇸 英語分類按鈕</h2>
+        <div class="category-buttons" id="english-categories">
+            <button class="english-category-btn active" data-category="news">📰 新聞用語</button>
+            <button class="english-category-btn" data-category="american-comics">🦸‍♂️ 美國漫畫用語</button>
+            <button class="english-category-btn" data-category="hollywood">🎬 好萊塢電影台詞</button>
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2>🇯🇵 日語分類按鈕</h2>
+        <div class="category-buttons" id="japanese-categories">
+            <button class="category-btn active" data-category="anime">🎬 動漫用語</button>
+            <button class="category-btn" data-category="movie">🎭 日本電影台詞</button>
+            <button class="category-btn" data-category="news">📰 新聞用語</button>
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2>➕ 新增分類測試</h2>
+        <form id="test-category-form">
+            <div class="form-group">
+                <label>分類名稱：</label>
+                <input type="text" id="test-category-name" placeholder="例如：咖啡王子一號店" required>
+            </div>
+            <div class="form-group">
+                <label>檔案名稱：</label>
+                <input type="text" id="test-category-filename" placeholder="例如：coffee_prince" required>
+            </div>
+            <div class="form-group">
+                <label>語言：</label>
+                <select id="test-category-language" required>
+                    <option value="">請選擇語言</option>
+                    <option value="korean">韓語</option>
+                    <option value="english">英語</option>
+                    <option value="japanese">日語</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>描述：</label>
+                <textarea id="test-category-description" placeholder="分類描述"></textarea>
+            </div>
+            <button type="submit">新增測試分類</button>
+        </form>
+    </div>
+    
+    <div class="test-section">
+        <h2>📋 當前分類列表</h2>
+        <div id="test-categories-list" class="categories-list">
+            <!-- 分類列表會在這裡顯示 -->
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2>🔄 測試按鈕</h2>
+        <button onclick="testUpdateAllButtons()">更新所有分類按鈕</button>
+        <button onclick="testUpdateKoreanButtons()">更新韓語分類按鈕</button>
+        <button onclick="testUpdateEnglishButtons()">更新英語分類按鈕</button>
+        <button onclick="testUpdateJapaneseButtons()">更新日語分類按鈕</button>
+        <button onclick="clearTestCategories()">清空測試分類</button>
+    </div>
+
+    <script>
+        // 模擬分類資料
+        let testCategories = [
+            {
+                id: 'baseball',
+                name: '韓語棒球用語',
+                filename: 'baseball',
+                language: 'korean',
+                description: '包含棒球相關的韓語單字和例句',
+                words: []
+            },
+            {
+                id: 'cheerleading',
+                name: '韓語啦啦隊用語',
+                filename: 'cheerleading',
+                language: 'korean',
+                description: '包含啦啦隊相關的韓語單字和例句',
+                words: []
+            },
+            {
+                id: 'movie_quotes',
+                name: '韓語電影台詞用語',
+                filename: 'movie_quotes',
+                language: 'korean',
+                description: '包含電影台詞相關的韓語單字和例句',
+                words: []
+            },
+            {
+                id: 'news',
+                name: '英語新聞用語',
+                filename: 'news',
+                language: 'english',
+                description: '包含新聞相關的英語單字和例句',
+                words: []
+            },
+            {
+                id: 'american-comics',
+                name: '英語美國漫畫用語',
+                filename: 'american-comics',
+                language: 'english',
+                description: '包含美國漫畫相關的英語單字和例句',
+                words: []
+            },
+            {
+                id: 'hollywood',
+                name: '英語好萊塢電影台詞',
+                filename: 'hollywood',
+                language: 'english',
+                description: '包含好萊塢電影台詞相關的英語單字和例句',
+                words: []
+            },
+            {
+                id: 'anime',
+                name: '日語動漫用語',
+                filename: 'anime',
+                language: 'japanese',
+                description: '包含動漫相關的日語單字和例句',
+                words: []
+            },
+            {
+                id: 'movie',
+                name: '日語電影用語',
+                filename: 'movie',
+                language: 'japanese',
+                description: '包含電影相關的日語單字和例句',
+                words: []
+            },
+            {
+                id: 'news-jp',
+                name: '日語新聞用語',
+                filename: 'news-jp',
+                language: 'japanese',
+                description: '包含新聞相關的日語單字和例句',
+                words: []
+            }
+        ];
+
+        // 根據分類檔案名稱獲取對應的 emoji
+        function getCategoryEmoji(filename) {
+            const emojiMap = {
+                // 韓語分類
+                'baseball': '⚾',
+                'cheerleading': '🎉',
+                'movie_quotes': '🎬',
+                'coffee_prince': '☕',
+                // 英語分類
+                'news': '📰',
+                'american-comics': '🦸‍♂️',
+                'hollywood': '🎬',
+                'entertainment': '🎭',
+                // 日語分類
+                'anime': '🎬',
+                'movie': '🎭',
+                'tv-media': '📺',
+                'music-concert': '🎵',
+                'fashion-beauty': '👗'
+            };
+            
+            return emojiMap[filename] || '📚';
+        }
+
+        // 更新韓語分類按鈕
+        function updateKoreanCategoryButtons() {
+            const categoryButtonsContainer = document.getElementById('korean-categories');
+            if (!categoryButtonsContainer) return;
+            
+            // 清空現有按鈕
+            categoryButtonsContainer.innerHTML = '';
+            
+            // 重新生成所有韓語分類按鈕
+            const koreanCategories = testCategories.filter(cat => cat.language === 'korean');
+            koreanCategories.forEach((category, index) => {
+                const button = document.createElement('button');
+                button.className = 'korean-category-btn';
+                button.setAttribute('data-category', category.filename);
+                button.textContent = getCategoryEmoji(category.filename) + ' ' + category.name;
+                
+                // 第一個按鈕設為預設選中
+                if (index === 0) {
+                    button.classList.add('active');
+                }
+                
+                // 綁定點擊事件
+                button.addEventListener('click', function() {
+                    // 更新按鈕狀態
+                    document.querySelectorAll('.korean-category-btn').forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    console.log('選擇韓語分類:', category.filename);
+                });
+                
+                categoryButtonsContainer.appendChild(button);
+            });
+        }
+
+        // 更新英語分類按鈕
+        function updateEnglishCategoryButtons() {
+            const categoryButtonsContainer = document.getElementById('english-categories');
+            if (!categoryButtonsContainer) return;
+            
+            // 清空現有按鈕
+            categoryButtonsContainer.innerHTML = '';
+            
+            // 重新生成所有英語分類按鈕
+            const englishCategories = testCategories.filter(cat => cat.language === 'english');
+            englishCategories.forEach((category, index) => {
+                const button = document.createElement('button');
+                button.className = 'english-category-btn';
+                button.setAttribute('data-category', category.filename);
+                button.textContent = getCategoryEmoji(category.filename) + ' ' + category.name;
+                
+                // 第一個按鈕設為預設選中
+                if (index === 0) {
+                    button.classList.add('active');
+                }
+                
+                // 綁定點擊事件
+                button.addEventListener('click', function() {
+                    // 更新按鈕狀態
+                    document.querySelectorAll('.english-category-btn').forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    console.log('選擇英語分類:', category.filename);
+                });
+                
+                categoryButtonsContainer.appendChild(button);
+            });
+        }
+
+        // 更新日語分類按鈕
+        function updateJapaneseCategoryButtons() {
+            const categoryButtonsContainer = document.getElementById('japanese-categories');
+            if (!categoryButtonsContainer) return;
+            
+            // 清空現有按鈕
+            categoryButtonsContainer.innerHTML = '';
+            
+            // 重新生成所有日語分類按鈕
+            const japaneseCategories = testCategories.filter(cat => cat.language === 'japanese');
+            japaneseCategories.forEach((category, index) => {
+                const button = document.createElement('button');
+                button.className = 'category-btn';
+                button.setAttribute('data-category', category.filename);
+                button.textContent = getCategoryEmoji(category.filename) + ' ' + category.name;
+                
+                // 第一個按鈕設為預設選中
+                if (index === 0) {
+                    button.classList.add('active');
+                }
+                
+                // 綁定點擊事件
+                button.addEventListener('click', function() {
+                    // 更新按鈕狀態
+                    document.querySelectorAll('.category-btn').forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    console.log('選擇日語分類:', category.filename);
+                });
+                
+                categoryButtonsContainer.appendChild(button);
+            });
+        }
+
+        // 更新所有語言的分類按鈕
+        function updateAllCategoryButtons() {
+            updateKoreanCategoryButtons();
+            updateEnglishCategoryButtons();
+            updateJapaneseCategoryButtons();
+            displayTestCategories();
+        }
+
+        // 顯示測試分類列表
+        function displayTestCategories() {
+            const categoriesList = document.getElementById('test-categories-list');
+            if (!categoriesList) return;
+            
+            categoriesList.innerHTML = '';
+            
+            testCategories.forEach(category => {
+                const categoryItem = document.createElement('div');
+                categoryItem.className = 'category-item';
+                
+                const languageEmoji = {
+                    'korean': '🇰🇷',
+                    'english': '🇺🇸',
+                    'japanese': '🇯🇵'
+                };
+                
+                categoryItem.innerHTML = `
+                    <div class="category-info">
+                        <div class="category-name">${languageEmoji[category.language]} ${category.name}</div>
+                        <div class="category-details">
+                            檔案：${category.filename} | 
+                            語言：${category.language} | 
+                            單字數量：${category.words.length} | 
+                            ${category.description}
+                        </div>
+                    </div>
+                    <div class="category-actions">
+                        <button onclick="deleteTestCategory('${category.id}')">🗑️ 刪除</button>
+                    </div>
+                `;
+                
+                categoriesList.appendChild(categoryItem);
+            });
+        }
+
+        // 刪除測試分類
+        function deleteTestCategory(categoryId) {
+            const category = testCategories.find(cat => cat.id === categoryId);
+            if (!category) return;
+            
+            if (confirm(`確定要刪除分類「${category.name}」嗎？`)) {
+                testCategories = testCategories.filter(cat => cat.id !== categoryId);
+                
+                // 更新對應語言的分類按鈕
+                if (category.language === 'korean') {
+                    updateKoreanCategoryButtons();
+                } else if (category.language === 'english') {
+                    updateEnglishCategoryButtons();
+                } else if (category.language === 'japanese') {
+                    updateJapaneseCategoryButtons();
+                }
+                
+                displayTestCategories();
+                alert('分類刪除成功！');
+            }
+        }
+
+        // 清空測試分類
+        function clearTestCategories() {
+            if (confirm('確定要清空所有測試分類嗎？')) {
+                testCategories = [];
+                updateAllCategoryButtons();
+                alert('所有測試分類已清空！');
+            }
+        }
+
+        // 測試函數
+        function testUpdateAllButtons() {
+            updateAllCategoryButtons();
+            console.log('已更新所有分類按鈕');
+        }
+
+        function testUpdateKoreanButtons() {
+            updateKoreanCategoryButtons();
+            console.log('已更新韓語分類按鈕');
+        }
+
+        function testUpdateEnglishButtons() {
+            updateEnglishCategoryButtons();
+            console.log('已更新英語分類按鈕');
+        }
+
+        function testUpdateJapaneseButtons() {
+            updateJapaneseCategoryButtons();
+            console.log('已更新日語分類按鈕');
+        }
+
+        // 處理新增分類表單
+        document.getElementById('test-category-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const categoryName = document.getElementById('test-category-name').value;
+            const categoryFilename = document.getElementById('test-category-filename').value;
+            const categoryLanguage = document.getElementById('test-category-language').value;
+            const categoryDescription = document.getElementById('test-category-description').value;
+            
+            if (!categoryName || !categoryFilename || !categoryLanguage) {
+                alert('請填寫所有必填欄位！');
+                return;
+            }
+            
+            // 檢查檔案名稱是否重複
+            if (testCategories.some(cat => cat.filename === categoryFilename)) {
+                alert('檔案名稱已存在，請使用不同的名稱！');
+                return;
+            }
+            
+            // 創建新分類
+            const newCategory = {
+                id: categoryFilename,
+                name: categoryName,
+                filename: categoryFilename,
+                language: categoryLanguage,
+                description: categoryDescription,
+                words: []
+            };
+            
+            // 新增到分類列表
+            testCategories.push(newCategory);
+            
+            // 更新對應語言的分類按鈕
+            if (newCategory.language === 'korean') {
+                updateKoreanCategoryButtons();
+            } else if (newCategory.language === 'english') {
+                updateEnglishCategoryButtons();
+            } else if (newCategory.language === 'japanese') {
+                updateJapaneseCategoryButtons();
+            }
+            
+            // 更新分類列表顯示
+            displayTestCategories();
+            
+            // 清空表單
+            event.target.reset();
+            
+            alert(`分類「${categoryName}」新增成功！`);
+        });
+
+        // 頁面載入完成後初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('測試頁面已載入！');
+            updateAllCategoryButtons();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>檢查 Coffee_Prince.txt 格式</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .format-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .file-content {
+            background-color: #e3f2fd;
+            border: 1px solid #2196f3;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: monospace;
+            white-space: pre-wrap;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .analysis-result {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .word-analysis {
+            border: 1px solid #ccc;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+        .column-count {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 3px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .column-count.five {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .column-count.four {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        button {
+            padding: 12px 24px;
+            margin: 8px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .btn-success {
+            background-color: #28a745;
+        }
+        .btn-success:hover {
+            background-color: #1e7e34;
+        }
+        .btn-warning {
+            background-color: #ffc107;
+            color: #212529;
+        }
+        .btn-warning:hover {
+            background-color: #e0a800;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .status.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .status.warning {
+            background-color: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        .status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔍 檢查 Coffee_Prince.txt 格式</h1>
+    
+    <div class="section">
+        <h2>📋 檢查說明</h2>
+        <p>這個工具會幫助你檢查 Coffee_Prince.txt 檔案的實際格式，並分析每個單字行的欄位數量。</p>
+        
+        <div class="format-info">
+            <h3>預期的格式：</h3>
+            <p><strong>5 欄格式（推薦）：</strong> 單字;音標;單字意思;例句;例句翻譯</p>
+            <p><strong>4 欄格式（舊版）：</strong> 單字;音標;例句;例句翻譯</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📁 檔案檢查</h2>
+        <p>請選擇 Coffee_Prince.txt 檔案進行分析：</p>
+        
+        <input type="file" id="file-input" accept=".txt" style="margin: 10px 0;">
+        <button onclick="analyzeFile()" class="btn-success">🔍 分析檔案格式</button>
+        <button onclick="clearResults()" class="btn-warning">🗑️ 清除結果</button>
+    </div>
+    
+    <div class="section">
+        <h2>📊 分析結果</h2>
+        <div id="analysis-results"></div>
+    </div>
+    
+    <div class="section">
+        <h2>📝 檔案內容</h2>
+        <div id="file-content"></div>
+    </div>
+    
+    <div class="section">
+        <h2>🔧 修復建議</h2>
+        <div id="fix-suggestions"></div>
+    </div>
+
+    <script>
+        // 分析檔案格式
+        function analyzeFile() {
+            const fileInput = document.getElementById('file-input');
+            const file = fileInput.files[0];
+            
+            if (!file) {
+                alert('請先選擇檔案！');
+                return;
+            }
+            
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const content = e.target.result;
+                const analysis = analyzeFileFormat(content);
+                displayResults(analysis, content);
+            };
+            
+            reader.readAsText(file, 'UTF-8');
+        }
+        
+        // 分析檔案格式
+        function analyzeFileFormat(content) {
+            const lines = content.split('\n');
+            const analysis = {
+                totalLines: lines.length,
+                commentLines: 0,
+                dataLines: 0,
+                fiveColumnLines: 0,
+                fourColumnLines: 0,
+                otherFormatLines: 0,
+                words: [],
+                formatDetected: null,
+                hasMeaningColumn: false
+            };
+            
+            lines.forEach((line, index) => {
+                const trimmedLine = line.trim();
+                
+                if (!trimmedLine) {
+                    return; // 跳過空行
+                }
+                
+                if (trimmedLine.startsWith('#')) {
+                    analysis.commentLines++;
+                    return;
+                }
+                
+                // 分析資料行
+                analysis.dataLines++;
+                const parts = trimmedLine.split(';');
+                const columnCount = parts.length;
+                
+                if (columnCount >= 5) {
+                    analysis.fiveColumnLines++;
+                    analysis.words.push({
+                        lineNumber: index + 1,
+                        content: trimmedLine,
+                        columns: parts.map(p => p.trim()),
+                        columnCount: columnCount,
+                        hasMeaning: true,
+                        meaning: parts[2] ? parts[2].trim() : ''
+                    });
+                } else if (columnCount >= 4) {
+                    analysis.fourColumnLines++;
+                    analysis.words.push({
+                        lineNumber: index + 1,
+                        content: trimmedLine,
+                        columns: parts.map(p => p.trim()),
+                        columnCount: columnCount,
+                        hasMeaning: false,
+                        meaning: ''
+                    });
+                } else {
+                    analysis.otherFormatLines++;
+                    analysis.words.push({
+                        lineNumber: index + 1,
+                        content: trimmedLine,
+                        columns: parts.map(p => p.trim()),
+                        columnCount: columnCount,
+                        hasMeaning: false,
+                        meaning: ''
+                    });
+                }
+            });
+            
+            // 判斷主要格式
+            if (analysis.fiveColumnLines > analysis.fourColumnLines) {
+                analysis.formatDetected = '5欄';
+                analysis.hasMeaningColumn = true;
+            } else if (analysis.fourColumnLines > 0) {
+                analysis.formatDetected = '4欄';
+                analysis.hasMeaningColumn = false;
+            } else {
+                analysis.formatDetected = '其他';
+                analysis.hasMeaningColumn = false;
+            }
+            
+            return analysis;
+        }
+        
+        // 顯示分析結果
+        function displayResults(analysis, content) {
+            const resultsDiv = document.getElementById('analysis-results');
+            const contentDiv = document.getElementById('file-content');
+            const suggestionsDiv = document.getElementById('fix-suggestions');
+            
+            // 顯示分析結果
+            let statusClass = analysis.hasMeaningColumn ? 'success' : 'warning';
+            let statusMessage = analysis.hasMeaningColumn ? '✅' : '⚠️';
+            
+            resultsDiv.innerHTML = `
+                <div class="status ${statusClass}">
+                    <h3>${statusMessage} 檔案格式分析完成</h3>
+                    <p><strong>檢測到的主要格式：</strong>${analysis.formatDetected}</p>
+                    <p><strong>總行數：</strong>${analysis.totalLines}</p>
+                    <p><strong>註解行：</strong>${analysis.commentLines}</p>
+                    <p><strong>資料行：</strong>${analysis.dataLines}</p>
+                    <p><strong>5欄行數：</strong>${analysis.fiveColumnLines}</p>
+                    <p><strong>4欄行數：</strong>${analysis.fourColumnLines}</p>
+                    <p><strong>其他格式行數：</strong>${analysis.otherFormatLines}</p>
+                    <p><strong>單字意思欄位：</strong>${analysis.hasMeaningColumn ? '已包含' : '缺少'}</p>
+                </div>
+            `;
+            
+            // 顯示檔案內容分析
+            contentDiv.innerHTML = '<h3>📝 檔案內容分析：</h3>';
+            analysis.words.forEach(word => {
+                const wordDiv = document.createElement('div');
+                wordDiv.className = 'word-analysis';
+                
+                const columnClass = word.columnCount >= 5 ? 'five' : 'four';
+                const columnText = word.columnCount >= 5 ? '5欄' : '4欄';
+                
+                wordDiv.innerHTML = `
+                    <h4>第 ${word.lineNumber} 行 <span class="column-count ${columnClass}">${columnText}</span></h4>
+                    <p><strong>內容：</strong>${word.content}</p>
+                    <p><strong>欄位數量：</strong>${word.columnCount}</p>
+                    <p><strong>欄位內容：</strong></p>
+                    <ul>
+                        ${word.columns.map((col, idx) => {
+                            let label = '';
+                            if (word.columnCount >= 5) {
+                                label = ['單字', '音標', '單字意思', '例句', '例句翻譯'][idx] || `欄位${idx + 1}`;
+                            } else if (word.columnCount >= 4) {
+                                label = ['單字', '音標', '例句', '例句翻譯'][idx] || `欄位${idx + 1}`;
+                            } else {
+                                label = `欄位${idx + 1}`;
+                            }
+                            return `<li><strong>${label}：</strong>${col || '(空)'}</li>`;
+                        }).join('')}
+                    </ul>
+                    ${word.hasMeaning ? `<p style="color: green;"><strong>✅ 包含單字意思：</strong>${word.meaning}</p>` : '<p style="color: red;"><strong>❌ 缺少單字意思</strong></p>'}
+                `;
+                
+                contentDiv.appendChild(wordDiv);
+            });
+            
+            // 顯示修復建議
+            if (!analysis.hasMeaningColumn) {
+                suggestionsDiv.innerHTML = `
+                    <div class="status warning">
+                        <h3>🔧 修復建議</h3>
+                        <p>檢測到你的檔案主要使用 4 欄格式，缺少單字意思欄位。</p>
+                        <p><strong>建議解決方案：</strong></p>
+                        <ol>
+                            <li>使用 <code>convert_coffee_prince.html</code> 工具將檔案轉換為 5 欄格式</li>
+                            <li>或者手動編輯每個單字，添加單字意思欄位</li>
+                            <li>轉換後的格式：單字;音標;單字意思;例句;例句翻譯</li>
+                        </ol>
+                        <p><strong>注意：</strong>只有 5 欄格式才能確保字卡翻轉後正確顯示單字意思。</p>
+                    </div>
+                `;
+            } else {
+                suggestionsDiv.innerHTML = `
+                    <div class="status success">
+                        <h3>✅ 格式正確</h3>
+                        <p>你的檔案已經使用正確的 5 欄格式，包含單字意思欄位。</p>
+                        <p>如果字卡仍然無法顯示單字意思，可能是其他問題，請檢查：</p>
+                        <ol>
+                            <li>分類是否正確載入</li>
+                            <li>字卡渲染邏輯是否正確</li>
+                            <li>瀏覽器快取是否已清除</li>
+                        </ol>
+                    </div>
+                `;
+            }
+            
+            // 在控制台輸出詳細資訊
+            console.log('檔案格式分析結果：', analysis);
+        }
+        
+        // 清除結果
+        function clearResults() {
+            document.getElementById('analysis-results').innerHTML = '';
+            document.getElementById('file-content').innerHTML = '';
+            document.getElementById('fix-suggestions').innerHTML = '';
+            document.getElementById('file-input').value = '';
+        }
+        
+        // 頁面載入完成後初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('檔案格式檢查工具已載入');
+            document.getElementById('analysis-results').innerHTML = '<div class="status success">🚀 工具已準備就緒，請選擇 Coffee_Prince.txt 檔案進行分析</div>';
+        });
+    </script>
+</body>
+</html>
+

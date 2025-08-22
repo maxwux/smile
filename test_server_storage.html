@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試伺服器端儲存功能</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .test-button:hover {
+            background: #0056b3;
+        }
+        .result {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 4px;
+            background: #f8f9fa;
+            border-left: 4px solid #007bff;
+        }
+        .success {
+            border-left-color: #28a745;
+            background: #d4edda;
+        }
+        .error {
+            border-left-color: #dc3545;
+            background: #f8d7da;
+        }
+        .warning {
+            border-left-color: #ffc107;
+            background: #fff3cd;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 測試伺服器端儲存功能</h1>
+    
+    <div class="test-section">
+        <h2>📝 測試新增分類</h2>
+        <p>測試新增「咖啡王子一號店」分類並儲存到伺服器</p>
+        <button class="test-button" onclick="testCreateCategory()">測試新增分類</button>
+        <div id="create-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>💾 測試儲存分類</h2>
+        <p>測試儲存分類資料到伺服器</p>
+        <button class="test-button" onclick="testSaveCategory()">測試儲存分類</button>
+        <div id="save-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>🗑️ 測試刪除分類</h2>
+        <p>測試從伺服器刪除分類檔案</p>
+        <button class="test-button" onclick="testDeleteCategory()">測試刪除分類</button>
+        <div id="delete-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>📋 測試結果</h2>
+        <div id="test-results"></div>
+    </div>
+
+    <script>
+        // 測試資料
+        const testCategory = {
+            id: 'coffee_prince',
+            name: '咖啡王子一號店',
+            filename: 'coffee_prince',
+            language: 'korean',
+            description: '韓劇《咖啡王子一號店》相關韓語單字和例句',
+            words: [
+                {
+                    word: '커피',
+                    phonetic: 'keopi',
+                    example: '커피 한 잔 마실까요?',
+                    translation: '要喝一杯咖啡嗎？'
+                },
+                {
+                    word: '카페',
+                    phonetic: 'kape',
+                    example: '이 카페는 정말 예뻐요.',
+                    translation: '這家咖啡廳真的很漂亮。'
+                },
+                {
+                    word: '바리스타',
+                    phonetic: 'bariseuta',
+                    example: '그는 훌륭한 바리스타예요.',
+                    translation: '他是一位優秀的咖啡師。'
+                }
+            ]
+        };
+
+        // 顯示測試結果
+        function showResult(elementId, message, type = 'info') {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `<div class="result ${type}">${message}</div>`;
+        }
+
+        // 測試新增分類
+        async function testCreateCategory() {
+            showResult('create-result', '🔄 正在測試新增分類...', 'info');
+            
+            try {
+                const response = await fetch('/api/save-category', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(testCategory)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResult('create-result', `✅ 成功！${result.message}`, 'success');
+                    addTestResult('新增分類', '成功', result.message);
+                } else {
+                    showResult('create-result', `❌ 失敗：${result.error}`, 'error');
+                    addTestResult('新增分類', '失敗', result.error);
+                }
+            } catch (error) {
+                showResult('create-result', `❌ 錯誤：${error.message}`, 'error');
+                addTestResult('新增分類', '錯誤', error.message);
+            }
+        }
+
+        // 測試儲存分類
+        async function testSaveCategory() {
+            showResult('save-result', '🔄 正在測試儲存分類...', 'info');
+            
+            try {
+                // 修改一些資料
+                const modifiedCategory = {
+                    ...testCategory,
+                    words: [
+                        ...testCategory.words,
+                        {
+                            word: '로맨스',
+                            phonetic: 'romance',
+                            example: '로맨스 드라마를 좋아해요.',
+                            translation: '我喜歡浪漫劇。'
+                        }
+                    ]
+                };
+                
+                const response = await fetch('/api/save-category', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(modifiedCategory)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResult('save-result', `✅ 成功！${result.message}`, 'success');
+                    addTestResult('儲存分類', '成功', result.message);
+                } else {
+                    showResult('save-result', `❌ 失敗：${result.error}`, 'error');
+                    addTestResult('儲存分類', '失敗', result.error);
+                }
+            } catch (error) {
+                showResult('save-result', `❌ 錯誤：${error.message}`, 'error');
+                addTestResult('儲存分類', '錯誤', error.message);
+            }
+        }
+
+        // 測試刪除分類
+        async function testDeleteCategory() {
+            showResult('delete-result', '🔄 正在測試刪除分類...', 'info');
+            
+            try {
+                const response = await fetch(`/api/delete-category/${testCategory.filename}`, {
+                    method: 'DELETE'
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResult('delete-result', `✅ 成功！${result.message}`, 'success');
+                    addTestResult('刪除分類', '成功', result.message);
+                } else {
+                    showResult('delete-result', `❌ 失敗：${result.error}`, 'error');
+                    addTestResult('刪除分類', '失敗', result.error);
+                }
+            } catch (error) {
+                showResult('delete-result', `❌ 錯誤：${error.message}`, 'error');
+                addTestResult('刪除分類', '錯誤', error.message);
+            }
+        }
+
+        // 新增測試結果到結果列表
+        function addTestResult(testName, status, message) {
+            const resultsDiv = document.getElementById('test-results');
+            const timestamp = new Date().toLocaleTimeString();
+            const statusIcon = status === '成功' ? '✅' : status === '失敗' ? '❌' : '⚠️';
+            
+            const resultHtml = `
+                <div class="result ${status === '成功' ? 'success' : status === '失敗' ? 'error' : 'warning'}">
+                    <strong>${timestamp} - ${testName}</strong><br>
+                    ${statusIcon} ${status}: ${message}
+                </div>
+            `;
+            
+            resultsDiv.innerHTML = resultHtml + resultsDiv.innerHTML;
+        }
+
+        // 頁面載入完成後顯示說明
+        document.addEventListener('DOMContentLoaded', function() {
+            addTestResult('頁面載入', '資訊', '測試頁面已準備就緒，請確保伺服器正在運行');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>轉換 Coffee_Prince.txt 格式</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .format-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .word-item {
+            border: 1px solid #ccc;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+        .word-field {
+            margin: 8px 0;
+            display: flex;
+            align-items: center;
+        }
+        .word-field label {
+            display: inline-block;
+            width: 120px;
+            font-weight: bold;
+            color: #333;
+        }
+        .word-field input, .word-field textarea {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .word-field textarea {
+            height: 60px;
+            resize: vertical;
+        }
+        .meaning-suggestion {
+            background-color: #e3f2fd;
+            padding: 8px;
+            border-radius: 4px;
+            margin: 5px 0;
+            font-size: 12px;
+            color: #1976d2;
+        }
+        button {
+            padding: 12px 24px;
+            margin: 8px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .btn-success {
+            background-color: #28a745;
+        }
+        .btn-success:hover {
+            background-color: #1e7e34;
+        }
+        .btn-warning {
+            background-color: #ffc107;
+            color: #212529;
+        }
+        .btn-warning:hover {
+            background-color: #e0a800;
+        }
+        .preview-area {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: monospace;
+            white-space: pre-wrap;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .status.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .status.warning {
+            background-color: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        .status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <h1>☕ 轉換 Coffee_Prince.txt 格式工具</h1>
+    
+    <div class="section">
+        <h2>📋 格式說明</h2>
+        <div class="format-info">
+            <h3>舊格式（4欄）：</h3>
+            <p><strong>單字;羅馬拼音/音標;例句;例句翻譯</strong></p>
+            <p>例如：카페;ka-pe;이 카페의 분위기가 좋아요.;這間咖啡廳的氣氛很好。</p>
+            
+            <h3>新格式（5欄）：</h3>
+            <p><strong>單字;羅馬拼音/音標;單字意思;例句;例句翻譯</strong></p>
+            <p>例如：카페;ka-pe;咖啡廳;이 카페의 분위기가 좋아요.;這間咖啡廳的氣氛很好。</p>
+        </div>
+        
+        <p>這個工具會幫助你將 Coffee_Prince.txt 從 4 欄格式轉換為 5 欄格式，並為每個單字添加中文意思。</p>
+    </div>
+    
+    <div class="section">
+        <h2>📝 編輯單字意思</h2>
+        <p>請為每個單字填寫適當的中文意思：</p>
+        
+        <div id="words-editor">
+            <!-- 單字編輯區域會在這裡動態生成 -->
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <button onclick="previewConversion()">👁️ 預覽轉換結果</button>
+            <button onclick="downloadConvertedFile()" class="btn-success">💾 下載轉換後的檔案</button>
+            <button onclick="resetForm()" class="btn-warning">🔄 重置表單</button>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📋 轉換結果預覽</h2>
+        <div id="conversion-preview" class="preview-area">點擊「預覽轉換結果」按鈕查看轉換後的內容...</div>
+    </div>
+    
+    <div class="section">
+        <h2>📊 轉換狀態</h2>
+        <div id="status-area"></div>
+    </div>
+
+    <script>
+        // Coffee_Prince.txt 的原始資料（4欄格式）
+        const originalWords = [
+            {
+                word: '카페',
+                phonetic: 'ka-pe',
+                example: '이 카페의 분위기가 좋아요.',
+                translation: '這間咖啡廳的氣氛很好。',
+                meaning: '咖啡廳'
+            },
+            {
+                word: '커피숍',
+                phonetic: 'keo-pi-syop',
+                example: '커피숍에서 친구를 만났어요.',
+                translation: '我在咖啡店見了朋友。',
+                meaning: '咖啡店'
+            },
+            {
+                word: '메뉴',
+                phonetic: 'me-nyu',
+                example: '메뉴판 좀 주세요.',
+                translation: '請給我菜單。',
+                meaning: '菜單'
+            },
+            {
+                word: '주문',
+                phonetic: 'ju-mun',
+                example: '주문하시겠어요?',
+                translation: '您要點餐嗎？',
+                meaning: '點餐'
+            },
+            {
+                word: '직원',
+                phonetic: 'ji-gwon',
+                example: '친절한 직원이 응대해 주었어요.',
+                translation: '親切的店員為我服務。',
+                meaning: '店員'
+            },
+            {
+                word: '손님',
+                phonetic: 'son-nim',
+                example: '손님이 많이 찾아왔어요.',
+                translation: '有很多客人來訪。',
+                meaning: '客人'
+            },
+            {
+                word: '아메리카노',
+                phonetic: 'a-me-ri-ka-no',
+                example: '저는 따뜻한 아메리카노 주세요.',
+                translation: '請給我一杯熱美式咖啡。',
+                meaning: '美式咖啡'
+            },
+            {
+                word: '카페라떼',
+                phonetic: 'ka-pe-ra-tte',
+                example: '카페라떼 한 잔 마시고 싶어요.',
+                translation: '我想喝一杯拿鐵。',
+                meaning: '拿鐵'
+            },
+            {
+                word: '에스프레소',
+                phonetic: 'e-seu-peu-re-so',
+                example: '에스프레소는 좀 써요.',
+                translation: '濃縮咖啡有點苦。',
+                meaning: '濃縮咖啡'
+            },
+            {
+                word: '바리스타',
+                phonetic: 'ba-ri-seu-ta',
+                example: '그는 훌륭한 바리스타예요.',
+                translation: '他是一位很棒的咖啡師。',
+                meaning: '咖啡師'
+            }
+        ];
+        
+        // 初始化編輯器
+        function initializeEditor() {
+            const editor = document.getElementById('words-editor');
+            editor.innerHTML = '';
+            
+            originalWords.forEach((word, index) => {
+                const wordItem = document.createElement('div');
+                wordItem.className = 'word-item';
+                
+                wordItem.innerHTML = `
+                    <h4>單字 ${index + 1}: ${word.word}</h4>
+                    <div class="word-field">
+                        <label>韓語單字：</label>
+                        <input type="text" value="${word.word}" readonly style="background-color: #f8f9fa;">
+                    </div>
+                    <div class="word-field">
+                        <label>羅馬拼音：</label>
+                        <input type="text" value="${word.phonetic}" readonly style="background-color: #f8f9fa;">
+                    </div>
+                    <div class="word-field">
+                        <label>單字意思：</label>
+                        <input type="text" id="meaning-${index}" value="${word.meaning}" placeholder="請輸入中文意思">
+                        <div class="meaning-suggestion">建議：${word.meaning}</div>
+                    </div>
+                    <div class="word-field">
+                        <label>例句：</label>
+                        <textarea readonly style="background-color: #f8f9fa;">${word.example}</textarea>
+                    </div>
+                    <div class="word-field">
+                        <label>例句翻譯：</label>
+                        <textarea readonly style="background-color: #f8f9fa;">${word.translation}</textarea>
+                    </div>
+                `;
+                
+                editor.appendChild(wordItem);
+            });
+        }
+        
+        // 預覽轉換結果
+        function previewConversion() {
+            let txtContent = `# 咖啡王子一號店\n`;
+            txtContent += `# 語言：korean\n`;
+            txtContent += `# 描述：包含咖啡廳相關的韓語單字和例句\n`;
+            txtContent += `# 格式：單字;羅馬拼音/音標;單字意思;例句;例句翻譯\n\n`;
+            
+            originalWords.forEach((word, index) => {
+                const meaningInput = document.getElementById(`meaning-${index}`);
+                const meaning = meaningInput ? meaningInput.value.trim() : word.meaning;
+                
+                if (word.word.trim() && meaning) {
+                    txtContent += `${word.word};${word.phonetic};${meaning};${word.example};${word.translation}\n`;
+                }
+            });
+            
+            document.getElementById('conversion-preview').textContent = txtContent;
+            
+            // 檢查是否有遺漏的單字意思
+            const missingMeanings = [];
+            originalWords.forEach((word, index) => {
+                const meaningInput = document.getElementById(`meaning-${index}`);
+                const meaning = meaningInput ? meaningInput.value.trim() : '';
+                if (!meaning) {
+                    missingMeanings.push(word.word);
+                }
+            });
+            
+            if (missingMeanings.length > 0) {
+                showStatus(`⚠️ 警告：以下單字缺少中文意思：${missingMeanings.join(', ')}`, 'warning');
+            } else {
+                showStatus('✅ 所有單字都已填寫中文意思，可以下載轉換後的檔案！', 'success');
+            }
+        }
+        
+        // 下載轉換後的檔案
+        function downloadConvertedFile() {
+            let txtContent = `# 咖啡王子一號店\n`;
+            txtContent += `# 語言：korean\n`;
+            txtContent += `# 描述：包含咖啡廳相關的韓語單字和例句\n`;
+            txtContent += `# 格式：單字;羅馬拼音/音標;單字意思;例句;例句翻譯\n\n`;
+            
+            const missingMeanings = [];
+            
+            originalWords.forEach((word, index) => {
+                const meaningInput = document.getElementById(`meaning-${index}`);
+                const meaning = meaningInput ? meaningInput.value.trim() : '';
+                
+                if (!meaning) {
+                    missingMeanings.push(word.word);
+                }
+                
+                if (word.word.trim() && meaning) {
+                    txtContent += `${word.word};${word.phonetic};${meaning};${word.example};${word.translation}\n`;
+                }
+            });
+            
+            if (missingMeanings.length > 0) {
+                showStatus(`❌ 錯誤：請先填寫所有單字的中文意思！缺少：${missingMeanings.join(', ')}`, 'error');
+                return;
+            }
+            
+            // 創建下載連結
+            const blob = new Blob([txtContent], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Coffee_Prince_5columns.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            
+            showStatus('✅ 轉換後的檔案已下載！檔名：Coffee_Prince_5columns.txt', 'success');
+        }
+        
+        // 重置表單
+        function resetForm() {
+            if (confirm('確定要重置所有輸入的單字意思嗎？')) {
+                originalWords.forEach((word, index) => {
+                    const meaningInput = document.getElementById(`meaning-${index}`);
+                    if (meaningInput) {
+                        meaningInput.value = word.meaning;
+                    }
+                });
+                showStatus('🔄 表單已重置為預設值', 'warning');
+            }
+        }
+        
+        // 顯示狀態訊息
+        function showStatus(message, type) {
+            const statusArea = document.getElementById('status-area');
+            statusArea.innerHTML = `<div class="status ${type}">${message}</div>`;
+        }
+        
+        // 頁面載入完成後初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('轉換工具已載入');
+            initializeEditor();
+            showStatus('🚀 轉換工具已準備就緒，請為每個單字填寫中文意思', 'success');
+        });
+    </script>
+</body>
+</html>
+

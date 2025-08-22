@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試匯入功能修復</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .format-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .test-file {
+            background-color: #e3f2fd;
+            border: 1px solid #2196f3;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: monospace;
+            white-space: pre-wrap;
+        }
+        .word-item {
+            border: 1px solid #ccc;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+        .word-field {
+            margin: 8px 0;
+            display: flex;
+            align-items: center;
+        }
+        .word-field label {
+            display: inline-block;
+            width: 120px;
+            font-weight: bold;
+            color: #333;
+        }
+        .word-field input, .word-field textarea {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .word-field textarea {
+            height: 60px;
+            resize: vertical;
+        }
+        .meaning-auto-generated {
+            background-color: #fff3cd;
+            padding: 8px;
+            border-radius: 4px;
+            margin: 5px 0;
+            font-size: 12px;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        button {
+            padding: 12px 24px;
+            margin: 8px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .btn-success {
+            background-color: #28a745;
+        }
+        .btn-success:hover {
+            background-color: #1e7e34;
+        }
+        .btn-warning {
+            background-color: #ffc107;
+            color: #212529;
+        }
+        .btn-warning:hover {
+            background-color: #e0a800;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .status.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .status.warning {
+            background-color: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        .status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 測試匯入功能修復</h1>
+    
+    <div class="section">
+        <h2>📋 測試說明</h2>
+        <p>這個測試頁面模擬了修復後的匯入功能，可以處理 4 欄和 5 欄格式的 TXT 檔案。</p>
+        
+        <div class="format-info">
+            <h3>支援的格式：</h3>
+            <p><strong>4 欄格式：</strong> 單字;音標;例句;例句翻譯</p>
+            <p><strong>5 欄格式：</strong> 單字;音標;單字意思;例句;例句翻譯</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📁 測試檔案</h2>
+        
+        <h3>4 欄格式測試檔案：</h3>
+        <div class="test-file"># 咖啡王子一號店
+# 語言：korean
+# 描述：包含咖啡廳相關的韓語單字和例句
+# 格式：單字;羅馬拼音/音標;例句;例句翻譯
+
+카페;ka-pe;이 카페의 분위기가 좋아요.;這間咖啡廳的氣氛很好。
+커피숍;keo-pi-syop;커피숍에서 친구를 만났어요.;我在咖啡店見了朋友。
+메뉴;me-nyu;메뉴판 좀 주세요.;請給我菜單。
+주문;ju-mun;주문하시겠어요?;您要點餐嗎？</div>
+        
+        <h3>5 欄格式測試檔案：</h3>
+        <div class="test-file"># 咖啡王子一號店
+# 語言：korean
+# 描述：包含咖啡廳相關的韓語單字和例句
+# 格式：單字;羅馬拼音/音標;單字意思;例句;例句翻譯
+
+카페;ka-pe;咖啡廳;이 카페의 분위기가 좋아요.;這間咖啡廳的氣氛很好。
+커피숍;keo-pi-syop;咖啡店;커피숍에서 친구를 만났어요.;我在咖啡店見了朋友。
+메뉴;me-nyu;菜單;메뉴판 좀 주세요.;請給我菜單。
+주문;ju-mun;點餐;주문하시겠어요?;您要點餐嗎？</div>
+        
+        <div style="margin-top: 20px;">
+            <button onclick="test4ColumnFormat()" class="btn-warning">🧪 測試 4 欄格式匯入</button>
+            <button onclick="test5ColumnFormat()" class="btn-success">🧪 測試 5 欄格式匯入</button>
+            <button onclick="clearResults()">🗑️ 清除結果</button>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📊 匯入結果</h2>
+        <div id="import-results"></div>
+    </div>
+    
+    <div class="section">
+        <h2>📝 單字列表</h2>
+        <div id="words-list"></div>
+    </div>
+
+    <script>
+        // 模擬匯入功能
+        function importTxtContent(content, formatName) {
+            const lines = content.split('\n');
+            const words = [];
+            let formatDetected = null;
+            let hasMeaningColumn = false;
+            
+            // 先分析檔案格式
+            for (let i = 0; i < lines.length; i++) {
+                const line = lines[i].trim();
+                if (line && !line.startsWith('#')) {
+                    const parts = line.split(';');
+                    if (parts.length >= 5) {
+                        formatDetected = '5欄';
+                        hasMeaningColumn = true;
+                    } else if (parts.length >= 4) {
+                        formatDetected = '4欄';
+                        hasMeaningColumn = false;
+                    }
+                    break;
+                }
+            }
+            
+            // 解析所有行
+            lines.forEach(line => {
+                line = line.trim();
+                if (line && !line.startsWith('#')) {
+                    const parts = line.split(';');
+                    if (parts.length >= 5) {
+                        // 5欄格式：單字;音標;單字意思;例句;例句翻譯
+                        words.push({
+                            word: parts[0].trim(),
+                            phonetic: parts[1].trim(),
+                            meaning: parts[2].trim(),
+                            example: parts[3].trim(),
+                            translation: parts[4].trim(),
+                            isAutoGenerated: false
+                        });
+                    } else if (parts.length >= 4) {
+                        // 4欄格式：單字;音標;例句;例句翻譯
+                        // 嘗試從例句翻譯中提取單字意思
+                        let meaning = '';
+                        let isAutoGenerated = true;
+                        
+                        if (parts[3] && parts[3].trim()) {
+                            const translation = parts[3].trim();
+                            const word = parts[0].trim();
+                            
+                            if (word && translation.includes('咖啡')) {
+                                if (word.includes('카페')) meaning = '咖啡廳';
+                                else if (word.includes('커피')) meaning = '咖啡';
+                                else if (word.includes('아메리카노')) meaning = '美式咖啡';
+                                else if (word.includes('라떼')) meaning = '拿鐵';
+                                else if (word.includes('에스프레소')) meaning = '濃縮咖啡';
+                                else if (word.includes('바리스타')) meaning = '咖啡師';
+                                else if (word.includes('메뉴')) meaning = '菜單';
+                                else if (word.includes('주문')) meaning = '點餐';
+                                else if (word.includes('직원')) meaning = '店員';
+                                else if (word.includes('손님')) meaning = '客人';
+                                else meaning = '請手動填寫';
+                            } else {
+                                meaning = '請手動填寫';
+                            }
+                        }
+                        
+                        words.push({
+                            word: parts[0].trim(),
+                            phonetic: parts[1].trim(),
+                            meaning: meaning,
+                            example: parts[2].trim(),
+                            translation: parts[3].trim(),
+                            isAutoGenerated: isAutoGenerated
+                        });
+                    }
+                }
+            });
+            
+            return {
+                words: words,
+                formatDetected: formatDetected,
+                hasMeaningColumn: hasMeaningColumn
+            };
+        }
+        
+        // 測試 4 欄格式匯入
+        function test4ColumnFormat() {
+            const content = `# 咖啡王子一號店
+# 語言：korean
+# 描述：包含咖啡廳相關的韓語單字和例句
+# 格式：單字;羅馬拼音/音標;例句;例句翻譯
+
+카페;ka-pe;이 카페의 분위기가 좋아요.;這間咖啡廳的氣氛很好。
+커피숍;keo-pi-syop;커피숍에서 친구를 만났어요.;我在咖啡店見了朋友。
+메뉴;me-nyu;메뉴판 좀 주세요.;請給我菜單。
+주문;ju-mun;주문하시겠어요?;您要點餐嗎？`;
+            
+            const result = importTxtContent(content, '4欄格式');
+            displayResults(result, '4欄格式測試');
+        }
+        
+        // 測試 5 欄格式匯入
+        function test5ColumnFormat() {
+            const content = `# 咖啡王子一號店
+# 語言：korean
+# 描述：包含咖啡廳相關的韓語單字和例句
+# 格式：單字;羅馬拼音/音標;單字意思;例句;例句翻譯
+
+카페;ka-pe;咖啡廳;이 카페의 분위기가 좋아요.;這間咖啡廳的氣氛很好。
+커피숍;keo-pi-syop;咖啡店;커피숍에서 친구를 만났어요.;我在咖啡店見了朋友。
+메뉴;me-nyu;菜單;메뉴판 좀 주세요.;請給我菜單。
+주문;ju-mun;點餐;주문하시겠어요?;您要點餐嗎？`;
+            
+            const result = importTxtContent(content, '5欄格式');
+            displayResults(result, '5欄格式測試');
+        }
+        
+        // 顯示匯入結果
+        function displayResults(result, testName) {
+            const resultsDiv = document.getElementById('import-results');
+            const wordsListDiv = document.getElementById('words-list');
+            
+            // 顯示匯入狀態
+            let statusClass = result.hasMeaningColumn ? 'success' : 'warning';
+            let statusMessage = result.hasMeaningColumn ? '✅' : '⚠️';
+            
+            resultsDiv.innerHTML = `
+                <div class="status ${statusClass}">
+                    <h3>${statusMessage} ${testName} 完成</h3>
+                    <p><strong>檢測到格式：</strong>${result.formatDetected}</p>
+                    <p><strong>單字數量：</strong>${result.words.length}</p>
+                    <p><strong>單字意思欄位：</strong>${result.hasMeaningColumn ? '已包含' : '已自動生成'}</p>
+                    ${!result.hasMeaningColumn ? '<p><strong>注意：</strong>檢測到 4 欄格式，已嘗試自動生成單字意思。請檢查並手動修正不正確的單字意思。</p>' : ''}
+                </div>
+            `;
+            
+            // 顯示單字列表
+            wordsListDiv.innerHTML = '<h3>📝 匯入的單字：</h3>';
+            result.words.forEach((word, index) => {
+                const wordItem = document.createElement('div');
+                wordItem.className = 'word-item';
+                
+                const meaningField = word.isAutoGenerated ? 
+                    `<div class="meaning-auto-generated">⚠️ 自動生成：${word.meaning}</div>` :
+                    `<div class="word-field">
+                        <label>單字意思：</label>
+                        <input type="text" value="${word.meaning}" readonly style="background-color: #f8f9fa;">
+                    </div>`;
+                
+                wordItem.innerHTML = `
+                    <h4>單字 ${index + 1}: ${word.word}</h4>
+                    <div class="word-field">
+                        <label>韓語單字：</label>
+                        <input type="text" value="${word.word}" readonly style="background-color: #f8f9fa;">
+                    </div>
+                    <div class="word-field">
+                        <label>羅馬拼音：</label>
+                        <input type="text" value="${word.phonetic}" readonly style="background-color: #f8f9fa;">
+                    </div>
+                    ${meaningField}
+                    <div class="word-field">
+                        <label>例句：</label>
+                        <textarea readonly style="background-color: #f8f9fa;">${word.example}</textarea>
+                    </div>
+                    <div class="word-field">
+                        <label>例句翻譯：</label>
+                        <textarea readonly style="background-color: #f8f9fa;">${word.translation}</textarea>
+                    </div>
+                `;
+                
+                wordsListDiv.appendChild(wordItem);
+            });
+            
+            // 在控制台輸出詳細資訊
+            console.log(`${testName} 完成：`, result);
+        }
+        
+        // 清除結果
+        function clearResults() {
+            document.getElementById('import-results').innerHTML = '';
+            document.getElementById('words-list').innerHTML = '';
+        }
+        
+        // 頁面載入完成後初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('測試頁面已載入');
+            document.getElementById('import-results').innerHTML = '<div class="status success">🚀 測試頁面已準備就緒，請選擇測試格式</div>';
+        });
+    </script>
+</body>
+</html>
+

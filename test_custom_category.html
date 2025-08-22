@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試自定義分類字卡</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .flashcard {
+            width: 300px;
+            height: 200px;
+            perspective: 1000px;
+            margin: 20px auto;
+        }
+        .flashcard-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        .flashcard.flipped .flashcard-inner {
+            transform: rotateY(180deg);
+        }
+        .flashcard-front, .flashcard-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border: 2px solid #333;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .flashcard-front {
+            background-color: #f0f0f0;
+        }
+        .flashcard-back {
+            background-color: #e0f0ff;
+            transform: rotateY(180deg);
+        }
+        .front-foreign-text {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .front-phonetic-text {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        .front-hint-text {
+            font-size: 14px;
+            color: #999;
+        }
+        .back-meaning-text {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .back-example-text {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .back-example-trans-text {
+            font-size: 14px;
+            color: #666;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 測試自定義分類字卡功能</h1>
+    
+    <div class="test-section">
+        <h2>📝 測試步驟</h2>
+        <ol>
+            <li>點擊「建立測試分類」按鈕</li>
+            <li>點擊「顯示測試分類」按鈕</li>
+            <li>點擊字卡查看是否能正確翻轉並顯示單字意思</li>
+        </ol>
+    </div>
+    
+    <div class="test-section">
+        <button onclick="createTestCategory()">➕ 建立測試分類</button>
+        <button onclick="displayTestCategory()">👁️ 顯示測試分類</button>
+        <button onclick="clearTestData()">🗑️ 清除測試資料</button>
+    </div>
+    
+    <div class="test-section">
+        <h3>📊 測試結果</h3>
+        <div id="test-results"></div>
+    </div>
+    
+    <div class="test-section">
+        <h3>🃏 字卡顯示區域</h3>
+        <div id="flashcard-container"></div>
+    </div>
+
+    <script>
+        // 模擬分類管理器
+        let testCategories = [];
+        
+        function createTestCategory() {
+            const testCategory = {
+                id: 'test_korean',
+                name: '測試韓語分類',
+                filename: 'test_korean',
+                language: 'korean',
+                description: '測試用的韓語分類',
+                words: [
+                    {
+                        korean: '안녕하세요',
+                        roman: 'annyeonghaseyo',
+                        meaning: '你好',
+                        example: '안녕하세요, 만나서 반갑습니다.',
+                        exampleTrans: '你好，很高興見到你。'
+                    },
+                    {
+                        korean: '감사합니다',
+                        roman: 'gamsahamnida',
+                        meaning: '謝謝',
+                        example: '도와주셔서 감사합니다.',
+                        exampleTrans: '謝謝你的幫助。'
+                    },
+                    {
+                        korean: '사랑해요',
+                        roman: 'saranghaeyo',
+                        meaning: '我愛你',
+                        example: '당신을 사랑해요.',
+                        exampleTrans: '我愛你。'
+                    }
+                ]
+            };
+            
+            testCategories = [testCategory];
+            window.categories = testCategories;
+            
+            document.getElementById('test-results').innerHTML = `
+                <p>✅ 測試分類已建立</p>
+                <p>分類名稱：${testCategory.name}</p>
+                <p>單字數量：${testCategory.words.length}</p>
+                <p>單字列表：${testCategory.words.map(w => w.korean + ' (' + w.meaning + ')').join(', ')}</p>
+            `;
+            
+            console.log('測試分類已建立:', testCategory);
+        }
+        
+        function displayTestCategory() {
+            if (testCategories.length === 0) {
+                alert('請先建立測試分類！');
+                return;
+            }
+            
+            const category = testCategories[0];
+            const container = document.getElementById('flashcard-container');
+            
+            if (category.words && category.words.length > 0) {
+                renderTestCards(container, category.words);
+                document.getElementById('test-results').innerHTML += '<p>✅ 字卡已顯示</p>';
+            } else {
+                container.innerHTML = '<p>❌ 該分類暫無單字資料</p>';
+                document.getElementById('test-results').innerHTML += '<p>❌ 字卡顯示失敗</p>';
+            }
+        }
+        
+        function renderTestCards(container, words) {
+            container.innerHTML = '';
+            
+            words.forEach((word, index) => {
+                const cardDiv = document.createElement('div');
+                cardDiv.className = 'flashcard';
+                cardDiv.setAttribute('data-index', index);
+                
+                const cardInner = document.createElement('div');
+                cardInner.className = 'flashcard-inner';
+                
+                // 正面
+                const cardFront = document.createElement('div');
+                cardFront.className = 'flashcard-front';
+                cardFront.innerHTML = `
+                    <div class="front-foreign-text">${word.korean}</div>
+                    <div class="front-phonetic-text">${word.roman}</div>
+                    <div class="front-hint-text">點擊查看答案</div>
+                `;
+                
+                // 背面
+                const cardBack = document.createElement('div');
+                cardBack.className = 'flashcard-back';
+                cardBack.innerHTML = `
+                    <div class="back-meaning-text">${word.meaning}</div>
+                    <div class="back-example-text">${word.example}</div>
+                    <div class="back-example-trans-text">${word.exampleTrans}</div>
+                `;
+                
+                cardInner.appendChild(cardFront);
+                cardInner.appendChild(cardBack);
+                cardDiv.appendChild(cardInner);
+                
+                // 添加點擊事件
+                cardDiv.addEventListener('click', () => {
+                    cardDiv.classList.toggle('flipped');
+                });
+                
+                container.appendChild(cardDiv);
+            });
+        }
+        
+        function clearTestData() {
+            testCategories = [];
+            window.categories = [];
+            document.getElementById('test-results').innerHTML = '';
+            document.getElementById('flashcard-container').innerHTML = '';
+        }
+        
+        // 頁面載入完成後初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('測試頁面已載入');
+            document.getElementById('test-results').innerHTML = '<p>🚀 測試頁面已準備就緒</p>';
+        });
+    </script>
+</body>
+</html>

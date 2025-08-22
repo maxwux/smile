@@ -1,0 +1,110 @@
+government; /'ɡʌvərnmənt/; 政府; The government announced new policies; 政府宣布了新政策
+economy; /ɪˈkɑːnəmi/; 經濟; The economy is growing steadily; 經濟正在穩定增長
+business; /ˈbɪznəs/; 商業; Business is booming in this area; 這個地區的商業很興旺
+technology; /tekˈnɑːlədʒi/; 科技; Technology is advancing rapidly; 科技正在快速發展
+education; /ˌedʒuˈkeɪʃn/; 教育; Education is important for everyone; 教育對每個人來說都很重要
+health; /helθ/; 健康; Health is wealth; 健康就是財富 
+environment; /ɪnˈvaɪrənmənt/; 環境; We must protect the environment; 我們必須保護環境
+politics; /ˈpɑːlətɪks/; 政治; Politics affects everyone's life; 政治影響每個人的生活
+culture; /ˈkʌltʃər/; 文化; Culture brings people together; 文化將人們聚集在一起
+society; /səˈsaɪəti/; 社會; Society is changing rapidly; 社會正在快速變化
+politics; /ˈpɑːlətɪks/; 政治; Politics affects everyone's life; 政治影響每個人的生活。
+democracy; /dɪˈmɑːkrəsi/; 民主; Democracy ensures people's rights and freedoms; 民主保障人民的權利和自由。
+election; /ɪˈlekʃn/; 選舉; The election results will be announced tonight; 選舉結果將於今晚公佈。
+government; /ˈɡʌvərnmənt/; 政府; The government plans to implement new policies; 政府計劃實施新政策。
+parliament; /ˈpɑːrləmənt/; 議會; The bill was passed by the parliament; 這項法案經議會通過。
+legislation; /ˌledʒɪsˈleɪʃn/; 立法; New legislation aims to protect consumer rights; 新立法旨在保護消費者權益。
+policy; /ˈpɑːləsi/; 政策; The government's economic policy needs adjustment; 政府的經濟政策需要調整。
+diplomacy; /dɪˈploʊməsi/; 外交; Diplomacy plays a crucial role in international relations; 外交在國際關係中扮演關鍵角色。
+treaty; /ˈtriːti/; 條約; The two countries signed a peace treaty; 兩國簽署了和平條約。
+constitution; /ˌkɑːnstɪˈtuːʃn/; 憲法; Every citizen must abide by the constitution; 每位公民都必須遵守憲法。
+protest; /ˈproʊtest/; 抗議; Thousands of people joined the protest; 數千人參加了抗議活動。
+reform; /rɪˈfɔːrm/; 改革; The country is undergoing major political reforms; 該國正在進行重大的政治改革。
+citizen; /ˈsɪtɪzn/; 公民; Citizens have the right to vote; 公民有投票權。
+human rights; /ˈhjuːmən raɪts/; 人權; The organization advocates for human rights worldwide; 該組織在全球範圍內倡導人權。
+vote; /voʊt/; 投票; Everyone should exercise their right to vote; 每個人都應該行使他們的投票權。
+campaign; /kæmˈpeɪn/; 競選活動; The presidential campaign is in full swing; 總統競選活動正在如火如荼地進行。
+minister; /ˈmɪnɪstər/; 部長; The foreign minister held a press conference; 外交部長舉行了記者會。
+party; /ˈpɑːrti/; 政黨; Several political parties are vying for power; 幾個政黨正在爭奪權力。
+corruption; /kəˈrʌpʃn/; 貪腐; The government is fighting against corruption; 政府正在打擊貪腐。
+autocracy; /ɔːˈtɑːkrəsi/; 獨裁統治; Autocracy often suppresses individual freedoms; 獨裁統治常壓制個人自由。
+federal; /ˈfedərəl/; 聯邦的; The federal government manages national affairs; 聯邦政府管理國家事務。
+local government; /ˈloʊkl ˈɡʌvərnmənt/; 地方政府; Local government handles community services; 地方政府處理社區服務。
+bureaucracy; /bjʊˈrɑːkrəsi/; 官僚體制; The bureaucracy can sometimes hinder efficiency; 官僚體制有時會阻礙效率。
+referendum; /ˌrefəˈrendəm/; 公民投票; A referendum was held on the new law; 就新法律舉行了公民投票。
+diplomat; /ˈdɪpləmæt/; 外交官; A diplomat represents their country abroad; 外交官代表本國在國外。
+economy; /ɪˈkɑːnəmi/; 經濟; The global economy faces many challenges; 全球經濟面臨許多挑戰。
+finance; /ˈfaɪnæns/; 財政；金融; He works in the finance industry; 他在金融業工作。
+market; /ˈmɑːrkɪt/; 市場; The stock market had a volatile day; 股市度過了波動的一天。
+investment; /ɪnˈvestmənt/; 投資; His investment yielded a high return; 他的投資帶來了高回報。
+inflation; /ɪnˈfleɪʃn/; 通貨膨脹; Inflation rates have risen sharply; 通貨膨脹率急劇上升。
+deflation; /ˌdiːˈfleɪʃn/; 通貨緊縮; Deflation can lead to economic stagnation; 通貨緊縮可能導致經濟停滯。
+trade; /treɪd/; 貿易; International trade plays a key role in the economy; 國際貿易在經濟中扮演關鍵角色。
+currency; /ˈkɜːrənsi/; 貨幣; The value of the currency fluctuated; 貨幣的價值波動不定。
+GDP; /ˌdʒiː diː ˈpiː/; 國內生產總值; The country's GDP grew by 3% last year; 該國去年的國內生產總值增長了3%。
+recession; /rɪˈseʃn/; 經濟衰退; The country is facing a deep recession; 該國正經歷深度經濟衰退。
+interest rate; /ˈɪntrəst reɪt/; 利率; The central bank raised the interest rate; 中央銀行提高了利率。
+stock; /stɑːk/; 股票; He bought stocks in a tech company; 他買了一家科技公司的股票。
+bond; /bɑːnd/; 債券; Government bonds are considered a safe investment; 政府債券被認為是一種安全的投資。
+debt; /det/; 債務; The national debt is a major concern; 國家債務是一個主要問題。
+budget; /ˈbʌdʒɪt/; 預算; The family needs to stick to a strict budget; 這個家庭需要遵守嚴格的預算。
+tax; /tæks/; 稅; Income tax is deducted from your salary; 所得稅從你的薪資中扣除。
+expenditure; /ɪkˈspendɪtʃər/; 開支; Government expenditure increased significantly; 政府開支顯著增加。
+revenue; /ˈrevənuː/; 收入; The company's revenue exceeded expectations; 公司的收入超出了預期。
+commodity; /kəˈmɑːdəti/; 商品; Oil is a major global commodity; 石油是一種重要的全球商品。
+supply chain; /səˈplaɪ tʃeɪn/; 供應鏈; Disruptions in the supply chain affected production; 供應鏈中斷影響了生產。
+monetary policy; /ˈmɑːnɪteri ˈpɑːləsi/; 貨幣政策; The central bank adjusts its monetary policy; 中央銀行調整其貨幣政策。
+fiscal policy; /ˈfɪskl ˈpɑːləsi/; 財政政策; Fiscal policy influences the economy; 財政政策影響經濟。
+entrepreneurship; /ˌɑːntrəprəˈnɜːrʃɪp/; 創業精神; Entrepreneurship is vital for innovation; 創業精神對於創新至關重要。
+consumer price index; /kənˈsuːmər praɪs ˈɪndeks/; 消費者物價指數; The consumer price index measures inflation; 消費者物價指數衡量通貨膨脹。
+globalization; /ˌɡloʊbələˈzeɪʃn/; 全球化; Globalization has transformed international commerce; 全球化改變了國際商業。
+health; /helθ/; 健康; Regular exercise is essential for good health; 定期運動對於身體健康至關重要。
+wellness; /ˈwel.nəs/; 身心健康; Wellness programs focus on holistic well-being; 身心健康計劃著重於整體福祉。
+nutrition; /nuːˈtrɪʃn/; 營養; Balanced nutrition is key to a healthy life; 均衡營養是健康生活的關鍵。
+exercise; /ˈeksərsaɪz/; 運動; She exercises regularly to stay fit; 她定期運動以保持身材。
+fitness; /ˈfɪtnəs/; 健康狀況; He is committed to improving his physical fitness; 他致力於改善自己的身體健康狀況。
+diet; /ˈdaɪət/; 飲食; A healthy diet includes plenty of fruits and vegetables; 健康飲食包含大量水果和蔬菜。
+symptom; /ˈsɪmptəm/; 症狀; Fever is a common symptom of the flu; 發燒是流感的常見症狀。
+diagnosis; /ˌdaɪəɡˈnoʊsɪs/; 診斷; The doctor gave her a clear diagnosis; 醫生給了她明確的診斷。
+prevention; /prɪˈvenʃn/; 預防; Prevention is better than cure; 預防勝於治療。
+recovery; /rɪˈkʌvəri/; 康復; His recovery from the surgery was quick; 他從手術中恢復得很快。
+immunity; /ɪˈmjuːnəti/; 免疫力; A strong immune system fights off infections; 強健的免疫系統能抵抗感染。
+stress; /stres/; 壓力; Managing stress is important for mental health; 管理壓力對心理健康很重要。
+hydration; /haɪˈdreɪʃn/; 補水; Proper hydration is vital for body functions; 適當補水對於身體機能至關重要。
+sleep; /sliːp/; 睡眠; Getting enough sleep is crucial for overall health; 獲得充足睡眠對整體健康至關重要。
+mental health; /ˈmentl helθ/; 心理健康; Mental health is as important as physical health; 心理健康與身體健康同樣重要。
+chronic disease; /ˈkrɑːnɪk dɪˈziːz/; 慢性病; Lifestyle changes can help manage chronic diseases; 生活方式的改變有助於管理慢性病。
+vaccine; /ˈvæksiːn/; 疫苗; The vaccine provides protection against the virus; 這種疫苗提供對病毒的保護。
+hygiene; /ˈhaɪdʒiːn/; 衛生; Good hygiene practices prevent the spread of germs; 良好的衛生習慣可預防細菌傳播。
+obesity; /oʊˈbiːsəti/; 肥胖; Obesity is a risk factor for many health problems; 肥胖是許多健康問題的風險因素。
+allergies; /ˈælərdʒiz/; 過敏; She suffers from severe food allergies; 她患有嚴重的食物過敏。
+cholesterol; /kəˈlestərɔːl/; 膽固醇; High cholesterol can increase the risk of heart disease; 高膽固醇會增加心臟病的風險。
+blood pressure; /ˈblʌd preʃər/; 血壓; Regular checks help monitor blood pressure; 定期檢查有助於監測血壓。
+diabetes; /ˌdaɪəˈbiːtiːz/; 糖尿病; Managing diabetes requires strict diet control; 控制糖尿病需要嚴格的飲食管理。
+nutritionist; /nuːˈtrɪʃənɪst/; 營養師; She consulted a nutritionist for a personalized diet plan; 她諮詢了營養師以獲取個人化飲食計劃。
+well-being; /ˌwel ˈbiːɪŋ/; 福祉; The company prioritizes employee well-being; 公司優先考慮員工的福祉。
+medicine; /ˈmedɪsn/; 醫學；藥物; Modern medicine has made great advancements; 現代醫學取得了巨大進步。
+doctor; /ˈdɑːktər/; 醫生; You should consult a doctor if you feel unwell; 如果你感覺不舒服，應該諮詢醫生。
+hospital; /ˈhɑːspɪtl/; 醫院; The patient was admitted to the hospital; 病人被送進了醫院。
+surgery; /ˈsɜːrdʒəri/; 手術; He underwent successful knee surgery; 他接受了成功膝蓋手術。
+medication; /ˌmedɪˈkeɪʃn/; 藥物; Take your medication as prescribed; 按照醫囑服用藥物。
+prescription; /prɪˈskrɪpʃn/; 處方; You need a prescription for this medicine; 這種藥需要處方。
+treatment; /ˈtriːtmənt/; 治療; The patient is responding well to the treatment; 病人對治療反應良好。
+therapy; /ˈθerəpi/; 療法; Physical therapy helped her regain movement; 物理治療幫助她恢復了活動能力。
+clinic; /ˈklɪnɪk/; 診所; She visited a local clinic for a check-up; 她到當地診所進行了體檢。
+pharmacist; /ˈfɑːrməsɪst/; 藥劑師; The pharmacist advised him on the correct dosage; 藥劑師建議他正確的劑量。
+patient; /ˈpeɪʃnt/; 病人; The doctor examined the patient carefully; 醫生仔細檢查了病人。
+nurse; /nɜːrs/; 護士; The nurse took his temperature; 護士量了他的體溫。
+vaccination; /ˌvæksɪˈneɪʃn/; 疫苗接種; Childhood vaccination is crucial for public health; 兒童疫苗接種對公共衛生至關重要。
+epidemic; /ˌepɪˈdemɪk/; 流行病; The city is battling a serious epidemic; 該城市正在對抗嚴重的流行病。
+pandemic; /pænˈdemɪk/; 大流行病; The world faced a global pandemic; 全世界面臨一場全球大流行病。
+research; /ˈriːsɜːrtʃ/; 研究; Medical research is vital for new discoveries; 醫學研究對於新發現至關重要。
+clinical trial; /ˈklɪnɪkl traɪəl/; 臨床試驗; The new drug is currently in clinical trials; 這種新藥目前正在進行臨床試驗。
+diagnosis; /ˌdaɪəɡˈnoʊsɪs/; 診斷; Early diagnosis can significantly improve outcomes; 早期診斷可以顯著改善結果。
+rehabilitation; /ˌriːhəˌbɪlɪˈteɪʃn/; 復健; He is undergoing rehabilitation after the accident; 他在事故後正在進行復健。
+emergency; /ɪˈmɜːrdʒənsi/; 急診; Call an ambulance in case of an emergency; 遇到緊急情況請叫救護車。
+allergy; /ˈælərdʒi/; 過敏症; She has a severe allergy to penicillin; 她對青黴素有嚴重過敏症。
+infection; /ɪnˈfekʃn/; 感染; The wound showed signs of infection; 傷口出現感染跡象。
+pharmacology; /ˌfɑːrməˈkɑːlədʒi/; 藥理學; Pharmacology is the study of drugs; 藥理學是研究藥物的學科。
+radiology; /ˌreɪdiˈɑːlədʒi/; 放射學; Radiology uses imaging to diagnose diseases; 放射學使用影像診斷疾病。
+pediatrics; /ˌpiːdiˈætrɪks/; 小兒科; She specializes in pediatrics; 她專攻小兒科。

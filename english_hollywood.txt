@@ -1,0 +1,417 @@
+英語好萊塢電影台詞單字資料
+這個檔案包含好萊塢電影相關的英語單字，用於多語言學習應用程式
+
+單字;音標;翻譯;例句;例句翻譯
+blockbuster;/ˈblɒkbʌstə/;大片;The movie became a blockbuster hit.;這部電影成為票房大片。
+premiere;/ˈpremieə/;首映;The film premiere was spectacular.;電影首映非常壯觀。
+box office;/bɒks ˈɒfɪs/;票房;Box office numbers were impressive.;票房數字令人印象深刻。
+sequel;/ˈsiːkwəl/;續集;The sequel was even better.;續集甚至更好。
+franchise;/ˈfrantʃaɪz/;系列;Marvel franchise is very popular.;漫威系列非常受歡迎。
+casting;/ˈkɑːstɪŋ/;選角;Casting decisions were announced.;選角決定已宣布。
+trailer;/ˈtreɪlə/;預告片;The movie trailer went viral.;電影預告片瘋傳。
+award;/əˈwɔːd/;獎項;The film won several awards.;這部電影贏得了幾個獎項。
+director;/dəˈrektə/;導演;The director won an Oscar.;導演贏得了奧斯卡獎。
+producer;/prəˈdjuːsə/;製片人;The producer funded the project.;製片人資助了這個項目。
+screenplay;/ˈskriːnpleɪ/;劇本;The screenplay was well-written.;劇本寫得很好。
+cinematography;/ˌsɪnəməˈtɒɡrəfi/;攝影;The cinematography was beautiful.;攝影很美。
+soundtrack;/ˈsaʊndtræk/;原聲帶;The soundtrack became popular.;原聲帶變得很受歡迎。
+special effects;/ˈspeʃl ɪˈfekts/;特效;The special effects were amazing.;特效令人驚嘆。
+stunt;/stʌnt/;特技;The stunt was dangerous.;特技很危險。
+red carpet;/red ˈkɑːpɪt/;紅毯;Stars walked the red carpet.;明星們走紅毯。
+press conference;/pres ˈkɒnfərəns/;記者會;The press conference was crowded.;記者會很擁擠。
+film festival;/fɪlm ˈfestɪvl/;電影節;Cannes Film Festival is famous.;坎城電影節很有名。
+box office hit;/bɒks ˈɒfɪs hɪt/;票房熱門;The movie was a box office hit.;這部電影是票房熱門。
+movie star;/ˈmuːvi stɑː/;電影明星;She became a famous movie star.;她成為了著名的電影明星。
+action movie;/ˈækʃn ˈmuːvi/;動作片;Action movies are exciting.;動作片很刺激。
+action; /ˈækʃn/;動作;The movie is full of action.;這部電影充滿了動作。
+hero; /ˈhɪəroʊ/;英雄;The hero saved the day.;英雄拯救了世界。
+villain; /ˈvɪlən/;反派;The villain was very cunning.;這個反派非常狡猾。
+fight; /faɪt/;打鬥;There was an intense fight scene.;有一場激烈的打鬥戲。
+chase; /tʃeɪs/;追逐;The car chase was exhilarating.;這場汽車追逐戲令人興奮。
+explosion; /ɪkˈsploʊʒən/;爆炸;The building was destroyed in an explosion.;這棟建築在爆炸中被摧毀。
+stunt; /stʌnt/;特技;He performed all his own stunts.;他自己完成了所有的特技。
+weapon; /ˈwɛpən/;武器;He carried a powerful weapon.;他攜帶著一件強大的武器。
+gun; /ɡʌn/;槍;The protagonist used a gun.;主角使用了槍。
+sword; /sɔːrd/;劍;He fought with a sword.;他用劍戰鬥。
+adventure; /ədˈvɛntʃər/;冒險;It was a thrilling adventure film.;這是一部驚險的冒險電影。
+thriller; /ˈθrɪlər/;驚悚片;The movie was a suspenseful thriller.;這部電影是一部懸疑驚悚片。
+combat; /ˈkɒmbæt/;戰鬥;Close combat was expected.;預期會有近距離戰鬥。
+mission; /ˈmɪʃən/;任務;They were on a secret mission.;他們正在執行一項秘密任務。
+rescue; /ˈrɛskjuː/;營救;The hero went on a rescue mission.;英雄去執行了一項營救任務。
+danger; /ˈdeɪndʒər/;危險;They faced many dangers.;他們面臨許多危險。
+survival; /sərˈvaɪvl/;生存;It's a story of survival.;這是一個關於生存的故事。
+conflict; /ˈkɒnflɪkt/;衝突;The movie portrays a global conflict.;這部電影描繪了一場全球衝突。
+strategy; /ˈstrætədʒi/;策略;They needed a good strategy to win.;他們需要一個好的策略才能贏。
+brave; /breɪv/;勇敢的;The character was very brave.;這個角色非常勇敢。
+courage; /ˈkʌrɪdʒ/;勇氣;He showed great courage.;他展現了極大的勇氣。
+strength; /strɛŋθ/;力量;His physical strength was impressive.;他的體力令人印象深刻。
+speed; /spiːd/;速度;The car gained incredible speed.;這輛車獲得了驚人的速度。
+agility; /əˈdʒɪləti/;敏捷;The spy moved with great agility.;這位間諜動作非常敏捷。
+skill; /skɪl/;技能;He displayed excellent combat skills.;他展示了出色的戰鬥技能。
+training; /ˈtreɪnɪŋ/;訓練;Years of training prepared him.;多年的訓練使他準備就緒。
+target; /ˈtɑːrɡɪt/;目標;He hit the target perfectly.;他完美地擊中了目標。
+explosion; /ɪkˈsploʊʒən/;爆炸;The explosion rocked the city.;爆炸震撼了城市。
+destruction; /dɪˈstrʌkʃən/;毀滅;The scene showed widespread destruction.;這個場景展示了廣泛的毀滅。
+catastrophe; /kəˈtæstrəfi/;災難;They tried to prevent a catastrophe.;他們試圖阻止一場災難。
+escape; /ɪˈskeɪp/;逃脫;He made a narrow escape.;他僥倖逃脫。
+pursuit; /pərˈsuːt/;追捕;The pursuit lasted for hours.;追捕持續了數小時。
+ambush; /ˈæmbʊʃ/;伏擊;They fell into an ambush.;他們中了埋伏。
+assault; /əˈsɔːlt/;襲擊;The team launched a frontal assault.;團隊發動了正面襲擊。
+defense; /dɪˈfɛns/;防禦;Their defense was impenetrable.;他們的防禦堅不可摧。
+attack; /əˈtæk/;攻擊;The attack came without warning.;攻擊來得毫無預警。
+counterattack; /ˈkaʊntərətæk/;反擊;They planned a swift counterattack.;他們策劃了一次快速反擊。
+victory; /ˈvɪktəri/;勝利;They celebrated their victory.;他們慶祝他們的勝利。
+defeat; /dɪˈfiːt/;失敗;They faced a bitter defeat.;他們面臨慘痛的失敗。
+revenge; /rɪˈvɛndʒ/;復仇;He sought revenge for his family.;他為家人尋求復仇。
+justice; /ˈdʒʌstɪs/;正義;The hero fought for justice.;英雄為正義而戰。
+villainy; /ˈvɪlənɪ/;邪惡;The film depicted pure villainy.;電影描繪了純粹的邪惡。
+conspiracy; /kənˈspɪrəsi/;陰謀;They uncovered a deep conspiracy.;他們揭露了一個深層次的陰謀。
+betrayal; /bɪˈtreɪəl/;背叛;The story involved a shocking betrayal.;故事涉及一場令人震驚的背叛。
+sacrifice; /ˈsækrɪfaɪs/;犧牲;His sacrifice saved many lives.;他的犧牲拯救了許多生命。
+courageous; /kəˈreɪdʒəs/;勇敢的;She was a courageous fighter.;她是一位勇敢的戰士。
+fearless; /ˈfɪrləs/;無畏的;He was fearless in battle.;他在戰鬥中無畏。
+determined; /dɪˈtɜːrmɪnd/;堅決的;She was determined to succeed.;她決心要成功。
+relentless; /rɪˈlɛntlɪs/;不懈的;The chase was relentless.;追逐是不懈的。
+intense; /ɪnˈtɛns/;激烈的;The action was intense.;動作非常激烈。
+exciting; /ɪkˈsaɪtɪŋ/;令人興奮的;The plot was exciting.;情節令人興奮。
+suspenseful; /səˈspɛnsfəl/;懸疑的;The ending was suspenseful.;結局充滿懸念。
+thrilling; /ˈθrɪlɪŋ/;驚險的;It was a thrilling sequence.;那是一段驚險的片段。
+dramatic; /drəˈmætɪk/;戲劇性的;The battle was dramatic.;這場戰鬥充滿戲劇性。
+epic; /ˈɛpɪk/;史詩般的;It was an epic war film.;這是一部史詩般的戰爭電影。
+gritty; /ˈɡrɪti/;堅毅的;The film has a gritty realism.;這部電影具有堅毅的現實主義。
+raw; /rɔː/;原始的;The fight scenes were raw and brutal.;打鬥場面原始而殘酷。
+fast-paced; /ˌfæstˈpeɪst/;快節奏的;The movie was very fast-paced.;這部電影節奏非常快。
+edge-of-your-seat; /ˌɛdʒ əv jʊər ˈsiːt/;引人入勝的;It was an edge-of-your-seat thriller.;這是一部引人入勝的驚悚片。
+high-octane; /ˌhaɪˈɒkteɪn/;高能量的;It was a high-octane action film.;這是一部高能量的動作電影。
+explosive; /ɪkˈsploʊsɪv/;爆炸性的;The final scene was explosive.;最後一幕是爆炸性的。
+dynamic; /daɪˈnæmɪk/;動態的;The characters had a dynamic relationship.;這些角色有著動態的關係。
+brutal; /ˈbruːtl/;殘酷的;The fight was brutal.;這場打鬥很殘酷。
+violent; /ˈvaɪələnt/;暴力的;The movie contained violent scenes.;這部電影包含暴力場景。
+bloody; /ˈblʌdi/;血腥的;It was a bloody battle.;那是一場血腥的戰鬥。
+destruction; /dɪˈstrʌkʃən/;毀滅;Widespread destruction was shown.;電影中展示了大規模的毀滅。
+mayhem; /ˈmeɪhɛm/;混亂;The city was in utter mayhem.;城市陷入一片混亂。
+chaos; /ˈkeɪɒs/;混亂;The battle descended into chaos.;戰鬥陷入了混亂。
+hostage; /ˈhɒstɪdʒ/;人質;The terrorists took hostages.;恐怖分子劫持了人質。
+terrorist; /ˈtɛrərɪst/;恐怖分子;They fought against the terrorists.;他們對抗恐怖分子。
+spy; /spaɪ/;間諜;He was a secret spy.;他是一名秘密間諜。
+assassin; /əˈsæsɪn/;刺客;She hired an assassin.;她僱傭了一名刺客。
+mercenary; /ˈmɜːrsənɛri/;傭兵;He was a skilled mercenary.;他是一名技術高超的傭兵。
+soldier; /ˈsoʊldʒər/;士兵;The soldiers fought bravely.;士兵們勇敢地戰鬥。
+commander; /kəˈmændər/;指揮官;The commander gave the order.;指揮官下達了命令。
+leader; /ˈliːdər/;領導者;He was a natural leader.;他天生就是個領導者。
+team; /tiːm/;團隊;They worked as a team.;他們作為一個團隊工作。
+ally; /ˈælaɪ/;盟友;He found an unexpected ally.;他找到了一個意想不到的盟友。
+enemy; /ˈɛnəmi/;敵人;They faced a formidable enemy.;他們面對一個強大的敵人。
+rival; /ˈraɪvl/;對手;He had a long-standing rival.;他有一個長期的對手。
+showdown; /ˈʃoʊdaʊn/;對決;The final showdown was epic.;最後的對決是史詩般的。
+confrontation; /ˌkɒnfrʌnˈteɪʃən/;對抗;The confrontation was inevitable.;對抗是不可避免的。
+climax; /ˈklaɪmæks/;高潮;The climax of the film was intense.;電影的高潮很激烈。
+resolution; /ˌrɛzəˈluːʃən/;結局;The resolution was satisfying.;結局令人滿意。
+sequel; /ˈsiːkwəl/;續集;The movie has a highly anticipated sequel.;這部電影有一部備受期待的續集。
+prequel; /ˈpriːkwəl/;前傳;It was a prequel to the original story.;這是原創故事的前傳。
+franchise; /ˈfrænˌtʃaɪz/;系列電影;It's a successful action franchise.;這是一個成功的動作電影系列。
+blockbuster; /ˈblɒkbʌstər/;賣座片;The film was a summer blockbuster.;這部電影是夏季賣座片。
+spectacular; /spɛkˈtækjʊlər/;壯觀的;The special effects were spectacular.;特技效果很壯觀。
+visuals; /ˈvɪʒuəlz/;視覺效果;The visuals were stunning.;視覺效果令人驚嘆。
+soundtrack; /ˈsaʊndtræk/;原聲帶;The soundtrack was very impactful.;原聲帶非常有影響力。
+director; /dɪˈrɛktər/;導演;The director is known for action films.;這位導演以動作片聞名。
+producer; /prəˈduːsər/;製片人;The producer oversaw the project.;製片人監督了這個專案。
+actor; /ˈæktər/;演員;The lead actor was excellent.;男主角表現出色。
+actress; /ˈæktrəs/;女演員;She is a renowned action actress.;她是一位著名的動作女演員。
+performance; /pərˈfɔːrməns/;表演;His performance was captivating.;他的表演引人入勝。
+cinematography; /ˌsɪnəməˈtɒɡrəfi/;電影攝影;The cinematography was dynamic.;電影攝影充滿動態感。
+editing; /ˈɛdɪtɪŋ/;剪輯;The editing was fast and sharp.;剪輯快速而銳利。
+score; /skɔːr/;配樂;The musical score enhanced the tension.;配樂增強了緊張感。
+pacing; /ˈpeɪsɪŋ/;節奏;The pacing of the film was perfect.;電影的節奏很完美。
+love; /lʌv/;愛;The movie is a beautiful love story.;這部電影是一個美麗的愛情故事。
+romance; /ˈroʊmæns/;浪漫;Their romance blossomed quickly.;他們的浪漫迅速萌芽。
+relationship; /rɪˈleɪʃənˌʃɪp/;關係;The film explores complex relationships.;這部電影探討了複雜的關係。
+couple; /ˈkʌpl/;情侶;They are a cute couple.;他們是一對可愛的情侶。
+partner; /ˈpɑːrtnər/;伴侶;He found his perfect partner.;他找到了他完美的伴侶。
+heartbreak; /ˈhɑːrtbreɪk/;心碎;The film depicted deep heartbreak.;這部電影描繪了深刻的心碎。
+sadness; /ˈsædnəs/;悲傷;There was a lot of sadness in the plot.;情節中有很多悲傷。
+happiness; /ˈhæpinəs/;幸福;The ending brought great happiness.;結局帶來了巨大的幸福。
+joy; /dʒɔɪ/;喜悅;Their reunion was filled with joy.;他們的重逢充滿了喜悅。
+passion; /ˈpæʃən/;熱情;Their passion was undeniable.;他們的熱情不容否認。
+affection; /əˈfɛkʃən/;愛慕;He showed her much affection.;他對她表現出許多愛慕。
+intimacy; /ˈɪntɪməsi/;親密;The film explored emotional intimacy.;這部電影探討了情感上的親密。
+devotion; /dɪˈvoʊʃən/;奉獻;His devotion to her was clear.;他對她的奉獻很清楚。
+commitment; /kəˈmɪtmənt/;承諾;Marriage is a serious commitment.;婚姻是一個嚴肅的承諾。
+marriage; /ˈmærɪdʒ/;婚姻;They had a happy marriage.;他們擁有幸福的婚姻。
+wedding; /ˈwɛdɪŋ/;婚禮;The wedding scene was beautiful.;婚禮場景很美。
+dating; /ˈdeɪtɪŋ/;約會;They started dating after college.;他們大學畢業後開始約會。
+flirt; /flɜːrt/;調情;He tried to flirt with her.;他試圖和她調情。
+confession; /kənˈfɛʃən/;告白;He made a heartfelt confession.;他做了真誠的告白。
+proposal; /prəˈpoʊzl/;求婚;He made a romantic proposal.;他做了一個浪漫的求婚。
+kiss; /kɪs/;吻;Their first kiss was memorable.;他們的初吻令人難忘。
+hug; /hʌɡ/;擁抱;They shared a warm hug.;他們分享了一個溫暖的擁抱。
+tear; /tɪər/;眼淚;The movie brought tears to her eyes.;這部電影讓她流下眼淚。
+heartwarming; /ˈhɑːrtwɔːrmɪŋ/;溫馨的;It was a heartwarming story.;這是一個溫馨的故事。
+emotional; /ɪˈmoʊʃənl/;情感的;The film was very emotional.;這部電影非常感人。
+sentimental; /ˌsɛntɪˈmɛntl/;感傷的;It had a sentimental ending.;它有一個感傷的結局。
+tender; /ˈtɛndər/;溫柔的;Their moments together were tender.;他們在一起的時光很溫柔。
+sweet; /swiːt/;甜蜜的;The dialogue was sweet.;對話很甜蜜。
+charming; /ˈtʃɑːrmɪŋ/;迷人的;The lead actor was charming.;男主角很迷人。
+affectionate; /əˈfɛkʃənɪt/;深情的;He was an affectionate person.;他是一個深情的人。
+romantic; /roʊˈmæntɪk/;浪漫的;It was a very romantic gesture.;那是一個非常浪漫的姿態。
+dreamy; /ˈdriːmi/;夢幻的;The atmosphere was dreamy.;氣氛很夢幻。
+idealistic; /ˌaɪdiəˈlɪstɪk/;理想主義的;The protagonist was idealistic about love.;主角對愛情抱持理想主義。
+realistic; /ˌriːəˈlɪstɪstɪk/;現實的;Some romance films are very realistic.;有些愛情電影非常現實。
+unrequited; /ˌʌnrɪˈkwaɪtɪd/;單戀的;It was a story of unrequited love.;這是一個單戀的故事。
+forbidden; /fərˈbɪdn/;禁忌的;Their love was forbidden.;他們的愛情是被禁止的。
+destiny; /ˈdɛstɪni/;命運;They believed in destiny.;他們相信命運。
+fate; /feɪt/;宿命;Fate brought them together.;宿命將他們帶到一起。
+soulmate; /ˈsoʊlˌmeɪt/;靈魂伴侶;She found her soulmate.;她找到了她的靈魂伴侶。
+true love; /truː lʌv/;真愛;They found true love.;他們找到了真愛。
+first love; /fɜːrst lʌv/;初戀;It reminded me of my first love.;這讓我想起了我的初戀。
+secret; /ˈsiːkrɪt/;秘密;They kept their love a secret.;他們將他們的愛情保密。
+longing; /ˈlɔːŋɪŋ/;渴望;There was a sense of longing in her eyes.;她眼中充滿了渴望。
+desire; /dɪˈzaɪər/;慾望;Their desire for each other was strong.;他們對彼此的慾望很強烈。
+yearning; /ˈjɜːrnɪŋ/;思慕;The song expressed deep yearning.;這首歌表達了深深的思慕。
+separation; /ˌsɛpəˈreɪʃən/;分離;Their separation was painful.;他們的分離很痛苦。
+reunion; /riːˈjuːnjən/;重逢;The reunion scene was moving.;重逢的場景很感人。
+forgiveness; /fərˈɡɪvnəs/;寬恕;Forgiveness was key to their relationship.;寬恕是他們關係的關鍵。
+redemption; /rɪˈdɛmpʃən/;救贖;The character found redemption through love.;角色透過愛情找到了救贖。
+sacrifice; /ˈsækrɪfaɪs/;犧牲;He made a great sacrifice for her.;他為她做了巨大的犧牲。
+jealousy; /ˈdʒɛləsi/;嫉妒;Jealousy caused problems in their relationship.;嫉妒導致他們的關係出現問題。
+rival; /ˈraɪvl/;情敵;She had a romantic rival.;她有一個情敵。
+misunderstanding; /ˌmɪsʌndərˈstændɪŋ/;誤解;A misunderstanding almost tore them apart.;一場誤解幾乎讓他們分開。
+communication; /kəˌmjuːnɪˈkeɪʃən/;溝通;Lack of communication led to issues.;缺乏溝通導致了問題。
+trust; /trʌst/;信任;Trust is essential in a relationship.;信任在關係中至關重要。
+loyalty; /ˈlɔɪəlti/;忠誠;He showed great loyalty to her.;他對她表現出極大的忠誠。
+fidelity; /fɪˈdɛləti/;忠貞;The theme of fidelity was central.;忠貞的主題是核心。
+friendship; /ˈfrɛndʃɪp/;友誼;Their relationship started with friendship.;他們的關係始於友誼。
+bond; /bɒnd/;連結;They shared an unbreakable bond.;他們分享著牢不可破的連結。
+chemistry; /ˈkɛmɪstri/;化學反應;The actors had great chemistry.;演員們有很棒的化學反應。
+spark; /spɑːrk/;火花;There was an immediate spark between them.;他們之間立刻產生了火花。
+attraction; /əˈtrækʃən/;吸引力;Their attraction was undeniable.;他們的吸引力不容否認。
+crush; /krʌʃ/;迷戀;She had a crush on him.;她迷戀他。
+date; /deɪt/;約會;They went on a romantic date.;他們去了一個浪漫的約會。
+confess; /kənˈfɛs/;告白;He confessed his feelings.;他告白了他的感情。
+embrace; /ɪmˈbreɪs/;擁抱;They embraced passionately.;他們熱情擁抱。
+elope; /ɪˈloʊp/;私奔;They decided to elope.;他們決定私奔。
+propose; /prəˈpoʊz/;求婚;He proposed to her at sunset.;他在日落時向她求婚。
+serenade; /ˌsɛrəˈneɪd/;小夜曲;He serenaded her under her window.;他在她窗下為她唱小夜曲。
+candlelight; /ˈkændlˌlaɪt/;燭光;They had a romantic candlelight dinner.;他們享用了一頓浪漫的燭光晚餐。
+rose; /roʊz/;玫瑰;He gave her a single red rose.;他給了她一朵紅玫瑰。
+poem; /ˈpoʊɪm/;詩;He wrote her a love poem.;他為她寫了一首情詩。
+letter; /ˈlɛtər/;信;She found his love letters.;她找到了他的情書。
+memory; /ˈmɛməri/;回憶;Their shared memories were precious.;他們共同的回憶很珍貴。
+nostalgia; /nɒˈstældʒə/;懷舊;The film evoked a sense of nostalgia.;這部電影喚起了一種懷舊感。
+dream; /driːm/;夢想;They shared a dream of a future together.;他們共同夢想著一個未來。
+hope; /hoʊp/;希望;The movie offered hope for love.;這部電影為愛情帶來了希望。
+destined; /ˈdɛstɪnd/;命中註定的;They were destined to be together.;他們註定要在一起。
+forever; /fərˈɛvər/;永遠;He promised to love her forever.;他承諾永遠愛她。
+happy ending; /ˈhæpi ˈɛndɪŋ/;快樂結局;Everyone loves a happy ending.;每個人都喜歡快樂結局。
+bittersweet; /ˈbɪtərˌswiːt/;苦樂參半的;The ending was bittersweet.;結局是苦樂參半的。
+tearjerker; /ˈtɪrˌdʒɜːrkər/;催淚片;It was a real tearjerker.;這真是一部催淚片。
+classic; /ˈklæsɪk/;經典的;It's a classic romance film.;這是一部經典的愛情電影。
+timeless; /ˈtaɪmləs/;永恆的;The story felt timeless.;這個故事感覺永恆。
+universal; /ˌjuːnɪˈvɜːrsl/;普世的;The themes are universal.;主題是普世的。
+poignant; /ˈpɔɪnjənt/;辛酸的;The film had poignant moments.;這部電影有辛酸的時刻。
+uplifting; /ˌʌpˈlɪftɪŋ/;振奮人心的;It was an uplifting story.;這是一個振奮人心的故事。
+heartbreaking; /ˈhɑːrtˌbreɪkɪŋ/;令人心碎的;The ending was heartbreaking.;結局令人心碎。
+memorable; /ˈmɛmərəbl/;難忘的;Their story was truly memorable.;他們的故事真正難忘。
+iconic; /aɪˈkɒnɪk/;標誌性的;The scene became iconic.;這個場景成為了標誌性的。
+cinematic; /ˌsɪnəˈmætɪk/;電影般的;It had a cinematic quality.;它具有電影般的質感。
+score; /skɔːr/;配樂;The romantic score was beautiful.;浪漫的配樂很美。
+soundtrack; /ˈsaʊndtræk/;原聲帶;The soundtrack was full of love songs.;原聲帶充滿了情歌。
+director; /dɪˈrɛktər/;導演;The director captured the emotions perfectly.;導演完美地捕捉了情感。
+screenplay; /ˈskriːnpleɪ/;劇本;The screenplay was well-written.;劇本寫得很好。
+casting; /ˈkɑːstɪŋ/;選角;The casting was superb.;選角非常出色。
+horror; /ˈhɒrər/;恐怖;It was a chilling horror film.;這是一部令人毛骨悚然的恐怖電影。
+scary; /ˈskɛəri/;可怕的;The movie was really scary.;這部電影真的很可怕。
+fear; /fɪər/;恐懼;The film evoked primal fear.;這部電影喚起了原始的恐懼。
+dread; /drɛd/;恐懼;A sense of dread filled the room.;一種恐懼感瀰漫在房間裡。
+terror; /ˈtɛrər/;驚恐;The characters were gripped by terror.;角色們被驚恐所籠罩。
+suspense; /səˈspɛns/;懸念;The movie built up great suspense.;這部電影營造了極大的懸念。
+thriller; /ˈθrɪlər/;驚悚片;It was a psychological thriller.;這是一部心理驚悚片。
+monster; /ˈmɒnstər/;怪物;A terrifying monster appeared.;一個可怕的怪物出現了。
+ghost; /ɡoʊst/;鬼魂;The old house was haunted by a ghost.;那棟老房子被鬼魂纏繞。
+demon; /ˈdiːmən/;惡魔;They believed a demon possessed her.;他們認為一個惡魔附身了她。
+vampire; /ˈvæmpaɪər/;吸血鬼;The story was about a vampire.;這個故事是關於一個吸血鬼的。
+zombie; /ˈzɒmbi/;殭屍;The city was overrun by zombies.;城市被殭屍佔領了。
+slasher; /ˈslæʃər/;砍殺片;It was a classic slasher film.;這是一部經典的砍殺片。
+supernatural; /ˌsuːpərˈnætʃərəl/;超自然的;The plot involved supernatural events.;情節涉及超自然事件。
+paranormal; /ˌpærəˈnɔːrməl/;超自然現象的;They investigated paranormal activity.;他們調查了超自然現象。
+haunted; /ˈhɔːntɪd/;鬧鬼的;The haunted house was terrifying.;這棟鬧鬼的房子很嚇人。
+possession; /pəˈzɛʃən/;附身;The film explored demonic possession.;這部電影探討了惡魔附身。
+exorcism; /ˈɛksɔːrˌsɪzəm/;驅魔;An exorcism was performed.;進行了一場驅魔。
+curse; /kɜːrs/;詛咒;They were under an ancient curse.;他們受到一個古老詛咒的影響。
+ritual; /ˈrɪtʃuəl/;儀式;A dark ritual was performed.;舉行了一個黑暗儀式。
+sacrifice; /ˈsækrɪfaɪs/;犧牲;Human sacrifice was involved.;涉及了人祭。
+cult; /kʌlt/;邪教;They joined a dangerous cult.;他們加入了一個危險的邪教。
+madness; /ˈmædnəs/;瘋狂;The character descended into madness.;角色陷入了瘋狂。
+insanity; /ɪnˈsænəti/;精神錯亂;The film depicted creeping insanity.;這部電影描繪了逐漸蔓延的精神錯亂。
+psychological; /ˌsaɪkəˈlɒdʒɪkl/;心理的;It was a psychological horror.;這是一部心理恐怖片。
+gore; /ɡɔːr/;血腥;The movie was full of gore.;這部電影充滿了血腥。
+blood; /blʌd/;血;There was a lot of blood.;有很多血。
+violence; /ˈvaɪələns/;暴力;The film contained disturbing violence.;這部電影包含令人不安的暴力。
+disturbing; /dɪˈstɜːrbɪŋ/;令人不安的;The images were disturbing.;這些畫面令人不安。
+creepy; /ˈkriːpi/;毛骨悚然的;The atmosphere was creepy.;氣氛令人毛骨悚然。
+chilling; /ˈtʃɪlɪŋ/;令人不寒而慄的;It was a chilling tale.;這是一個令人不寒而慄的故事。
+eerie; /ˈɪəri/;怪異的;The music was eerie.;音樂很怪異。
+gothic; /ˈɡɒθɪk/;哥德式的;The setting was very gothic.;背景設定非常哥德式。
+macabre; /məˈkɑːbrə/;恐怖的;The story had a macabre tone.;這個故事有著恐怖的基調。
+gruesome; /ˈɡruːsəm/;可怕的;The crime scene was gruesome.;犯罪現場很可怕。
+nightmare; /ˈnaɪtˌmɛər/;噩夢;It felt like a nightmare.;這感覺就像一場噩夢。
+hallucination; /həˌluːsɪˈneɪʃən/;幻覺;He suffered from hallucinations.;他遭受著幻覺的困擾。
+delusion; /dɪˈluːʒən/;妄想;She was living in a delusion.;她活在妄想中。
+paranoid; /ˈpærəˌnɔɪd/;偏執的;The character became paranoid.;角色變得偏執。
+claustrophobic; /ˌklɔːstrəˈfoʊbɪk/;幽閉恐懼的;The setting was claustrophobic.;場景讓人感到幽閉恐懼。
+tension; /ˈtɛnʃən/;緊張;The film built up intense tension.;這部電影營造了強烈的緊張感。
+jump scare; /dʒʌmp skɛər/;跳嚇;The movie had many jump scares.;這部電影有很多跳嚇。
+scream; /skriːm/;尖叫;She let out a piercing scream.;她發出了一聲刺耳的尖叫。
+fright; /fraɪt/;驚嚇;He died of fright.;他嚇死了。
+shock; /ʃɒk/;震驚;The twist ending was a shock.;結局的轉折令人震驚。
+gore; /ɡɔːr/;血塊;The film was too gory for me.;這部電影對我來說太血腥了。
+body horror; /ˈbɒdi ˈhɒrər/;身體恐怖;The film explored body horror themes.;這部電影探討了身體恐怖主題。
+psychopath; /ˈsaɪkəˌpæθ/;精神病患者;The killer was a psychopath.;這個殺手是個精神病患者。
+serial killer; /ˈsɪəriəl ˈkɪlər/;連環殺手;The police were hunting a serial killer.;警方正在追捕一個連環殺手。
+victim; /ˈvɪktɪm/;受害者;The killer targeted innocent victims.;殺手針對無辜的受害者。
+survivor; /sərˈvaɪvər/;倖存者;She was the sole survivor.;她是唯一的倖存者。
+prey; /preɪ/;獵物;The killer stalked his prey.;殺手跟蹤他的獵物。
+trap; /træp/;陷阱;They set a trap for the monster.;他們為怪物設下了陷阱。
+capture; /ˈkæptʃər/;捕獲;They tried to capture the creature.;他們試圖捕獲這個生物。
+escape; /ɪˈskeɪp/;逃脫;She managed to escape the killer.;她成功地逃脫了殺手。
+hide; /haɪd/;躲藏;They hid in the closet.;他們躲在壁櫥裡。
+seek; /siːk/;尋找;The monster was seeking its next victim.;怪物正在尋找下一個受害者。
+hunt; /hʌnt/;追捕;The creature began its hunt.;這個生物開始了它的追捕。
+stalk; /stɔːk/;悄悄跟蹤;He stalked his unsuspecting victim.;他悄悄跟蹤他毫無戒心的受害者。
+lurk; /lɜːrk/;潛伏;Something was lurking in the shadows.;有什麼東西潛伏在陰影中。
+pursue; /pərˈsuː/;追趕;The killer pursued her relentlessly.;殺手無情地追趕她。
+terrorize; /ˈtɛrəˌraɪz/;恐嚇;The creature continued to terrorize the town.;這個生物繼續恐嚇城鎮。
+suffer; /ˈsʌfər/;受苦;The victims suffered greatly.;受害者遭受了巨大的痛苦。
+torment; /ˈtɔːrˌmɛnt/;折磨;The ghost tormented the family.;鬼魂折磨著這家人。
+scream; /skriːm/;尖叫;Her scream echoed through the house.;她的尖叫聲迴盪在房子裡。
+faint; /feɪnt/;昏倒;She fainted from shock.;她因震驚而昏倒。
+panic; /ˈpænɪk/;恐慌;The crowd was in a state of panic.;人群處於恐慌狀態。
+shock; /ʃɒk/;震驚;The scene caused widespread shock.;這個場景引起了廣泛的震驚。
+disbelief; /ˌdɪsbɪˈliːf/;不相信;They stared in disbelief.;他們難以置信地盯著。
+gasp; /ɡæsp/;喘息;She gasped in horror.;她因恐懼而喘息。
+shiver; /ˈʃɪvər/;發抖;A shiver ran down his spine.;他脊背發涼。
+goosebumps; /ˈɡuːsbʌmps/;雞皮疙瘩;The scary story gave me goosebumps.;那個恐怖故事讓我起雞皮疙瘩。
+nightmare; /ˈnaɪtˌmɛər/;噩夢;I had a nightmare after watching the film.;看完電影後我做了個噩夢。
+dream; /driːm/;夢境;The lines between dream and reality blurred.;夢境與現實的界線模糊了。
+subconscious; /ˌsʌbˈkɒnʃəs/;潛意識;The film delved into the subconscious fears.;這部電影深入探討了潛意識的恐懼。
+phobia; /ˈfoʊbiə/;恐懼症;He developed a phobia of darkness.;他產生了黑暗恐懼症。
+trauma; /ˈtrɔːmə/;創傷;The experience left him traumatized.;這次經歷讓他受到了創傷。
+psychosis; /saɪˈkoʊsɪs/;精神病;The character suffered from psychosis.;角色患有精神病。
+asylum; /əˈsaɪləm/;精神病院;She was committed to an asylum.;她被送進了精神病院。
+experiment; /ɪkˈspɛrɪmənt/;實驗;They conducted gruesome experiments.;他們進行了可怕的實驗。
+victim; /ˈvɪktɪm/;受害者;The film focused on the killer's victims.;電影聚焦於殺手的受害者。
+innocence; /ˈɪnəsəns/;無辜;The film portrayed the loss of innocence.;電影描繪了天真無邪的喪失。
+corruption; /kəˈrʌpʃən/;腐敗;The story highlighted the corruption of power.;故事強調了權力的腐敗。
+evil; /ˈiːvl/;邪惡;The film explored the nature of evil.;這部電影探討了邪惡的本質。
+darkness; /ˈdɑːrknəs/;黑暗;The movie immersed viewers in darkness.;電影讓觀眾沉浸在黑暗中。
+shadows; /ˈʃædoʊz/;陰影;Figures moved in the shadows.;身影在陰影中移動。
+silence; /ˈsaɪləns/;寂靜;The silence was unnerving.;寂靜令人不安。
+sound; /saʊnd/;聲音;Every sound intensified the fear.;每個聲音都加劇了恐懼。
+music; /ˈmjuːzɪk/;音樂;The eerie music set the tone.;詭異的音樂奠定了基調。
+atmosphere; /ˈætməsfɪər/;氣氛;The film created a terrifying atmosphere.;這部電影營造了一個恐怖的氣氛。
+setting; /ˈsɛtɪŋ/;場景;The isolated setting added to the fear.;孤立的場景增加了恐懼。
+decay; /dɪˈkeɪ/;腐朽;The old house showed signs of decay.;那棟老房子出現了腐朽的跡象。
+ruin; /ˈruːɪn/;廢墟;They explored the abandoned ruins.;他們探索了廢棄的廢墟。
+desolate; /ˈdɛsələt/;荒涼的;The landscape was desolate.;風景荒涼。
+科幻電影 (Sci-fi Movies)
+sci-fi; /ˈsaɪˈfaɪ/;科幻;I love watching sci-fi movies.;我喜歡看科幻電影。
+science fiction; /ˈsaɪəns ˈfɪkʃən/;科學幻想;Science fiction often explores future technologies.;科學幻想經常探討未來科技。
+future; /ˈfjuːtʃər/;未來;The movie is set in the distant future.;這部電影設定在遙遠的未來。
+technology; /tɛkˈnɒlədʒi/;科技;Advanced technology plays a key role.;先進科技扮演著關鍵角色。
+robot; /ˈroʊbɒt/;機器人;Robots are common in this future society.;機器人在這個未來社會很常見。
+android; /ˈændrɔɪd/;人型機器人;The android looked perfectly human.;這個人型機器人看起來非常像人。
+cyborg; /ˈsaɪbɔːrɡ/;改造人;He was a powerful cyborg.;他是一個強大的改造人。
+AI; /ˌeɪˈaɪ/;人工智慧;AI has become self-aware.;人工智慧已經產生了自我意識。
+space; /speɪs/;太空;They journeyed into deep space.;他們深入太空旅行。
+galaxy; /ˈɡæləksi/;銀河系;Our galaxy is vast and mysterious.;我們的銀河系廣闊而神秘。
+planet; /ˈplænɪt/;行星;They discovered a new planet.;他們發現了一個新行星。
+alien; /ˈeɪliən/;外星人;Aliens visited Earth.;外星人造訪了地球。
+spaceship; /ˈspeɪsʃɪp/;太空船;The spaceship traveled at light speed.;太空船以光速飛行。
+time travel; /ˈtaɪm ˈtrævl/;時間旅行;Time travel is a common theme.;時間旅行是一個常見的主題。
+parallel universe; /ˈpærəˌlɛl ˈjuːnɪˌvɜːrs/;平行宇宙;They entered a parallel universe.;他們進入了一個平行宇宙。
+dystopia; /dɪˈstoʊpiə/;反烏托邦;The film depicted a grim dystopia.;這部電影描繪了一個嚴峻的反烏托邦。
+utopia; /juːˈtoʊpiə/;烏托邦;They dreamed of a perfect utopia.;他們夢想著一個完美的烏托邦。
+apocalypse; /əˈpɒkəlɪps/;末日;The world was facing an apocalypse.;世界面臨著末日。
+post-apocalyptic; /ˌpoʊst əˌpɒkəˈlɪptɪk/;末日後的;It was a post-apocalyptic wasteland.;那是一片末日後的廢土。
+genetic engineering; /dʒəˌnɛtɪk ˌɛndʒɪˈnɪərɪŋ/;基因工程;Genetic engineering changed humanity.;基因工程改變了人類。
+mutation; /mjuːˈteɪʃən/;變異;The virus caused strange mutations.;病毒引起了奇怪的變異。
+cloning; /ˈkloʊnɪŋ/;複製;Human cloning was strictly forbidden.;人類複製被嚴格禁止。
+virtual reality; /ˈvɜːrtʃuəl riˈæləti/;虛擬實境;They lived in a virtual reality.;他們生活在虛擬實境中。
+augmented reality; /ɔːɡˈmɛntɪd riˈæləti/;擴增實境;Augmented reality enhanced their lives.;擴增實境豐富了他們的生活。
+hologram; /ˈhɒləɡræm/;全息圖;A hologram appeared in the room.;一個全息圖出現在房間裡。
+cybernetics; /ˌsaɪbərˈnɛtɪks/;控制論;The field of cybernetics was rapidly advancing.;控制論領域發展迅速。
+nanotechnology; /ˌnænəʊtɛkˈnɒlədʒi/;奈米技術;Nanotechnology enabled tiny machines.;奈米技術實現了微型機器。
+artificial intelligence; /ˌɑːrtɪˈfɪʃəl ɪnˈtɛlɪdʒəns/;人工智慧;Artificial intelligence systems took over.;人工智慧系統接管了一切。
+future shock; /ˈfjuːtʃər ʃɒk/;未來衝擊;The rapid changes caused future shock.;快速的變化導致了未來衝擊。
+utopian society; /juːˈtoʊpiən səˈsaɪəti/;烏托邦社會;They lived in a utopian society.;他們生活在一個烏托邦社會。
+cyberpunk; /ˈsaɪbərˌpʌŋk/;賽博朋克;The film had a distinct cyberpunk aesthetic.;這部電影有著獨特的賽博朋克美學。
+steampunk; /ˈstiːmˌpʌŋk/;蒸汽朋克;Steampunk elements were integrated into the design.;蒸汽朋克元素融入了設計。
+singularity; /ˌsɪŋɡjəˈlærəti/;奇點;The technological singularity was approaching.;技術奇點正在逼近。
+transhumanism; /ˌtrænsˈhjuːmənɪzəm/;超人類主義;Transhumanism explores human enhancement.;超人類主義探索人類增強。
+colonization; /ˌkɒlənɪˈzeɪʃən/;殖民;The colonization of Mars was underway.;火星殖民正在進行中。
+terraforming; /ˈtɛrəˌfɔːrmɪŋ/;地球化;Terraforming made the planet habitable.;地球化使行星變得宜居。
+exoplanet; /ˌɛksoʊˈplænɪt/;系外行星;They searched for life on exoplanets.;他們在系外行星上尋找生命。
+black hole; /ˈblæk hoʊl/;黑洞;The spaceship was pulled into a black hole.;太空船被拉進了黑洞。
+wormhole; /ˈwɜːrmhoʊl/;蟲洞;They used a wormhole for interstellar travel.;他們利用蟲洞進行星際旅行。
+warp drive; /ˈwɔːrp draɪv/;曲速引擎;The ship engaged its warp drive.;飛船啟動了曲速引擎。
+light speed; /ˈlaɪt spiːd/;光速;They traveled at light speed.;他們以光速旅行。
+hyperspace; /ˈhaɪpərˌspeɪs/;超空間;They jumped into hyperspace.;他們跳進了超空間。
+interstellar; /ˌɪntərˈstɛlər/;星際的;It was an interstellar journey.;這是一次星際旅程。
+galactic; /ɡəˈlæktɪk/;銀河的;The galactic empire spanned many systems.;銀河帝國橫跨多個星系。
+cosmic; /ˈkɒzmɪk/;宇宙的;They discovered a cosmic anomaly.;他們發現了一個宇宙異常。
+celestial; /sɪˈlɛstʃəl/;天體的;Celestial bodies moved in harmony.;天體和諧地運行。
+extraterrestrial; /ˌɛkstrətəˈrɛstriəl/;外星的;They sought extraterrestrial life.;他們尋找外星生命。
+UFO; /ˌjuːɛfˈoʊ/;不明飛行物;A UFO was sighted in the sky.;天空中發現了一個不明飛行物。
+invasion; /ɪnˈveɪʒən/;入侵;The planet faced an alien invasion.;這個星球面臨外星入侵。
+resistance; /rɪˈzɪstəns/;抵抗;A small resistance fought back.;一支小小的抵抗力量進行了反擊。
+rebellion; /rɪˈbɛliən/;反抗;The robots staged a rebellion.;機器人發動了反抗。
+revolution; /ˌrɛvəˈluːʃən/;革命;The film depicted a technological revolution.;這部電影描繪了一場科技革命。
+utopian; /juːˈtoʊpiən/;烏托邦的;They lived in a seemingly utopian world.;他們生活在一個看似烏托邦的世界。
+dystopian; /dɪˈstoʊpiən/;反烏托邦的;The film presented a dystopian future.;這部電影呈現了一個反烏托邦的未來。
+speculative; /ˈspɛkjələtɪv/;推測性的;It was a speculative vision of the future.;這是對未來的一種推測性設想。
+philosophical; /ˌfɪləˈsɒfɪkl/;哲學的;The film had deep philosophical themes.;這部電影有深刻的哲學主題。
+ethical; /ˈɛθɪkl/;倫理的;They faced complex ethical dilemmas.;他們面臨著複雜的倫理困境。
+moral; /ˈmɒrəl/;道德的;The characters grappled with moral questions.;角色們在道德問題上掙扎。
+humanity; /hjuːˈmænɪti/;人性;The film explored the definition of humanity.;這部電影探討了人性的定義。
+consciousness; /ˈkɒnʃəsnəs/;意識;The nature of consciousness was questioned.;意識的本質受到了質疑。
+existence; /ɪɡˈzɪstəns/;存在;They questioned their own existence.;他們質疑自己的存在。
+identity; /aɪˈdɛntɪti/;身份;The characters struggled with their identity.;角色們在身份認同上掙扎。
+free will; /friː wɪl/;自由意志;The concept of free will was central.;自由意志的概念是核心。
+determinism; /dɪˈtɜːrmɪnɪzəm/;決定論;The plot touched on determinism.;情節觸及了決定論。
+evolution; /ˌiːvəˈluːʃən/;進化;Human evolution took an unexpected turn.;人類進化出現了意想不到的轉變。
+cybernetics; /ˌsaɪbərˈnɛtɪks/;控制論;The integration of cybernetics was widespread.;控制論的整合很普遍。
+bio-engineering; /ˌbaɪoʊˌɛndʒɪˈnɪərɪŋ/;生物工程;Bio-engineering created new life forms.;生物工程創造了新的生命形式。
+genetic modification; /dʒəˌnɛtɪk ˌmɒdɪfɪˈkeɪʃən/;基因改造;Genetic modification was a controversial topic.;基因改造是一個有爭議的話題。
+artificial life; /ˌɑːrtɪˈfɪʃəl laɪf/;人工生命;They created artificial life.;他們創造了人工生命。
+simulation; /ˌsɪmjəˈleɪʃən/;模擬;Their reality was a computer simulation.;他們的現實是一個電腦模擬。
+matrix; /ˈmeɪtrɪks/;矩陣;They were trapped in the matrix.;他們被困在矩陣中。
+cyberspace; /ˈsaɪbərˌspeɪs/;網路空間;He navigated through cyberspace.;他在網路空間中導航。
+neural network; /ˈnjʊrəl ˈnɛtwɜːrk/;神經網路;The AI ran on a vast neural network.;人工智慧運行在一個龐大的神經網路。
+data; /ˈdeɪtə/;數據;They extracted crucial data.;他們提取了關鍵數據。
+information; /ˌɪnfərˈmeɪʃən/;資訊;The information was highly classified.;這些資訊高度機密。
+surveillance; /sərˈveɪləns/;監控;The city was under constant surveillance.;城市處於持續監控之下。
+control; /kənˈtroʊl/;控制;The government exerted complete control.;政府實施了完全控制。
+oppression; /əˈprɛʃən/;壓迫;The film depicted systemic oppression.;這部電影描繪了系統性壓迫。
+freedom; /ˈfriːdəm/;自由;The characters fought for their freedom.;角色們為他們的自由而戰。
+hope; /hoʊp/;希望;The movie offered a glimmer of hope.;這部電影帶來了一線希望。
+revolution; /ˌrɛvəˈluːʃən/;革命;The revolution was inevitable.;革命是不可避免的。
+conflict; /ˈkɒnflɪkt/;衝突;The story centered on human-machine conflict.;故事圍繞人機衝突展開。
+war; /wɔːr/;戰爭;A devastating war broke out.;一場毀滅性的戰爭爆發了。
+survival; /sərˈvaɪvl/;生存;It was a struggle for survival.;這是一場生存之戰。
+exploration; /ˌɛkspləˈreɪʃən/;探索;Space exploration was their goal.;太空探索是他們的目標。
+discovery; /dɪˈskʌvəri/;發現;They made a shocking discovery.;他們做出了一個令人震驚的發現。
+mystery; /ˈmɪstəri/;謎團;The film presented an intriguing mystery.;這部電影呈現了一個引人入勝的謎團。
+phenomenon; /fəˈnɒmɪnən/;現象;They studied the strange phenomenon.;他們研究了這個奇怪的現象。
+anomaly; /əˈnɒməli/;異常;A spatial anomaly was detected.;檢測到一個空間異常。
+cosmology; /kɒzˈmɒlədʒi/;宇宙學;The film touched upon cosmology.;這部電影觸及了宇宙學。
+physics; /ˈfɪzɪks/;物理學;Quantum physics was central to the plot.;量子物理學是情節的核心。
+future; /ˈfjuːtʃər/;未來;The future seemed uncertain.;未來似乎充滿不確定性。
+prognosis; /prɒɡˈnoʊsɪs/;預測;The prognosis for humanity was grim.;人類的預測很嚴峻。
+implant; /ˈɪmplɑːnt/;植入物;He had a neural implant.;他有一個神經植入物。
+exoskeleton; /ˌɛksoʊˈskɛlɪtən/;外骨骼;The soldiers wore powerful exoskeletons.;士兵們穿著強大的外骨骼。
+drone; /droʊn/;無人機;Drones patrolled the skies.;無人機巡邏天空。
+network; /ˈnɛtwɜːrk/;網路;A global network connected everyone.;一個全球網路連接了每個人。
+hacker; /ˈhækərər/;駭客;The hacker infiltrated the system.;駭客入侵了系統。
+virus; /ˈvaɪrəs/;病毒;A deadly virus spread rapidly.;一種致命病毒迅速蔓延。
+quarantine; /ˈkwɒrəntiːn/;隔離;The city was put under quarantine.;城市被隔離。
+mutation; /mjuːˈteɪʃən/;突變;The virus caused genetic mutations.;病毒導致基因突變。

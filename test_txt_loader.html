@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試 TXT 檔案讀取器</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .vocabulary-item {
+            margin: 10px 0;
+            padding: 10px;
+            background: #f5f5f5;
+            border-radius: 3px;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 3px;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 TXT 檔案讀取器測試頁面</h1>
+    
+    <div class="test-section">
+        <h2>📚 載入狀態</h2>
+        <div id="load-status" class="status info">正在載入單字資料...</div>
+        <button onclick="checkLoadStatus()">檢查載入狀態</button>
+        <button onclick="reloadAll()">重新載入所有資料</button>
+    </div>
+    
+    <div class="test-section">
+        <h2>🇺🇸 英語分類測試</h2>
+        <button onclick="testEnglishCategory('english_news')">測試英語新聞用語</button>
+        <button onclick="testEnglishCategory('english_american_comics')">測試英語美國漫畫用語</button>
+        <button onclick="testEnglishCategory('english_entertainment')">測試英語演藝新聞用語</button>
+        <button onclick="testEnglishCategory('english_hollywood')">測試英語好萊塢電影台詞</button>
+        <div id="english-test-results"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>🇯🇵 日語分類測試</h2>
+        <button onclick="testJapaneseCategory('japanese_anime')">測試日語動漫用語</button>
+        <button onclick="testJapaneseCategory('japanese_entertainment')">測試日語演藝新聞用語</button>
+        <button onclick="testJapaneseCategory('japanese_movie')">測試日語電影用語</button>
+        <button onclick="testJapaneseCategory('japanese_news')">測試日語新聞用語</button>
+        <button onclick="testJapaneseCategory('japanese_tv_media')">測試日語電視與媒體用語</button>
+        <button onclick="testJapaneseCategory('japanese_music_concert')">測試日語音樂與演唱會用語</button>
+        <button onclick="testJapaneseCategory('japanese_fashion_beauty')">測試日語時尚與美容用語</button>
+        <div id="japanese-test-results"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>🔤 音標檔案測試</h2>
+        <button onclick="testPhoneticCategory('korean_hangeul')">測試韓語四十音</button>
+        <button onclick="testPhoneticCategory('japanese_hiragana')">測試日語平假名</button>
+        <button onclick="testPhoneticCategory('japanese_katakana')">測試日語片假名</button>
+        <div id="phonetic-test-results"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>📊 資料統計</h2>
+        <div id="data-stats"></div>
+    </div>
+
+    <!-- 引入 txt 檔案讀取器 -->
+    <script src="txt_loader.js"></script>
+    
+    <script>
+        // 等待單字資料載入完成
+        window.addEventListener('vocabularyLoaded', function() {
+            document.getElementById('load-status').className = 'status success';
+            document.getElementById('load-status').textContent = '✅ 所有單字資料載入完成！';
+            updateDataStats();
+        });
+        
+        // 檢查載入狀態
+        function checkLoadStatus() {
+            if (typeof txtVocabularyData !== 'undefined') {
+                const categories = Object.keys(txtVocabularyData);
+                const totalWords = categories.reduce((sum, cat) => sum + txtVocabularyData[cat].length, 0);
+                
+                document.getElementById('load-status').className = 'status info';
+                document.getElementById('load-status').textContent = 
+                    `📊 已載入 ${categories.length} 個分類，共 ${totalWords} 個單字`;
+            } else {
+                document.getElementById('load-status').className = 'status error';
+                document.getElementById('load-status').textContent = '❌ txtVocabularyData 未定義';
+            }
+        }
+        
+        // 重新載入所有資料
+        async function reloadAll() {
+            if (typeof reloadAllVocabulary === 'function') {
+                document.getElementById('load-status').className = 'status info';
+                document.getElementById('load-status').textContent = '🔄 正在重新載入...';
+                
+                await reloadAllVocabulary();
+                
+                document.getElementById('load-status').className = 'status success';
+                document.getElementById('load-status').textContent = '✅ 重新載入完成！';
+                updateDataStats();
+            }
+        }
+        
+        // 測試英語分類
+        function testEnglishCategory(category) {
+            const resultsDiv = document.getElementById('english-test-results');
+            const vocabulary = getVocabularyByCategory(category);
+            
+            if (vocabulary && vocabulary.length > 0) {
+                let html = `<h3>${category} (${vocabulary.length} 個單字)</h3>`;
+                vocabulary.slice(0, 3).forEach((word, index) => {
+                    html += `
+                        <div class="vocabulary-item">
+                            <strong>${index + 1}. ${word.english || 'N/A'}</strong><br>
+                            音標: ${word.phonetic || 'N/A'}<br>
+                            翻譯: ${word.meaning || 'N/A'}<br>
+                            例句: ${word.example || 'N/A'}<br>
+                            例句翻譯: ${word.exampleTrans || 'N/A'}
+                        </div>
+                    `;
+                });
+                if (vocabulary.length > 3) {
+                    html += `<p>... 還有 ${vocabulary.length - 3} 個單字</p>`;
+                }
+                resultsDiv.innerHTML = html;
+            } else {
+                resultsDiv.innerHTML = `<p class="error">❌ ${category} 沒有資料</p>`;
+            }
+        }
+        
+        // 測試日語分類
+        function testJapaneseCategory(category) {
+            const resultsDiv = document.getElementById('japanese-test-results');
+            const vocabulary = getVocabularyByCategory(category);
+            
+            if (vocabulary && vocabulary.length > 0) {
+                let html = `<h3>${category} (${vocabulary.length} 個單字)</h3>`;
+                vocabulary.slice(0, 3).forEach((word, index) => {
+                    html += `
+                        <div class="vocabulary-item">
+                            <strong>${index + 1}. ${word.japanese || 'N/A'}</strong><br>
+                            羅馬拼音: ${word.roman || 'N/A'}<br>
+                            翻譯: ${word.meaning || 'N/A'}<br>
+                            例句: ${word.example || 'N/A'}<br>
+                            例句翻譯: ${word.exampleTrans || 'N/A'}
+                        </div>
+                    `;
+                });
+                if (vocabulary.length > 3) {
+                    html += `<p>... 還有 ${vocabulary.length - 3} 個單字</p>`;
+                }
+                resultsDiv.innerHTML = html;
+            } else {
+                resultsDiv.innerHTML = `<p class="error">❌ ${category} 沒有資料</p>`;
+            }
+        }
+        
+        // 測試音標檔案
+        function testPhoneticCategory(category) {
+            const resultsDiv = document.getElementById('phonetic-test-results');
+            const vocabulary = getVocabularyByCategory(category);
+            
+            if (vocabulary && vocabulary.length > 0) {
+                let html = `<h3>${category} (${vocabulary.length} 個音標)</h3>`;
+                vocabulary.slice(0, 5).forEach((item, index) => {
+                    if (category === 'korean_hangeul') {
+                        html += `
+                            <div class="vocabulary-item">
+                                <strong>${index + 1}. ${item.hangeul || 'N/A'}</strong><br>
+                                羅馬拼音: ${item.roman || 'N/A'}<br>
+                                發音: ${item.pronunciation || 'N/A'}<br>
+                                單字: ${item.word || 'N/A'}<br>
+                                翻譯: ${item.meaning || 'N/A'}
+                            </div>
+                        `;
+                    } else if (category === 'japanese_hiragana') {
+                        html += `
+                            <div class="vocabulary-item">
+                                <strong>${index + 1}. ${item.hiragana || 'N/A'}</strong><br>
+                                片假名: ${item.katakana || 'N/A'}<br>
+                                羅馬拼音: ${item.roman || 'N/A'}<br>
+                                發音: ${item.pronunciation || 'N/A'}<br>
+                                單字: ${item.word || 'N/A'}<br>
+                                翻譯: ${item.meaning || 'N/A'}
+                            </div>
+                        `;
+                    } else if (category === 'japanese_katakana') {
+                        html += `
+                            <div class="vocabulary-item">
+                                <strong>${index + 1}. ${item.katakana || 'N/A'}</strong><br>
+                                平假名: ${item.hiragana || 'N/A'}<br>
+                                羅馬拼音: ${item.roman || 'N/A'}<br>
+                                發音: ${item.pronunciation || 'N/A'}<br>
+                                單字: ${item.word || 'N/A'}<br>
+                                翻譯: ${item.meaning || 'N/A'}
+                            </div>
+                        `;
+                    }
+                });
+                if (vocabulary.length > 5) {
+                    html += `<p>... 還有 ${vocabulary.length - 5} 個音標</p>`;
+                }
+                resultsDiv.innerHTML = html;
+            } else {
+                resultsDiv.innerHTML = `<p class="error">❌ ${category} 沒有資料</p>`;
+            }
+        }
+        
+        // 更新資料統計
+        function updateDataStats() {
+            if (typeof txtVocabularyData !== 'undefined') {
+                const categories = Object.keys(txtVocabularyData);
+                const totalWords = categories.reduce((sum, cat) => sum + txtVocabularyData[cat].length, 0);
+                
+                let html = '<h3>📈 載入統計</h3>';
+                html += `<p><strong>總分類數:</strong> ${categories.length}</p>`;
+                html += `<p><strong>總單字數:</strong> ${totalWords}</p>`;
+                html += '<h4>各分類詳細統計:</h4>';
+                
+                categories.forEach(cat => {
+                    const wordCount = txtVocabularyData[cat].length;
+                    html += `<p>• ${cat}: ${wordCount} 個單字</p>`;
+                });
+                
+                document.getElementById('data-stats').innerHTML = html;
+            }
+        }
+        
+        // 頁面載入完成後自動檢查狀態
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(checkLoadStatus, 2000); // 2秒後檢查狀態
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試匯出功能修復</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .word-item {
+            border: 1px solid #ccc;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .word-field {
+            margin: 10px 0;
+        }
+        .word-field label {
+            display: inline-block;
+            width: 100px;
+            font-weight: bold;
+        }
+        .word-field input, .word-field textarea {
+            width: 300px;
+            padding: 5px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+        }
+        .word-field textarea {
+            height: 60px;
+            resize: vertical;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .btn-secondary {
+            background-color: #6c757d;
+        }
+        .btn-secondary:hover {
+            background-color: #545b62;
+        }
+        .export-preview {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: monospace;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 測試匯出功能修復</h1>
+    
+    <div class="test-section">
+        <h2>📝 測試步驟</h2>
+        <ol>
+            <li>在下方輸入欄位中填入單字資料（包括單字意思）</li>
+            <li>點擊「預覽匯出內容」按鈕查看 TXT 內容</li>
+            <li>點擊「匯出 TXT 檔案」按鈕下載檔案</li>
+            <li>檢查下載的檔案是否包含單字意思欄位</li>
+        </ol>
+    </div>
+    
+    <div class="test-section">
+        <h3>✏️ 編輯單字資料</h3>
+        <div id="words-editor">
+            <div class="word-item">
+                <div class="word-field">
+                    <label>單字：</label>
+                    <input type="text" id="word1" value="안녕하세요" onchange="updateTestWord(0, 'word', this.value)">
+                </div>
+                <div class="word-field">
+                    <label>音標：</label>
+                    <input type="text" id="phonetic1" value="annyeonghaseyo" onchange="updateTestWord(0, 'phonetic', this.value)">
+                </div>
+                <div class="word-field">
+                    <label>單字意思：</label>
+                    <input type="text" id="meaning1" value="你好" onchange="updateTestWord(0, 'meaning', this.value)">
+                </div>
+                <div class="word-field">
+                    <label>例句：</label>
+                    <textarea id="example1" onchange="updateTestWord(0, 'example', this.value)">안녕하세요, 만나서 반갑습니다.</textarea>
+                </div>
+                <div class="word-field">
+                    <label>例句翻譯：</label>
+                    <textarea id="exampleTrans1" onchange="updateTestWord(0, 'exampleTrans', this.value)">你好，很高興見到你。</textarea>
+                </div>
+            </div>
+            
+            <div class="word-item">
+                <div class="word-field">
+                    <label>單字：</label>
+                    <input type="text" id="word2" value="감사합니다" onchange="updateTestWord(1, 'word', this.value)">
+                </div>
+                <div class="word-field">
+                    <label>音標：</label>
+                    <input type="text" id="phonetic2" value="gamsahamnida" onchange="updateTestWord(1, 'phonetic', this.value)">
+                </div>
+                <div class="word-field">
+                    <label>單字意思：</label>
+                    <input type="text" id="meaning2" value="謝謝" onchange="updateTestWord(1, 'meaning', this.value)">
+                </div>
+                <div class="word-field">
+                    <label>例句：</label>
+                    <textarea id="example2" onchange="updateTestWord(1, 'example', this.value)">도와주셔서 감사합니다.</textarea>
+                </div>
+                <div class="word-field">
+                    <label>例句翻譯：</label>
+                    <textarea id="exampleTrans2" onchange="updateTestWord(1, 'exampleTrans', this.value)">謝謝你的幫助。</textarea>
+                </div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <button onclick="previewExport()">👁️ 預覽匯出內容</button>
+            <button onclick="exportTxt()" class="btn-secondary">💾 匯出 TXT 檔案</button>
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h3>📋 匯出內容預覽</h3>
+        <div id="export-preview" class="export-preview">點擊「預覽匯出內容」按鈕查看 TXT 內容...</div>
+    </div>
+
+    <script>
+        // 測試用的分類資料
+        let testCategory = {
+            id: 'test_korean',
+            name: '測試韓語分類',
+            filename: 'test_korean',
+            language: 'korean',
+            description: '測試用的韓語分類',
+            words: [
+                {
+                    word: '안녕하세요',
+                    phonetic: 'annyeonghaseyo',
+                    meaning: '你好',
+                    example: '안녕하세요, 만나서 반갑습니다.',
+                    exampleTrans: '你好，很高興見到你。'
+                },
+                {
+                    word: '감사합니다',
+                    phonetic: 'gamsahamnida',
+                    meaning: '謝謝',
+                    example: '도와주셔서 감사합니다.',
+                    exampleTrans: '謝謝你的幫助。'
+                }
+            ]
+        };
+        
+        // 更新測試單字
+        function updateTestWord(index, field, value) {
+            if (testCategory.words[index]) {
+                testCategory.words[index][field] = value;
+                console.log(`更新單字 ${index}, 欄位 ${field}: ${value}`);
+            }
+        }
+        
+        // 預覽匯出內容
+        function previewExport() {
+            let txtContent = `# ${testCategory.name}\n`;
+            txtContent += `# 語言：${testCategory.language}\n`;
+            txtContent += `# 描述：${testCategory.description}\n`;
+            txtContent += `# 格式：單字;音標;單字意思;例句;例句翻譯\n\n`;
+            
+            testCategory.words.forEach(word => {
+                if (word.word.trim()) {
+                    txtContent += `${word.word};${word.phonetic || ''};${word.meaning || ''};${word.example || ''};${word.exampleTrans || ''}\n`;
+                }
+            });
+            
+            document.getElementById('export-preview').textContent = txtContent;
+        }
+        
+        // 匯出 TXT 檔案
+        function exportTxt() {
+            let txtContent = `# ${testCategory.name}\n`;
+            txtContent += `# 語言：${testCategory.language}\n`;
+            txtContent += `# 描述：${testCategory.description}\n`;
+            txtContent += `# 格式：單字;音標;單字意思;例句;例句翻譯\n\n`;
+            
+            testCategory.words.forEach(word => {
+                if (word.word.trim()) {
+                    txtContent += `${word.word};${word.phonetic || ''};${word.meaning || ''};${word.example || ''};${word.exampleTrans || ''}\n`;
+                }
+            });
+            
+            // 創建下載連結
+            const blob = new Blob([txtContent], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${testCategory.filename}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            
+            alert('TXT 檔案已下載！請檢查檔案內容是否包含單字意思欄位。');
+        }
+        
+        // 頁面載入完成後初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('測試頁面已載入');
+            console.log('測試分類資料:', testCategory);
+        });
+    </script>
+</body>
+</html>
+

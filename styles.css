@@ -1,0 +1,1045 @@
+/* ============================================================================
+   ?? �h�y���ǲߺ����˦��� - �ץ���
+   ============================================================================
+   �@�̡GAI Assistant
+   �\��G�T�����]�p�B�d��½��ʵe�B���[����
+   �ץ��G�d��½����r���|���D
+   ============================================================================ */
+
+/* ============================================================================
+   ?? ����˦�
+   ============================================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft JhengHei", "�L�n������", Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ============================================================================
+   ?? �e���˦�
+   ============================================================================ */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ============================================================================
+   ?? ���D�˦�
+   ============================================================================ */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ============================================================================
+   ?? �D�n���Ҽ˦�
+   ============================================================================ */
+.main-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 10px;
+}
+
+.main-tab-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    min-width: 140px;
+}
+
+.main-tab-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.main-tab-btn.active {
+    background: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+
+
+/* ============================================================================
+   ??yҼ˦�
+   ============================================================================ */
+.sub-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.sub-tab-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    min-width: 120px;
+}
+
+.sub-tab-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.sub-tab-btn.active {
+    background: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ============================================================================
+   ?? ���Ҥ��e�˦�
+   ============================================================================ */
+.tab-content {
+    display: none;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+.lang-content {
+    display: none;
+}
+
+.lang-content.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+/* ============================================================================
+   ?? Flash Card �e��
+   ============================================================================ */
+.flashcard-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+    align-items: start;
+}
+
+/* ============================================================================
+   ?? Flash Card �˦� - �ץ���
+   ============================================================================ */
+.flashcard {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    border: 2px solid transparent;
+    min-height: 200px;
+    height: auto;
+    display: flex;
+    align-items: stretch;
+}
+
+/* 移除 hover 效果 */
+/* .flashcard:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    z-index: 10;
+    border-color: rgba(102, 126, 234, 0.3);
+} */
+
+/* 卡片翻轉樣式 */
+.flashcard.flipped {
+    transform: translateY(0) scale(1.02) rotateY(180deg);
+    border-color: rgba(118, 75, 162, 0.5);
+}
+
+
+
+/* 卡片背景漸層效果 */
+.flashcard::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 15px;
+    pointer-events: none;
+}
+
+/* 移除 hover 時的漸層背景效果 */
+/* .flashcard:hover::before {
+    opacity: 1;
+} */
+
+/* ============================================================================
+   ??d½ʵe - �ץ���
+   ============================================================================ */
+.flashcard-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+    display: flex;
+    align-items: stretch;
+}
+
+.flashcard.flipped .flashcard-inner {
+    transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg);
+}
+
+.flashcard-front, .flashcard-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; -webkit-backface-visibility: hidden; -moz-backface-visibility: hidden; -ms-backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+    min-height: 200px;
+}
+
+.flashcard-back {
+    transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -ms-transform: rotateY(180deg); -webkit-transform: rotateY(180deg); -moz-transform: rotateY(180deg); -ms-transform: rotateY(180deg);
+}
+
+/* ============================================================================
+   ?? �u�ƪ���r�˦� - ����W�X�M����
+   ============================================================================ */
+/* �D�n��r (���y�B�^�y�B��y) */
+.korean-text, .japanese-text, .english-text {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* ����/ù������ */
+.roman-text, .phonetic-text {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+    font-style: italic;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+}
+
+/* ����N�� */
+.meaning-text {
+    font-size: 1.1rem;
+    color: #34495e;
+    font-weight: 500;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+}
+
+/* �ҥy */
+.example-text {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    margin-top: 15px;
+    font-style: italic;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+}
+
+/* ============================================================================
+   ?? �ۭq��r����˦�
+   ============================================================================ */
+
+
+/* ============================================================================
+   ?? �i�ױ��˦�
+   ============================================================================ */
+
+
+/* ============================================================================
+   ?? �ʵe�ĪG
+   ============================================================================ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.flashcard {
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================================================
+   ?? �T�����]�p
+   ============================================================================ */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .main-tabs {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .main-tab-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .sub-tabs {
+        justify-content: center;
+    }
+    
+    .sub-tab-btn {
+        font-size: 0.9rem;
+        padding: 10px 16px;
+    }
+    
+    .flashcard-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .flashcard {
+        padding: 20px;
+        min-height: 200px;
+        height: auto;
+    }
+    
+    /* 移除 hover 效果 */
+    /* .flashcard:hover {
+        transform: translateY(-6px) scale(1.01);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    } */
+    
+    .korean-text, .japanese-text, .english-text {
+        font-size: 2rem;
+    }
+    
+    .roman-text, .phonetic-text {
+        font-size: 1rem;
+    }
+    
+    .meaning-text {
+        font-size: 1rem;
+    }
+    
+    .example-text {
+        font-size: 1rem;
+    }
+    
+
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .main-tab-btn {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+    
+    .sub-tab-btn {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+    }
+    
+    .flashcard {
+        padding: 15px;
+        min-height: 180px;
+        height: auto;
+    }
+    
+    .korean-text, .japanese-text, .english-text {
+        font-size: 1.8rem;
+    }
+    
+    .roman-text, .phonetic-text {
+        font-size: 0.9rem;
+    }
+    
+    .meaning-text {
+        font-size: 0.9rem;
+    }
+    
+    .example-text {
+        font-size: 0.9rem;
+    }
+    
+    .flashcard-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+
+}
+/* ============================================================================
+   ?? ��r�d�������˦� - ����|
+   ============================================================================ */
+.front-foreign-text {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* 長句子的字體大小調整 */
+.front-foreign-text.long-text {
+    font-size: 2rem;
+}
+
+.front-foreign-text.very-long-text {
+    font-size: 1.8rem;
+}
+
+.front-phonetic-text {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+    font-style: italic;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+}
+
+.front-hint-text {
+    font-size: 1.1rem;
+    color: #e74c3c;
+    font-weight: 500;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+}
+
+/* ============================================================================
+   ?? ��r�d���I���˦� - ����|
+   ============================================================================ */
+/* 卡片背面文字樣式 - 翻轉後 */
+.back-meaning-text {
+    font-size: 2.5rem;
+    color: #34495e;
+    font-weight: 600;
+    margin: 0 0 20px 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 長句子的背面字體大小調整 */
+.back-meaning-text.long-text {
+    font-size: 2rem;
+}
+
+.back-meaning-text.very-long-text {
+    font-size: 1.8rem;
+}
+
+.back-example-text {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    font-style: italic;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+    text-align: center;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.back-example-trans-text {
+    font-size: 1.2rem;
+    color: #e74c3c;
+    font-weight: 500;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    line-height: 1.4;
+    margin-top: 8px;
+    padding: 8px 12px;
+    background-color: rgba(231, 76, 60, 0.1);
+    border-radius: 8px;
+    border-left: 3px solid #e74c3c;
+}
+
+/* ============================================================================
+   ??jí|r - ץ
+   ============================================================================ */
+/*j½ɪ|r */
+.flashcard:not(.flipped) .flashcard-back {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.flashcard.flipped .flashcard-front {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ============================================================================
+   ?? ץ½rkۤϰD
+   ============================================================================ */
+/* ץ½rkۤϪD */
+.flashcard-back {
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+    -moz-transform: rotateY(180deg);
+    -ms-transform: rotateY(180deg);
+}
+
+/* ץIrV -s */
+.flashcard-back .back-meaning-text,
+.flashcard-back .back-example-text,
+.flashcard-back .back-example-trans-text,
+.flashcard-back .meaning-text,
+.flashcard-back .example-text {
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+    -moz-transform: rotateY(180deg);
+    -ms-transform: rotateY(180deg);
+}
+
+/* ========================================
+====================================
+     ??^yr˦
+     ========================================
+==================================== */
+
+.vocabulary-categories {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    color: white;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.vocabulary-categories h3 {
+    margin: 0 0 25px 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: white;
+}
+
+.category-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 分類按鈕樣式已統一到上方 */
+
+/* 英語分類按鈕樣式已統一到上方 */
+
+.vocabulary-display {
+    display: none;
+}
+
+.vocabulary-display.active {
+    display: block;
+}
+
+
+
+
+
+/* ============================================================================
+   ?? 語言標籤按鈕樣式
+   ============================================================================ */
+.language-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.lang-tab-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: #2c3e50;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    min-width: 120px;
+}
+
+.lang-tab-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.lang-tab-btn.active {
+    background: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ============================================================================
+   ?? 控制按鈕樣式
+   ============================================================================ */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.controls button {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: #2c3e50;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    min-width: 120px;
+}
+
+.controls button:hover {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.controls button:active {
+    transform: translateY(0);
+}
+
+/* ============================================================================
+   ?? 分類按鈕樣式統一
+   ============================================================================ */
+.category-btn, .english-category-btn, .korean-category-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: #2c3e50;
+    padding: 18px 22px;
+    border-radius: 18px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    min-width: 160px;
+}
+
+.category-btn:hover, .english-category-btn:hover, .korean-category-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.category-btn.active, .english-category-btn.active, .korean-category-btn.active {
+    background: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+/* ============================================================================
+   ?? 管理分類樣式
+   ============================================================================ */
+
+.category-management {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.category-management h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+}
+
+.category-management h3 {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 10px;
+}
+
+/* 新增分類表單樣式 */
+.add-category-form {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #e9ecef;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #495057;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 10px;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+    transform: translateY(-1px);
+}
+
+/* 現有分類列表樣式 */
+.existing-categories {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #e9ecef;
+}
+
+.category-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.category-item:hover {
+    border-color: #667eea;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+}
+
+.category-info {
+    flex: 1;
+}
+
+.category-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.category-details {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.category-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-edit,
+.btn-delete,
+.btn-secondary {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn-edit {
+    background: #28a745;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #218838;
+}
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #c82333;
+}
+
+/* 分類編輯器樣式 */
+.category-editor {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+    margin-bottom: 30px;
+}
+
+.editor-controls {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.words-list {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.word-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.word-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.word-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.word-field label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #495057;
+}
+
+.word-field input,
+.word-field textarea {
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.word-field textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.word-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-remove-word {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.btn-remove-word:hover {
+    background: #c82333;
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+    .word-fields {
+        grid-template-columns: 1fr;
+    }
+    
+    .category-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .category-actions {
+        margin-top: 15px;
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

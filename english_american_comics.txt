@@ -1,0 +1,160 @@
+英語美國漫畫用語單字資料
+這個檔案包含美國漫畫相關的英語單字，用於多語言學習應用程式
+
+superhero;/ˈsuːpəriːrəʊ/;超級英雄;Batman is a famous superhero.;蝙蝠俠是著名的超級英雄。
+villain;/ˈvɪlən/;反派;The Joker is Batman's greatest villain.;小丑是蝙蝠俠最大的敵人。
+origin;/ˈɒrɪdʒɪn/;起源;Superman's origin story is well-known.;超人的起源故事眾所周知。
+powers;/ˈpaʊəz/;超能力;Wonder Woman has incredible powers.;神力女超人有令人難以置信的超能力。
+justice;/ˈdʒʌstɪs/;正義;Justice League protects the world.;正義聯盟保護世界。
+universe;/ˈjuːnɪvɜːs/;宇宙;DC Universe is vast and complex.;DC宇宙廣闊而複雜。
+crossover;/ˈkrɒsəʊvə/;跨界;The crossover event was epic.;跨界事件非常壯觀。
+reboot;/riːˈbuːt/;重啟;DC Comics announced a reboot.;DC漫畫宣布重啟。
+sidekick;/ˈsaɪdkɪk/;助手;Robin is Batman's loyal sidekick.;羅賓是蝙蝠俠忠實的助手。
+costume;/ˈkɒstjuːm/;服裝;Superheroes wear colorful costumes.;超級英雄穿著色彩鮮豔的服裝。
+secret identity;/ˈsiːkrət aɪˈdentəti/;秘密身份;Clark Kent is Superman's secret identity.;克拉克·肯特是超人的秘密身份。
+arch-nemesis;/ɑːtʃ ˈneməsɪs/;宿敵;Lex Luthor is Superman's arch-nemesis.;雷克斯·路瑟是超人的宿敵。
+team-up;/tiːm ʌp/;合作;The team-up between heroes was amazing.;英雄們的合作令人驚嘆。
+origin story;/ˈɒrɪdʒɪn ˈstɔːri/;起源故事;Every superhero has an origin story.;每個超級英雄都有起源故事。
+superhuman;/ˌsuːpəˈhjuːmən/;超人類的;Superman has superhuman strength.;超人有超人類的力量。
+alter ego;/ˌɔːltər ˈiːɡəʊ/;另一面;Bruce Wayne is Batman's alter ego.;布魯斯·韋恩是蝙蝠俠的另一面。
+comic book;/ˈkɒmɪk bʊk/;漫畫書;I love reading comic books.;我喜歡讀漫畫書。
+graphic novel;/ˌɡræfɪk ˈnɒvl/;圖像小說;Watchmen is a famous graphic novel.;《守護者》是著名的圖像小說。
+supervillain;/ˌsuːpəˈvɪlən/;超級反派;Darkseid is a powerful supervillain.;達克賽德是強大的超級反派。
+heroic;/hɪˈrəʊɪk/;英雄的;His heroic actions saved many lives.;他的英雄行為拯救了許多生命。
+Metropolis;/mɪˈtrɒpəlɪs/;大都會;Superman protects the city of Metropolis from threats.;超人保護大都會免受威脅。
+Gotham City;/ˈɡɒθəm ˈsɪti/;高譚市;Batman tirelessly patrols Gotham City's dark streets.;蝙蝠俠不知疲倦地巡邏高譚市黑暗的街道。
+Justice League International;/ˈdʒʌstɪs liːɡ ˌɪntərˈnæʃnəl/;國際正義聯盟;The Justice League International expanded its roster with new heroes.;國際正義聯盟增加了新英雄成員。
+Daily Planet;/ˈdeɪli ˈplænɪt/;每日星球報;Clark Kent works as a mild-mannered reporter at the Daily Planet.;克拉克·肯特在每日星球報擔任溫文爾雅的記者。
+Batcave;/ˈbætˌkeɪv/;蝙蝠洞;The Batcave serves as Batman's secret headquarters and laboratory.;蝙蝠洞是蝙蝠俠的秘密總部和實驗室。
+Fortress of Solitude;/ˈfɔːrtrɪs əv ˈsɒlɪtuːd/;孤獨堡壘;Superman retreats to his Fortress of Solitude for peace and reflection.;超人退隱到他的孤獨堡壘尋求平靜和反思。
+The Watchmen;/ðə ˈwɒtʃmən/;守護者 (團隊);The characters in The Watchmen grapple with complex moral dilemmas.;《守護者》中的角色掙扎於複雜的道德困境。
+Barry Allen;/ˈbæri ˈælən/;貝瑞·艾倫 (閃電俠本名);Barry Allen is the most well-known iteration of The Flash.;貝瑞·艾倫是最廣為人知的閃電俠版本。
+Wonder Woman;/ˈwʌndər ˈwʊmən/;神力女超人;Wonder Woman is a founding member of the Justice League.;神力女超人是正義聯盟的創始成員。
+Aquaman;/ˈækwəmæn/;水行俠;Aquaman rules the underwater kingdom of Atlantis.;水行俠統治著水下王國亞特蘭提斯。
+Cyborg;/ˈsaɪbɔːrɡ/;鋼骨;Cyborg's body is enhanced with advanced cybernetic technology.;鋼骨的身體透過先進的電子機械技術得到了強化。
+Green Lantern;/ɡriːn ˈlæntərn/;綠光戰警;The Green Lantern Corps protects the universe with their power rings.;綠光戰警軍團用他們的能量戒指保護宇宙。
+Martian Manhunter;/ˈmɑːrʃən ˈmænhʌntər/;火星獵人;Martian Manhunter possesses shapeshifting and telepathic abilities.;火星獵人擁有變形和心靈感應能力。
+Joker;/ˈdʒoʊkər/;小丑;The Joker is Batman's most iconic and chaotic foe.;小丑是蝙蝠俠最具代表性且最混亂的敵人。
+Riddler;/ˈrɪdlər/;謎語人;The Riddler challenges Batman with elaborate and deadly puzzles.;謎語人以精心設計且致命的謎題挑戰蝙蝠俠。
+Penguin;/ˈpeŋɡwɪn/;企鵝人;The Penguin operates a criminal empire from Gotham's underworld.;企鵝人在高譚市的黑社會經營著一個犯罪帝國。
+Two-Face;/tuː feɪs/;雙面人;Two-Face makes all his decisions based on the flip of a coin.;雙面人根據硬幣的翻轉來做出所有決定。
+Scarecrow;/ˈskerkroʊ/;稻草人;The Scarecrow uses fear gas to torment his victims.;稻草人使用恐懼毒氣來折磨他的受害者。
+Catwoman;/ˈkætwʊmən/;貓女;Catwoman is a master thief with a complex relationship with Batman.;貓女是一名技藝高超的竊賊，與蝙蝠俠有著複雜的關係。
+Commissioner Gordon;/kəˈmɪʃənər ˈɡɔːrdən/;高登局長;Commissioner Gordon is Batman's trusted ally in the Gotham City Police Department.;高登局長是蝙蝠俠在高譚市警察局中值得信賴的盟友。
+Alfred Pennyworth;/ˈælfrəd ˈpeniwɜːrθ/;阿福·潘尼沃斯;Alfred Pennyworth is Bruce Wayne's loyal butler and confidant.;阿福·潘尼沃斯是布魯斯·韋恩忠實的管家和知己。
+Rorschach;/ˈrɔːrʃɑːk/;羅夏 (守護者角色);Rorschach is a brutal vigilante in the world of Watchmen.;羅夏是《守護者》世界中的一個殘酷的義警。
+Dr. Manhattan;/dɒktər mænˈhætən/;曼哈頓博士 (守護者角色);Dr. Manhattan gained god-like powers after a quantum accident.;曼哈頓博士在一次量子事故後獲得了神一般的力量。
+The Comedian;/ðə kəˈmiːdiən/;笑匠 (守護者角色);The Comedian is a cynical and morally ambiguous former hero.;笑匠是一個憤世嫉俗且道德模糊的前英雄。
+Silk Spectre;/sɪlk ˈspektr/;絲魂 (守護者角色);Silk Spectre inherited her heroic mantle from her mother.;絲魂從她母親那裡繼承了她的英雄衣缽。
+Nite Owl;/naɪt aʊl/;夜梟 (守護者角色);Nite Owl is a technologically adept but insecure former hero.;夜梟是一個技術嫻熟但不自信的前英雄。
+Ozymandias;/ˌɒzɪˈmændiəs/;法老王 (守護者角色);Ozymandias is known as the smartest man on Earth in the Watchmen universe.;法老王在《守護者》宇宙中被譽為地球上最聰明的人。
+Speed Force;/spiːd fɔːrs/;神速力;The Speed Force is the extra-dimensional energy source for speedsters like The Flash.;神速力是像閃電俠這樣的極速者所使用的額外維度能量來源。
+Central City;/ˈsentrəl ˈsɪti/;中央城;Central City is the primary base of operations for The Flash.;中央城是閃電俠的主要行動基地。
+Rogues;/roʊɡz/;惡棍 (閃電俠反派群);The Flash frequently battles his Rogues; a group of recurring villains.;閃電俠經常與他的惡棍幫（一群經常出現的反派）作戰。
+Reverse-Flash;/rɪˈvɜːrs flæʃ/;逆閃電;The Reverse-Flash is the archenemy of The Flash.;逆閃電是閃電俠的宿敵。
+Scarlet Speedster;/ˈskɑːrlɪt ˈspiːdstər/;腥紅疾速者 (閃電俠別稱);The Scarlet Speedster can run faster than the speed of light.;腥紅疾速者能跑得比光速還快。
+Crisis on Infinite Earths;/ˈkraɪsɪs ɒn ˈɪnfɪnɪt ˈɜːrθs/;無限地球危機;Crisis on Infinite Earths was a monumental event that reshaped the DC Universe.;《無限地球危機》是一場重塑DC宇宙的劃時代事件。
+Darkseid;/ˈdɑːrksaɪd/;達克賽德;Darkseid is a powerful cosmic tyrant and a major threat to the Justice League.;達克賽德是一個強大的宇宙暴君，也是正義聯盟的主要威脅。
+Steppenwolf;/ˈstɛpənˌwʊlf/;荒原狼;Steppenwolf led an invasion of Earth for Darkseid in Justice League.;荒原狼在《正義聯盟》中為達克賽德率領入侵地球。
+Mother Box;/ˈmʌðər bɒks/;母盒;Mother Boxes are sentient， powerful supercomputers from the New Gods' world.;母盒是來自新神世界的有意識、強大的超級電腦。
+Apokolips;/əˈpɒkəlɪps/;天啟星;Apokolips is the harsh; war-torn home world of Darkseid.;天啟星是達克賽德嚴酷、飽受戰爭蹂getPath的家園。
+New Gods;/njuː ɡɒdz/;新神族;The New Gods are a race of powerful beings from the Fourth World.;新神族是來自第四世界的一群強大生物。
+Themyscira;/θɛmɪˈskɪrə/;天堂島 (神力女超人故鄉);Themyscira is the mystical island homeland of the Amazons.;天堂島是亞馬遜女戰士們的神奇家園。
+Atlantis;/ætˈlæntɪs/;亞特蘭提斯;Aquaman is the rightful king of the underwater city of Atlantis.;水行俠是水下城市亞特蘭提斯的合法國王。
+Watchtower;/ˈwɒtʃtaʊər/;瞭望塔 (正義聯盟基地);The Justice League operates from their orbital Watchtower headquarters.;正義聯盟從他們的軌道瞭望塔總部運作。
+Green Lantern Corps;/ɡriːn ˈlæntərn kɔːr/;綠光戰警軍團;The Green Lantern Corps is an intergalactic police force that patrols the universe.;綠光戰警軍團是一支巡邏宇宙的星際警察部隊。
+Krypton;/ˈkrɪptɒn/;氪星;Superman was sent to Earth from the dying planet Krypton.;超人從垂死的氪星被送往地球。
+Phantom Zone;/ˈfæntəm zoʊn/;幻影區;The Phantom Zone is a dimension used to imprison Kryptonian criminals.;幻影區是用來囚禁氪星罪犯的維度。
+Superman Family;/ˈsuːpərmæn ˈfæməlɪ/;超人家族;The Superman Family includes Superboy; Supergirl; and Krypto the Superdog.;超人家族包括超級男孩、超級女孩和超級狗氪普托。
+Bat-Family;/bæt ˈfæməlɪ/;蝙蝠家族;The Bat-Family consists of Batman's allies and proteges.;蝙蝠家族由蝙蝠俠的盟友和門徒組成。
+Arrowverse;/ˈæroʊvɜːrs/;綠箭宇宙;The Arrowverse is a shared television universe adapting DC Comics characters.;綠箭宇宙是一個改編DC漫畫角色的共享電視宇宙。
+DCEU;/ˌdiː siː iː ˈjuː/;DC擴展宇宙;The DCEU is the cinematic universe featuring DC Comics characters.;DCEU是呈現DC漫畫角色的電影宇宙。
+Multiverse;/ˈmʌltɪvɜːrs/;多元宇宙;The DC Multiverse consists of various parallel realities and Earths.;DC多元宇宙由各種平行現實和地球組成。
+Elseworlds;/ˈelswɜːrldz/;異世界;Elseworlds stories explore alternate timelines and non-canonical events in the DC Universe.;《異世界》故事探索DC宇宙中的替代時間線和非正史事件。
+LexCorp;/ˈlekskɔːrp/;雷克斯企業;LexCorp is the powerful conglomerate owned by Lex Luthor.;雷克斯企業是雷克斯·路瑟擁有的強大企業集團。
+Wayne Enterprises;/weɪn ˈentərˌpraɪzɪz/;韋恩企業;Wayne Enterprises is a multinational company owned by Bruce Wayne.;韋恩企業是布魯斯·韋恩擁有的跨國公司。
+Arkham Asylum;/ˈɑːrkəm əˈsaɪləm/;阿卡漢療養院;Arkham Asylum is a high-security psychiatric hospital for Gotham's most dangerous criminals.;阿卡漢療養院是高譚市最危險罪犯的高安全性精神病院。
+Daily Star;/ˈdeɪli stɑːr/;每日星報 (超人早年工作報社);Before the Daily Planet; Superman worked for the Daily Star.;在每日星球報之前，超人在每日星報工作。
+Gotham City Police Department (GCPD);/ˈɡɒθəm ˈsɪti pəˈliːs dɪˈpɑːrtmənt/;高譚市警察局;The GCPD frequently works with Batman to solve crimes.;高譚市警察局經常與蝙蝠俠合作偵破犯罪。
+Flash Museum;/flæʃ mjuˈziːəm/;閃電俠博物館;The Flash Museum in Central City celebrates the hero's legacy.;中央城的閃電俠博物館慶祝這位英雄的遺產。
+Keaton-verse;/ˈkiːtən vɜːrs/;基頓宇宙 (蝙蝠俠電影宇宙);The Keaton-verse refers to the Batman films starring Michael Keaton.;基頓宇宙指由麥可·基頓主演的蝙蝠俠電影。
+Reeve-verse;/riːv vɜːrs/;李維宇宙 (超人電影宇宙);The Reeve-verse encompasses the classic Superman films starring Christopher Reeve.;李維宇宙包含由克里斯多夫·李維主演的經典超人電影。
+Snyder Cut;/ˈsnaɪdər kʌt/;史奈德剪輯版;The Snyder Cut refers to Zack Snyder's director's cut of Justice League.;史奈德剪輯版指的是查克·史奈德導演剪輯版的《正義聯盟》。
+Doomsday;/ˈduːmdeɪ/;毀滅日;Doomsday is the monster responsible for Superman's death.;毀滅日是導致超人死亡的怪物。
+General Zod;/ˈdʒenərəl zɒd/;薩德將軍;General Zod is a Kryptonian military leader and a powerful foe of Superman.;薩德將軍是一名氪星軍事領袖，也是超人的強大敵人。
+Brainiac;/ˈbreɪniæk/;魔神腦;Brainiac is an extraterrestrial android and one of Superman's most intelligent enemies.;魔神腦是一個外星仿生人，也是超人最聰明的敵人之一。
+Ra's al Ghul;/ˈræz əl ˈɡuːl/;拉斯·奧·古;Ra's al Ghul is an immortal ecoterrorist and leader of the League of Assassins.;拉斯·奧·古是一位不朽的生態恐怖分子，也是刺客聯盟的首領。
+Bane;/beɪn/;班恩;Bane is a super-strong villain who famously broke Batman's back.;班恩是一個超強的反派，他曾打斷蝙蝠俠的脊椎。
+Mr. Freeze;/ˈmɪstər friːz/;急凍人;Mr. Freeze uses cryogenic technology in his criminal endeavors.;急凍人利用冷凍技術進行犯罪活動。
+Poison Ivy;/ˈpɔɪzn ˈaɪvi/;毒藤女;Poison Ivy is an eco-terrorist with control over plants.;毒藤女是一個能控制植物的生態恐怖分子。
+Harley Quinn;/ˈhɑːrli kwɪn/;哈莉·奎茵;Harley Quinn is the Joker's accomplice and love interest.;哈莉·奎茵是小丑的同夥和戀人。
+Deadshot;/ˈdedʃɒt/;死亡射手;Deadshot is an expert marksman and assassin.;死亡射手是一名射擊專家和刺客。
+Captain Boomerang;/ˈkæptɪn ˈbuːməræŋ/;迴旋鏢隊長;Captain Boomerang is a member of the Rogues and a master of boomerangs.;迴旋鏢隊長是惡棍幫的一員，也是迴旋鏢大師。
+Captain Cold;/ˈkæptɪn koʊld/;冷凍隊長;Captain Cold is the leader of the Rogues and a cold gun wielder.;冷凍隊長是惡棍幫的首領，也是冷凍槍的使用者。
+Gorilla Grodd;/ɡəˈrɪlə ɡrɒd/;大猩猩古魯德;Gorilla Grodd is a hyper-intelligent; telepathic gorilla and Flash's foe.;大猩猩古魯德是一個超智慧、有心靈感應的大猩猩，也是閃電俠的敵人。
+Jay Garrick;/dʒeɪ ˈɡærɪk/;傑伊·加里克 (初代閃電俠);Jay Garrick was the original Flash from the Golden Age of comics.;傑伊·加里克是漫畫黃金時代的初代閃電俠。
+Wally West;/ˈwɒli west/;沃利·韋斯特 (第三代閃電俠);Wally West was Kid Flash before becoming The Flash.;沃利·韋斯特在成為閃電俠之前是閃電小子。
+Bart Allen;/bɑːrt ˈælən/;巴特·艾倫 (第四代閃電俠);Bart Allen; also known as Impulse; is a descendant of Barry Allen.;巴特·艾倫，又名脈衝，是貝瑞·艾倫的後裔。
+Legion of Doom;/ˈliːdʒən əv duːm/;厄運軍團;The Legion of Doom is a supervillain organization that opposes the Justice League.;厄運軍團是一個對抗正義聯盟的超級惡棍組織。
+Crime Syndicate of America;/kraɪm ˈsɪndɪkət əv əˈmɛrɪkə/;美國犯罪辛迪加;The Crime Syndicate of America are evil counterparts of the Justice League from Earth-3.;美國犯罪辛迪加是來自地球-3的正義聯盟的邪惡對應者。
+Injustice League;/ɪnˈdʒʌstɪs liːɡ/;不義聯盟;The Injustice League is a recurring group of supervillains in the DC Universe.;不義聯盟是DC宇宙中經常出現的超級惡棍團體。
+JLA (Justice League of America);/ˌdʒeɪ ɛl ˈeɪ/;美國正義聯盟;The JLA is the flagship superhero team of the DC Universe.;美國正義聯盟是DC宇宙的旗艦超級英雄團隊。
+JSA (Justice Society of America);/ˌdʒeɪ ɛs ˈeɪ/;美國正義會社;The JSA is considered the first superhero team in comic book history.;美國正義會社被認為是漫畫史上第一個超級英雄團隊。
+Watchmen universe;/ˈwɒtʃmən ˈjuːnɪvɜːrs/;守護者宇宙;The Watchmen universe is known for its gritty realism and deconstruction of superhero tropes.;守護者宇宙以其嚴峻的現實主義和對超級英雄刻板印象的解構而聞名。
+Comedian's badge;/kəˈmiːdiənz bædʒ/;笑匠的徽章;The Comedian's badge is a central motif in the Watchmen narrative.;笑匠的徽章是《守護者》敘事中的核心主題。
+"Who Watches the Watchmen?";/"huː ˈwɒtʃɪz ðə ˈwɒtʃmən"/;「誰來守護守護者？」（守護者名言）;The question "Who Watches the Watchmen?" is a famous philosophical query from the graphic novel.;「誰來守護守護者？」是這部圖像小說中一句著名的哲學提問。
+Big Blue Boy Scout;/bɪɡ bluː bɔɪ skaʊt/;藍大個童子軍 (超人暱稱);Some characters mock Superman as the "Big Blue Boy Scout" due to his unwavering morality.;一些角色因為超人堅定不移的道德觀而嘲諷他為「藍大個童子軍」。
+Man of Steel;/mæn əv stiːl/;鋼鐵之軀 (超人別稱);Superman is often referred to as the Man of Steel.;超人常被稱為鋼鐵之軀。
+The Dark Knight;/ðə dɑːrk naɪt/;黑暗騎士 (蝙蝠俠別稱);Batman is famously known as The Dark Knight of Gotham City.;蝙蝠俠以高譚市的黑暗騎士而聞名。
+Crimson Comet;/ˈkrɪmzən ˈkɒmɪt/;猩紅彗星 (閃電俠別稱);The Crimson Comet streaks through the city at incredible speeds.;猩紅彗星以驚人的速度劃過城市。
+Zack Snyder's Justice League;/zæk ˈsnaɪdər juːstɪs liːɡ/;查克·史奈德之正義聯盟;Zack Snyder's Justice League offers a more complete vision of the film.;查克·史奈德之正義聯盟呈現了更完整的電影版本。
+Rebirth;/rɪˈbɜːrθ/;重生 (DC漫畫事件);DC Rebirth aimed to return the DC Universe to its core themes and characters.;DC重生旨在將DC宇宙恢復到其核心主題和角色。
+New 52;/njuː ˈfɪfti tuː/;新52 (DC漫畫重啟);The New 52 was a comprehensive relaunch of DC Comics' entire line.;新52是DC漫畫全線的全面重啟。
+Golden Age;/ˈɡoʊldən eɪdʒ/;黃金時代;The Golden Age of comic books saw the debut of many iconic superheroes.;漫畫的黃金時代見證了許多標誌性超級英雄的首次亮相。
+Silver Age;/ˈsɪlvər eɪdʒ/;白銀時代;The Silver Age brought a resurgence of superhero popularity and new scientific concepts.;白銀時代帶來了超級英雄人氣的復興和新的科學概念。
+Bronze Age;/brɒnz eɪdʒ/;青銅時代;The Bronze Age explored more mature and socially relevant themes in comics.;青銅時代的漫畫探討了更成熟和與社會相關的主題。
+Modern Age;/ˈmɒdərn eɪdʒ/;現代;The Modern Age of comics is characterized by diverse genres and artistic styles.;漫畫的現代以多樣的類型和藝術風格為特徵。
+Crisis;/ˈkraɪsɪs/;危機 (DC漫畫大事件);The term "Crisis" in DC Comics often refers to large-scale; universe-altering events.;在DC漫畫中，「危機」一詞通常指大規模、改變宇宙的事件。
+Infinite Earths;/ˈɪnfɪnɪt ˈɜːrθs/;無限地球;The concept of Infinite Earths allowed for multiple versions of characters and realities.;無限地球的概念允許存在多個版本的角色和現實。
+Convergence;/kənˈvɜːrdʒəns/;匯流 (DC漫畫事件);Convergence brought together characters from various timelines and Earths.;匯流將來自不同時間線和地球的角色匯集在一起。
+Flashpoint;/ˈflæʃpɔɪnt/;閃點 (閃電俠主導事件);Flashpoint was a pivotal event that led to the New 52 reboot.;閃點是導致新52重啟的關鍵事件。
+Smallville;/ˈsmɔːlˌvɪl/;小鎮 (超人成長地);Superman grew up in the rural town of Smallville.;超人在農村小鎮小鎮長大。
+Fort Rozz;/fɔːrt rɒz/;羅茲堡 (氪星監獄);Fort Rozz was a Kryptonian prison fortress in space.;羅茲堡是位於太空中的氪星監獄堡壘。
+Black Zero;/blæk ˈzɪəroʊ/;黑色零號 (氪星飛船/組織);The Black Zero was a Kryptonian warship used by General Zod.;黑色零號是薩德將軍使用的氪星戰艦。
+Crime Alley;/kraɪm ˈæli/;犯罪巷;Crime Alley is where Bruce Wayne's parents were murdered.;犯罪巷是布魯斯·韋恩的父母被謀殺的地方。
+Ace Chemicals;/eɪs ˈkɛmɪklz/;王牌化學工廠;Ace Chemicals is a factory where the Joker supposedly got his iconic appearance.;王牌化學工廠是小丑據說獲得其標誌性外貌的地方。
+Wayne Manor;/weɪn ˈmænər/;韋恩莊園;Wayne Manor is the ancestral home of the Wayne family and conceals the Batcave.;韋恩莊園是韋恩家族的祖傳住宅，並隱藏著蝙蝠洞。
+Arkham City;/ˈɑːrkəm ˈsɪti/;阿卡漢城;Arkham City is a walled-off district in Gotham used as a mega-prison.;阿卡漢城是高譚市內一個被圍牆隔開的區域，用作巨型監獄。
+Belle Reve;/bɛl riːv/;貝爾里夫 (監獄/自殺突擊隊基地);Belle Reve is a maximum-security prison and home to the Suicide Squad.;貝爾里夫是一座最高安全級別的監獄，也是自殺突擊隊的基地。
+Task Force X;/tæsk fɔːrs ɛks/;X特遣隊 (自殺突擊隊正式名稱);Task Force X is the official name for the Suicide Squad.;X特遣隊是自殺突擊隊的正式名稱。
+Trinity;/ˈtrɪnɪti/;三巨頭 (超人、蝙蝠俠、神力女超人);The Trinity refers to Superman; Batman; and Wonder Woman; the core of the Justice League.;三巨頭指的是超人、蝙蝠俠和神力女超人，他們是正義聯盟的核心。
+Founding members;/ˈfaʊndɪŋ ˈmɛmbərz/;創始成員;The original seven members are considered the Justice League's founding members.;最初的七名成員被認為是正義聯盟的創始成員。
+Cosmic Treadmill;/ˈkɒzmɪk ˈtrɛdmɪl/;宇宙跑步機;The Cosmic Treadmill is a device used by Flash to travel through time and dimensions.;宇宙跑步機是閃電俠用來穿越時間和維度的裝置。
+Paradox;/ˈpærəˌdɒks/;悖論;Time travel in Flash's stories often leads to complex paradoxes.;閃電俠故事中的時間旅行常導致複雜的悖論。
+Multiversal threats;/ˌmʌltɪˈvɜːrsəl θrɛts/;多元宇宙威脅;The Justice League often faces multiversal threats that endanger all realities.;正義聯盟經常面對危及所有現實的多元宇宙威脅。
+Anti-Monitor;/ˈænti ˈmɒnɪtər/;反監視者;The Anti-Monitor is a cosmic entity responsible for destroying countless universes.;反監視者是一個導致無數宇宙毀滅的宇宙實體。
+Monitor;/ˈmɒnɪtər/;監視者;The Monitor observes and protects the Multiverse from threats.;監視者觀察並保護多元宇宙免受威脅。
+Crisis on Two Earths;/ˈkraɪsɪs ɒn tuː ˈɜːrθs/;雙地球危機;Crisis on Two Earths features the Justice League battling their evil counterparts from Earth-2.;《雙地球危機》講述了正義聯盟與來自地球-2的邪惡對手作戰。
+Justice League Unlimited;/ˈdʒʌstɪs liːɡ ʌnˈlɪmɪtɪd/;正義聯盟無限版;Justice League Unlimited is an animated series expanding the roster of heroes.;《正義聯盟無限版》是一部擴展英雄名單的動畫系列。
+Injustice: Gods Among Us;/ɪnˈdʒʌstɪs ɡɒdz əˈmʌŋ ʌs/;不義聯盟：人間之神;Injustice: Gods Among Us explores a tyrannical Superman's alternate reality.;《不義聯盟：人間之神》探索了一個超人暴政的平行現實。
+Watchmen: Doomsday Clock;/ˈwɒtʃmən ˈduːmzdeɪ klɒk/;守護者：末日之鐘;Watchmen: Doomsday Clock is a sequel that brings the Watchmen characters into the DC Universe.;《守護者：末日之鐘》是一部將守護者角色引入DC宇宙的續集。
+The Killing Joke;/ðə ˈkɪlɪŋ dʒoʊk/;致命玩笑;The Killing Joke is a dark Batman graphic novel focusing on the Joker's origin.;《致命玩笑》是一部黑暗的蝙蝠俠圖像小說，主要講述小丑的起源。
+The Dark Knight Returns;/ðə dɑːrk naɪt rɪˈtɜːrnz/;黑暗騎士歸來;The Dark Knight Returns portrays an aging Batman coming out of retirement.;《黑暗騎士歸來》描繪了年邁的蝙蝠俠復出。
+Superman: Red Son;/ˈsuːpərmæn rɛd sʌn/;超人：紅色之子;Superman: Red Son imagines a world where Superman landed in the Soviet Union.;《超人：紅色之子》設想了一個超人降落在蘇聯的世界。
+All-Star Superman;/ˈɔːl stɑːr ˈsuːpərmæn/;全明星超人;All-Star Superman is a critically acclaimed series that redefines the character.;《全明星超人》是一部廣受好評、重新定義該角色的系列。
+Flash of Two Worlds;/flæʃ əv tuː wɜːrldz/;兩個世界的閃電俠;Flash of Two Worlds introduced the concept of the Multiverse to DC Comics.;《兩個世界的閃電俠》將多元宇宙概念引入DC漫畫。
+Black Flash;/blæk flæʃ/;黑閃電;The Black Flash is a manifestation of death for speedsters.;黑閃電是極速者死亡的化身。
+Kid Flash;/kɪd flæʃ/;閃電小子;Kid Flash is a recurring identity used by younger speedsters in the Flash Family.;閃電小子是閃電家族中年幼極速者經常使用的身份。
+Cosmic entity;/ˈkɒzmɪk ˈɛntɪti/;宇宙實體;Dr. Manhattan becomes a cosmic entity with immense power.;曼哈頓博士成為一個擁有巨大力量的宇宙實體。
+Interdimensional travel;/ˌɪntərdɪˈmɛnʃənəl ˈtrævl/;維度間旅行;Flash's powers often involve interdimensional travel through the Speed Force.;閃電俠的能力常涉及透過神速力進行維度間旅行。
+Parallel universe;/ˈpærəˌlɛl ˈjuːnɪvɜːrs/;平行宇宙;The Justice League sometimes encounters heroes from parallel universes.;正義聯盟有時會遇到來自平行宇宙的英雄。
+Alternate reality;/ˈɔːltərnət riˈælɪti/;替代現實;Watchmen explores an alternate reality where superheroes are outlawed.;《守護者》探索了一個超級英雄被取締的替代現實。
+Vigilante;/ˌvɪdʒɪˈlɑːnti/;義警;Batman operates as a vigilante outside the law.;蝙蝠俠作為一個法外義警行動。
+World's Finest;/wɜːrldz ˈfaɪnɪst/;世界最佳 (超人與蝙蝠俠組合);Superman and Batman are often called the World's Finest duo.;超人和蝙蝠俠常被稱為世界最佳二人組。
+Superspeed;/ˈsuːpərˌspiːd/;超高速;Superspeed is the primary ability of The Flash.;超高速是閃電俠的主要能力。
+Hypertime;/ˈhaɪpərˌtaɪm/;超時間;Hypertime is a concept in DC Comics allowing for multiple timelines to coexist.;超時間是DC漫畫中允許多個時間線共存的概念。
+Inertia;/ɪˈnɜːrʃə/;慣性;The Flash can manipulate inertia to achieve incredible feats.;閃電俠可以操縱慣性來實現令人難以置信的壯舉。
+Vibrational frequency;/vaɪˈbreɪʃənəl ˈfriːkwənsi/;振動頻率;The Flash can vibrate his molecules at high vibrational frequencies.;閃電俠可以以高振動頻率振動他的分子。
+Forensic scientist;/fəˈrɛnsɪk ˈsaɪəntɪst/;鑑識科學家;Barry Allen works as a forensic scientist for the Central City Police Department.;貝瑞·艾倫在中央城警察局擔任鑑識科學家。
+Criminal psychologist;/ˈkrɪmɪnl saɪˈkɒlədʒɪst/;犯罪心理學家;Harley Quinn was a criminal psychologist before becoming the Joker's accomplice.;哈莉·奎茵在成為小丑的幫兇之前是一名犯罪心理學家。
+Deconstruction;/ˌdiːkənˈstrʌkʃən/;解構;Watchmen is lauded for its deconstruction of the superhero genre.;《守護者》因其對超級英雄題材的解構而備受讚譽
